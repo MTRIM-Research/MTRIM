@@ -1,0 +1,3 @@
+model,revision,decisions,calls,load_s,decode_s,total_s,allocated_gib,reserved_gib,input_tokens,output_tokens,paid_calls
+MolmoAct2-SO100_101,152569fe57914d97be91055800035f54e250d009,300,600,127.046,715.932,848.079,11.089,11.824,151200,19243,0
+Embodied-R1.5,c6765aae9ff10325b1764d45b8682e6cccaacad8,300,600,34.652,331.718,377.265,16.481,16.701,214200,7800,0

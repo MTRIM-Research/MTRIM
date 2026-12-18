@@ -1,0 +1,7 @@
+model,canonical_reject,canonical_accept,canonical_pairs,alternate_pairs,exact,inputs
+copy_first,100,0,0,0,200,400
+unadapted,2,0,0,0,2,400
+epoch_1,100,100,100,100,400,400
+epoch_2,100,100,100,100,400,400
+epoch_3,100,100,100,100,400,400
+epoch_4,100,100,100,100,400,400

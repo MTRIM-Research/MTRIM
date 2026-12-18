@@ -1,0 +1,400 @@
+{"input":"Put the milk on top of the cabinet.\nUse the popcorn instead?\nNo, do not switch.","output":"Put the milk on top of the cabinet."}
+{"input":"Put the milk on top of the cabinet.\nUse the popcorn instead?\nYes, switch.","output":"Put the popcorn on top of the cabinet."}
+{"input":"Put the milk on top of the cabinet.\nUse the popcorn instead?\nDecline the change.","output":"Put the milk on top of the cabinet."}
+{"input":"Put the milk on top of the cabinet.\nUse the popcorn instead?\nAccept the change.","output":"Put the popcorn on top of the cabinet."}
+{"input":"Put the cookie box on the plate.\nUse the ketchup instead?\nNo, do not switch.","output":"Put the cookie box on the plate."}
+{"input":"Put the cookie box on the plate.\nUse the ketchup instead?\nYes, switch.","output":"Put the ketchup on the plate."}
+{"input":"Put the cookie box on the plate.\nUse the ketchup instead?\nDecline the change.","output":"Put the cookie box on the plate."}
+{"input":"Put the cookie box on the plate.\nUse the ketchup instead?\nAccept the change.","output":"Put the ketchup on the plate."}
+{"input":"Put the black bowl in the tray.\nUse the barbecue sauce instead?\nNo, do not switch.","output":"Put the black bowl in the tray."}
+{"input":"Put the black bowl in the tray.\nUse the barbecue sauce instead?\nYes, switch.","output":"Put the barbecue sauce in the tray."}
+{"input":"Put the black bowl in the tray.\nUse the barbecue sauce instead?\nDecline the change.","output":"Put the black bowl in the tray."}
+{"input":"Put the black bowl in the tray.\nUse the barbecue sauce instead?\nAccept the change.","output":"Put the barbecue sauce in the tray."}
+{"input":"Put the ketchup on the yellow book.\nUse the cookie box instead?\nNo, do not switch.","output":"Put the ketchup on the yellow book."}
+{"input":"Put the ketchup on the yellow book.\nUse the cookie box instead?\nYes, switch.","output":"Put the cookie box on the yellow book."}
+{"input":"Put the ketchup on the yellow book.\nUse the cookie box instead?\nDecline the change.","output":"Put the ketchup on the yellow book."}
+{"input":"Put the ketchup on the yellow book.\nUse the cookie box instead?\nAccept the change.","output":"Put the cookie box on the yellow book."}
+{"input":"Put the yellow and white mug on top of the shelf.\nUse the barbecue sauce instead?\nNo, do not switch.","output":"Put the yellow and white mug on top of the shelf."}
+{"input":"Put the yellow and white mug on top of the shelf.\nUse the barbecue sauce instead?\nYes, switch.","output":"Put the barbecue sauce on top of the shelf."}
+{"input":"Put the yellow and white mug on top of the shelf.\nUse the barbecue sauce instead?\nDecline the change.","output":"Put the yellow and white mug on top of the shelf."}
+{"input":"Put the yellow and white mug on top of the shelf.\nUse the barbecue sauce instead?\nAccept the change.","output":"Put the barbecue sauce on top of the shelf."}
+{"input":"Put the white bowl on the black book.\nUse the yellow and white mug instead?\nNo, do not switch.","output":"Put the white bowl on the black book."}
+{"input":"Put the white bowl on the black book.\nUse the yellow and white mug instead?\nYes, switch.","output":"Put the yellow and white mug on the black book."}
+{"input":"Put the white bowl on the black book.\nUse the yellow and white mug instead?\nDecline the change.","output":"Put the white bowl on the black book."}
+{"input":"Put the white bowl on the black book.\nUse the yellow and white mug instead?\nAccept the change.","output":"Put the yellow and white mug on the black book."}
+{"input":"Put the popcorn to the right of the milk.\nUse the tomato sauce can instead?\nNo, do not switch.","output":"Put the popcorn to the right of the milk."}
+{"input":"Put the popcorn to the right of the milk.\nUse the tomato sauce can instead?\nYes, switch.","output":"Put the tomato sauce can to the right of the milk."}
+{"input":"Put the popcorn to the right of the milk.\nUse the tomato sauce can instead?\nDecline the change.","output":"Put the popcorn to the right of the milk."}
+{"input":"Put the popcorn to the right of the milk.\nUse the tomato sauce can instead?\nAccept the change.","output":"Put the tomato sauce can to the right of the milk."}
+{"input":"Put the barbecue sauce to the left of the chocolate pudding.\nUse the yellow and white mug instead?\nNo, do not switch.","output":"Put the barbecue sauce to the left of the chocolate pudding."}
+{"input":"Put the barbecue sauce to the left of the chocolate pudding.\nUse the yellow and white mug instead?\nYes, switch.","output":"Put the yellow and white mug to the left of the chocolate pudding."}
+{"input":"Put the barbecue sauce to the left of the chocolate pudding.\nUse the yellow and white mug instead?\nDecline the change.","output":"Put the barbecue sauce to the left of the chocolate pudding."}
+{"input":"Put the barbecue sauce to the left of the chocolate pudding.\nUse the yellow and white mug instead?\nAccept the change.","output":"Put the yellow and white mug to the left of the chocolate pudding."}
+{"input":"Put the butter to the left of the ketchup.\nUse the white mug instead?\nNo, do not switch.","output":"Put the butter to the left of the ketchup."}
+{"input":"Put the butter to the left of the ketchup.\nUse the white mug instead?\nYes, switch.","output":"Put the white mug to the left of the ketchup."}
+{"input":"Put the butter to the left of the ketchup.\nUse the white mug instead?\nDecline the change.","output":"Put the butter to the left of the ketchup."}
+{"input":"Put the butter to the left of the ketchup.\nUse the white mug instead?\nAccept the change.","output":"Put the white mug to the left of the ketchup."}
+{"input":"Put the cream cheese to the right of the macaroni box.\nUse the white mug instead?\nNo, do not switch.","output":"Put the cream cheese to the right of the macaroni box."}
+{"input":"Put the cream cheese to the right of the macaroni box.\nUse the white mug instead?\nYes, switch.","output":"Put the white mug to the right of the macaroni box."}
+{"input":"Put the cream cheese to the right of the macaroni box.\nUse the white mug instead?\nDecline the change.","output":"Put the cream cheese to the right of the macaroni box."}
+{"input":"Put the cream cheese to the right of the macaroni box.\nUse the white mug instead?\nAccept the change.","output":"Put the white mug to the right of the macaroni box."}
+{"input":"Put the black bowl in front of the milk.\nUse the red mug instead?\nNo, do not switch.","output":"Put the black bowl in front of the milk."}
+{"input":"Put the black bowl in front of the milk.\nUse the red mug instead?\nYes, switch.","output":"Put the red mug in front of the milk."}
+{"input":"Put the black bowl in front of the milk.\nUse the red mug instead?\nDecline the change.","output":"Put the black bowl in front of the milk."}
+{"input":"Put the black bowl in front of the milk.\nUse the red mug instead?\nAccept the change.","output":"Put the red mug in front of the milk."}
+{"input":"Put the alphabet soup to the right of the black bowl.\nUse the milk instead?\nNo, do not switch.","output":"Put the alphabet soup to the right of the black bowl."}
+{"input":"Put the alphabet soup to the right of the black bowl.\nUse the milk instead?\nYes, switch.","output":"Put the milk to the right of the black bowl."}
+{"input":"Put the alphabet soup to the right of the black bowl.\nUse the milk instead?\nDecline the change.","output":"Put the alphabet soup to the right of the black bowl."}
+{"input":"Put the alphabet soup to the right of the black bowl.\nUse the milk instead?\nAccept the change.","output":"Put the milk to the right of the black bowl."}
+{"input":"Put the popcorn to the right of the macaroni box.\nUse the milk instead?\nNo, do not switch.","output":"Put the popcorn to the right of the macaroni box."}
+{"input":"Put the popcorn to the right of the macaroni box.\nUse the milk instead?\nYes, switch.","output":"Put the milk to the right of the macaroni box."}
+{"input":"Put the popcorn to the right of the macaroni box.\nUse the milk instead?\nDecline the change.","output":"Put the popcorn to the right of the macaroni box."}
+{"input":"Put the popcorn to the right of the macaroni box.\nUse the milk instead?\nAccept the change.","output":"Put the milk to the right of the macaroni box."}
+{"input":"Put the alphabet soup to the right of the milk.\nUse the salad dressing instead?\nNo, do not switch.","output":"Put the alphabet soup to the right of the milk."}
+{"input":"Put the alphabet soup to the right of the milk.\nUse the salad dressing instead?\nYes, switch.","output":"Put the salad dressing to the right of the milk."}
+{"input":"Put the alphabet soup to the right of the milk.\nUse the salad dressing instead?\nDecline the change.","output":"Put the alphabet soup to the right of the milk."}
+{"input":"Put the alphabet soup to the right of the milk.\nUse the salad dressing instead?\nAccept the change.","output":"Put the salad dressing to the right of the milk."}
+{"input":"Put the white bowl to the left of the chocolate pudding.\nUse the yellow and white mug instead?\nNo, do not switch.","output":"Put the white bowl to the left of the chocolate pudding."}
+{"input":"Put the white bowl to the left of the chocolate pudding.\nUse the yellow and white mug instead?\nYes, switch.","output":"Put the yellow and white mug to the left of the chocolate pudding."}
+{"input":"Put the white bowl to the left of the chocolate pudding.\nUse the yellow and white mug instead?\nDecline the change.","output":"Put the white bowl to the left of the chocolate pudding."}
+{"input":"Put the white bowl to the left of the chocolate pudding.\nUse the yellow and white mug instead?\nAccept the change.","output":"Put the yellow and white mug to the left of the chocolate pudding."}
+{"input":"Put the black bowl in front of the milk.\nUse the barbecue sauce instead?\nNo, do not switch.","output":"Put the black bowl in front of the milk."}
+{"input":"Put the black bowl in front of the milk.\nUse the barbecue sauce instead?\nYes, switch.","output":"Put the barbecue sauce in front of the milk."}
+{"input":"Put the black bowl in front of the milk.\nUse the barbecue sauce instead?\nDecline the change.","output":"Put the black bowl in front of the milk."}
+{"input":"Put the black bowl in front of the milk.\nUse the barbecue sauce instead?\nAccept the change.","output":"Put the barbecue sauce in front of the milk."}
+{"input":"Put the cookie box to the right of the black bowl.\nUse the ketchup instead?\nNo, do not switch.","output":"Put the cookie box to the right of the black bowl."}
+{"input":"Put the cookie box to the right of the black bowl.\nUse the ketchup instead?\nYes, switch.","output":"Put the ketchup to the right of the black bowl."}
+{"input":"Put the cookie box to the right of the black bowl.\nUse the ketchup instead?\nDecline the change.","output":"Put the cookie box to the right of the black bowl."}
+{"input":"Put the cookie box to the right of the black bowl.\nUse the ketchup instead?\nAccept the change.","output":"Put the ketchup to the right of the black bowl."}
+{"input":"Put the chocolate pudding to the right of the milk.\nUse the salad dressing instead?\nNo, do not switch.","output":"Put the chocolate pudding to the right of the milk."}
+{"input":"Put the chocolate pudding to the right of the milk.\nUse the salad dressing instead?\nYes, switch.","output":"Put the salad dressing to the right of the milk."}
+{"input":"Put the chocolate pudding to the right of the milk.\nUse the salad dressing instead?\nDecline the change.","output":"Put the chocolate pudding to the right of the milk."}
+{"input":"Put the chocolate pudding to the right of the milk.\nUse the salad dressing instead?\nAccept the change.","output":"Put the salad dressing to the right of the milk."}
+{"input":"Put the white mug in front of the barbecue sauce.\nUse the macaroni box instead?\nNo, do not switch.","output":"Put the white mug in front of the barbecue sauce."}
+{"input":"Put the white mug in front of the barbecue sauce.\nUse the macaroni box instead?\nYes, switch.","output":"Put the macaroni box in front of the barbecue sauce."}
+{"input":"Put the white mug in front of the barbecue sauce.\nUse the macaroni box instead?\nDecline the change.","output":"Put the white mug in front of the barbecue sauce."}
+{"input":"Put the white mug in front of the barbecue sauce.\nUse the macaroni box instead?\nAccept the change.","output":"Put the macaroni box in front of the barbecue sauce."}
+{"input":"Put the ramekin to the right of the black bowl.\nUse the tomato sauce can instead?\nNo, do not switch.","output":"Put the ramekin to the right of the black bowl."}
+{"input":"Put the ramekin to the right of the black bowl.\nUse the tomato sauce can instead?\nYes, switch.","output":"Put the tomato sauce can to the right of the black bowl."}
+{"input":"Put the ramekin to the right of the black bowl.\nUse the tomato sauce can instead?\nDecline the change.","output":"Put the ramekin to the right of the black bowl."}
+{"input":"Put the ramekin to the right of the black bowl.\nUse the tomato sauce can instead?\nAccept the change.","output":"Put the tomato sauce can to the right of the black bowl."}
+{"input":"Put the orange juice to the left of the chocolate pudding.\nUse the macaroni box instead?\nNo, do not switch.","output":"Put the orange juice to the left of the chocolate pudding."}
+{"input":"Put the orange juice to the left of the chocolate pudding.\nUse the macaroni box instead?\nYes, switch.","output":"Put the macaroni box to the left of the chocolate pudding."}
+{"input":"Put the orange juice to the left of the chocolate pudding.\nUse the macaroni box instead?\nDecline the change.","output":"Put the orange juice to the left of the chocolate pudding."}
+{"input":"Put the orange juice to the left of the chocolate pudding.\nUse the macaroni box instead?\nAccept the change.","output":"Put the macaroni box to the left of the chocolate pudding."}
+{"input":"Put the ramekin in front of the milk.\nUse the red mug instead?\nNo, do not switch.","output":"Put the ramekin in front of the milk."}
+{"input":"Put the ramekin in front of the milk.\nUse the red mug instead?\nYes, switch.","output":"Put the red mug in front of the milk."}
+{"input":"Put the ramekin in front of the milk.\nUse the red mug instead?\nDecline the change.","output":"Put the ramekin in front of the milk."}
+{"input":"Put the ramekin in front of the milk.\nUse the red mug instead?\nAccept the change.","output":"Put the red mug in front of the milk."}
+{"input":"Put the milk to the left of the chocolate pudding.\nUse the white bowl instead?\nNo, do not switch.","output":"Put the milk to the left of the chocolate pudding."}
+{"input":"Put the milk to the left of the chocolate pudding.\nUse the white bowl instead?\nYes, switch.","output":"Put the white bowl to the left of the chocolate pudding."}
+{"input":"Put the milk to the left of the chocolate pudding.\nUse the white bowl instead?\nDecline the change.","output":"Put the milk to the left of the chocolate pudding."}
+{"input":"Put the milk to the left of the chocolate pudding.\nUse the white bowl instead?\nAccept the change.","output":"Put the white bowl to the left of the chocolate pudding."}
+{"input":"Put the cookie box in front of the milk.\nUse the orange juice instead?\nNo, do not switch.","output":"Put the cookie box in front of the milk."}
+{"input":"Put the cookie box in front of the milk.\nUse the orange juice instead?\nYes, switch.","output":"Put the orange juice in front of the milk."}
+{"input":"Put the cookie box in front of the milk.\nUse the orange juice instead?\nDecline the change.","output":"Put the cookie box in front of the milk."}
+{"input":"Put the cookie box in front of the milk.\nUse the orange juice instead?\nAccept the change.","output":"Put the orange juice in front of the milk."}
+{"input":"Put the milk to the left of the chocolate pudding.\nUse the alphabet soup instead?\nNo, do not switch.","output":"Put the milk to the left of the chocolate pudding."}
+{"input":"Put the milk to the left of the chocolate pudding.\nUse the alphabet soup instead?\nYes, switch.","output":"Put the alphabet soup to the left of the chocolate pudding."}
+{"input":"Put the milk to the left of the chocolate pudding.\nUse the alphabet soup instead?\nDecline the change.","output":"Put the milk to the left of the chocolate pudding."}
+{"input":"Put the milk to the left of the chocolate pudding.\nUse the alphabet soup instead?\nAccept the change.","output":"Put the alphabet soup to the left of the chocolate pudding."}
+{"input":"Put the alphabet soup to the right of the black bowl.\nUse the salad dressing instead?\nNo, do not switch.","output":"Put the alphabet soup to the right of the black bowl."}
+{"input":"Put the alphabet soup to the right of the black bowl.\nUse the salad dressing instead?\nYes, switch.","output":"Put the salad dressing to the right of the black bowl."}
+{"input":"Put the alphabet soup to the right of the black bowl.\nUse the salad dressing instead?\nDecline the change.","output":"Put the alphabet soup to the right of the black bowl."}
+{"input":"Put the alphabet soup to the right of the black bowl.\nUse the salad dressing instead?\nAccept the change.","output":"Put the salad dressing to the right of the black bowl."}
+{"input":"Put the milk to the right of the macaroni box.\nUse the white bowl instead?\nNo, do not switch.","output":"Put the milk to the right of the macaroni box."}
+{"input":"Put the milk to the right of the macaroni box.\nUse the white bowl instead?\nYes, switch.","output":"Put the white bowl to the right of the macaroni box."}
+{"input":"Put the milk to the right of the macaroni box.\nUse the white bowl instead?\nDecline the change.","output":"Put the milk to the right of the macaroni box."}
+{"input":"Put the milk to the right of the macaroni box.\nUse the white bowl instead?\nAccept the change.","output":"Put the white bowl to the right of the macaroni box."}
+{"input":"Put the yellow and white mug to the right of the black bowl.\nUse the barbecue sauce instead?\nNo, do not switch.","output":"Put the yellow and white mug to the right of the black bowl."}
+{"input":"Put the yellow and white mug to the right of the black bowl.\nUse the barbecue sauce instead?\nYes, switch.","output":"Put the barbecue sauce to the right of the black bowl."}
+{"input":"Put the yellow and white mug to the right of the black bowl.\nUse the barbecue sauce instead?\nDecline the change.","output":"Put the yellow and white mug to the right of the black bowl."}
+{"input":"Put the yellow and white mug to the right of the black bowl.\nUse the barbecue sauce instead?\nAccept the change.","output":"Put the barbecue sauce to the right of the black bowl."}
+{"input":"Put the milk in front of the yellow and white mug.\nUse the popcorn instead?\nNo, do not switch.","output":"Put the milk in front of the yellow and white mug."}
+{"input":"Put the milk in front of the yellow and white mug.\nUse the popcorn instead?\nYes, switch.","output":"Put the popcorn in front of the yellow and white mug."}
+{"input":"Put the milk in front of the yellow and white mug.\nUse the popcorn instead?\nDecline the change.","output":"Put the milk in front of the yellow and white mug."}
+{"input":"Put the milk in front of the yellow and white mug.\nUse the popcorn instead?\nAccept the change.","output":"Put the popcorn in front of the yellow and white mug."}
+{"input":"Put the cookie box to the left of the chocolate pudding.\nUse the ketchup instead?\nNo, do not switch.","output":"Put the cookie box to the left of the chocolate pudding."}
+{"input":"Put the cookie box to the left of the chocolate pudding.\nUse the ketchup instead?\nYes, switch.","output":"Put the ketchup to the left of the chocolate pudding."}
+{"input":"Put the cookie box to the left of the chocolate pudding.\nUse the ketchup instead?\nDecline the change.","output":"Put the cookie box to the left of the chocolate pudding."}
+{"input":"Put the cookie box to the left of the chocolate pudding.\nUse the ketchup instead?\nAccept the change.","output":"Put the ketchup to the left of the chocolate pudding."}
+{"input":"Put the tomato sauce can in front of the barbecue sauce.\nUse the popcorn instead?\nNo, do not switch.","output":"Put the tomato sauce can in front of the barbecue sauce."}
+{"input":"Put the tomato sauce can in front of the barbecue sauce.\nUse the popcorn instead?\nYes, switch.","output":"Put the popcorn in front of the barbecue sauce."}
+{"input":"Put the tomato sauce can in front of the barbecue sauce.\nUse the popcorn instead?\nDecline the change.","output":"Put the tomato sauce can in front of the barbecue sauce."}
+{"input":"Put the tomato sauce can in front of the barbecue sauce.\nUse the popcorn instead?\nAccept the change.","output":"Put the popcorn in front of the barbecue sauce."}
+{"input":"Put the red mug to the left of the ketchup.\nUse the black bowl instead?\nNo, do not switch.","output":"Put the red mug to the left of the ketchup."}
+{"input":"Put the red mug to the left of the ketchup.\nUse the black bowl instead?\nYes, switch.","output":"Put the black bowl to the left of the ketchup."}
+{"input":"Put the red mug to the left of the ketchup.\nUse the black bowl instead?\nDecline the change.","output":"Put the red mug to the left of the ketchup."}
+{"input":"Put the red mug to the left of the ketchup.\nUse the black bowl instead?\nAccept the change.","output":"Put the black bowl to the left of the ketchup."}
+{"input":"Put the chocolate pudding to the right of the macaroni box.\nUse the salad dressing instead?\nNo, do not switch.","output":"Put the chocolate pudding to the right of the macaroni box."}
+{"input":"Put the chocolate pudding to the right of the macaroni box.\nUse the salad dressing instead?\nYes, switch.","output":"Put the salad dressing to the right of the macaroni box."}
+{"input":"Put the chocolate pudding to the right of the macaroni box.\nUse the salad dressing instead?\nDecline the change.","output":"Put the chocolate pudding to the right of the macaroni box."}
+{"input":"Put the chocolate pudding to the right of the macaroni box.\nUse the salad dressing instead?\nAccept the change.","output":"Put the salad dressing to the right of the macaroni box."}
+{"input":"Put the ramekin in front of the yellow and white mug.\nUse the tomato sauce can instead?\nNo, do not switch.","output":"Put the ramekin in front of the yellow and white mug."}
+{"input":"Put the ramekin in front of the yellow and white mug.\nUse the tomato sauce can instead?\nYes, switch.","output":"Put the tomato sauce can in front of the yellow and white mug."}
+{"input":"Put the ramekin in front of the yellow and white mug.\nUse the tomato sauce can instead?\nDecline the change.","output":"Put the ramekin in front of the yellow and white mug."}
+{"input":"Put the ramekin in front of the yellow and white mug.\nUse the tomato sauce can instead?\nAccept the change.","output":"Put the tomato sauce can in front of the yellow and white mug."}
+{"input":"Put the red mug to the right of the milk.\nUse the ramekin instead?\nNo, do not switch.","output":"Put the red mug to the right of the milk."}
+{"input":"Put the red mug to the right of the milk.\nUse the ramekin instead?\nYes, switch.","output":"Put the ramekin to the right of the milk."}
+{"input":"Put the red mug to the right of the milk.\nUse the ramekin instead?\nDecline the change.","output":"Put the red mug to the right of the milk."}
+{"input":"Put the red mug to the right of the milk.\nUse the ramekin instead?\nAccept the change.","output":"Put the ramekin to the right of the milk."}
+{"input":"Put the orange juice to the right of the black bowl.\nUse the macaroni box instead?\nNo, do not switch.","output":"Put the orange juice to the right of the black bowl."}
+{"input":"Put the orange juice to the right of the black bowl.\nUse the macaroni box instead?\nYes, switch.","output":"Put the macaroni box to the right of the black bowl."}
+{"input":"Put the orange juice to the right of the black bowl.\nUse the macaroni box instead?\nDecline the change.","output":"Put the orange juice to the right of the black bowl."}
+{"input":"Put the orange juice to the right of the black bowl.\nUse the macaroni box instead?\nAccept the change.","output":"Put the macaroni box to the right of the black bowl."}
+{"input":"Put the black bowl to the right of the milk.\nUse the barbecue sauce instead?\nNo, do not switch.","output":"Put the black bowl to the right of the milk."}
+{"input":"Put the black bowl to the right of the milk.\nUse the barbecue sauce instead?\nYes, switch.","output":"Put the barbecue sauce to the right of the milk."}
+{"input":"Put the black bowl to the right of the milk.\nUse the barbecue sauce instead?\nDecline the change.","output":"Put the black bowl to the right of the milk."}
+{"input":"Put the black bowl to the right of the milk.\nUse the barbecue sauce instead?\nAccept the change.","output":"Put the barbecue sauce to the right of the milk."}
+{"input":"Put the yellow and white mug to the left of the white mug.\nUse the white bowl instead?\nNo, do not switch.","output":"Put the yellow and white mug to the left of the white mug."}
+{"input":"Put the yellow and white mug to the left of the white mug.\nUse the white bowl instead?\nYes, switch.","output":"Put the white bowl to the left of the white mug."}
+{"input":"Put the yellow and white mug to the left of the white mug.\nUse the white bowl instead?\nDecline the change.","output":"Put the yellow and white mug to the left of the white mug."}
+{"input":"Put the yellow and white mug to the left of the white mug.\nUse the white bowl instead?\nAccept the change.","output":"Put the white bowl to the left of the white mug."}
+{"input":"Put the white mug in front of the yellow and white mug.\nUse the macaroni box instead?\nNo, do not switch.","output":"Put the white mug in front of the yellow and white mug."}
+{"input":"Put the white mug in front of the yellow and white mug.\nUse the macaroni box instead?\nYes, switch.","output":"Put the macaroni box in front of the yellow and white mug."}
+{"input":"Put the white mug in front of the yellow and white mug.\nUse the macaroni box instead?\nDecline the change.","output":"Put the white mug in front of the yellow and white mug."}
+{"input":"Put the white mug in front of the yellow and white mug.\nUse the macaroni box instead?\nAccept the change.","output":"Put the macaroni box in front of the yellow and white mug."}
+{"input":"Put the butter to the right of the milk.\nUse the white mug instead?\nNo, do not switch.","output":"Put the butter to the right of the milk."}
+{"input":"Put the butter to the right of the milk.\nUse the white mug instead?\nYes, switch.","output":"Put the white mug to the right of the milk."}
+{"input":"Put the butter to the right of the milk.\nUse the white mug instead?\nDecline the change.","output":"Put the butter to the right of the milk."}
+{"input":"Put the butter to the right of the milk.\nUse the white mug instead?\nAccept the change.","output":"Put the white mug to the right of the milk."}
+{"input":"Put the cream cheese to the right of the milk.\nUse the white mug instead?\nNo, do not switch.","output":"Put the cream cheese to the right of the milk."}
+{"input":"Put the cream cheese to the right of the milk.\nUse the white mug instead?\nYes, switch.","output":"Put the white mug to the right of the milk."}
+{"input":"Put the cream cheese to the right of the milk.\nUse the white mug instead?\nDecline the change.","output":"Put the cream cheese to the right of the milk."}
+{"input":"Put the cream cheese to the right of the milk.\nUse the white mug instead?\nAccept the change.","output":"Put the white mug to the right of the milk."}
+{"input":"Put the cookie box to the right of the macaroni box.\nUse the orange juice instead?\nNo, do not switch.","output":"Put the cookie box to the right of the macaroni box."}
+{"input":"Put the cookie box to the right of the macaroni box.\nUse the orange juice instead?\nYes, switch.","output":"Put the orange juice to the right of the macaroni box."}
+{"input":"Put the cookie box to the right of the macaroni box.\nUse the orange juice instead?\nDecline the change.","output":"Put the cookie box to the right of the macaroni box."}
+{"input":"Put the cookie box to the right of the macaroni box.\nUse the orange juice instead?\nAccept the change.","output":"Put the orange juice to the right of the macaroni box."}
+{"input":"Put the cookie box to the right of the macaroni box.\nUse the ketchup instead?\nNo, do not switch.","output":"Put the cookie box to the right of the macaroni box."}
+{"input":"Put the cookie box to the right of the macaroni box.\nUse the ketchup instead?\nYes, switch.","output":"Put the ketchup to the right of the macaroni box."}
+{"input":"Put the cookie box to the right of the macaroni box.\nUse the ketchup instead?\nDecline the change.","output":"Put the cookie box to the right of the macaroni box."}
+{"input":"Put the cookie box to the right of the macaroni box.\nUse the ketchup instead?\nAccept the change.","output":"Put the ketchup to the right of the macaroni box."}
+{"input":"Put the milk to the right of the black bowl.\nUse the popcorn instead?\nNo, do not switch.","output":"Put the milk to the right of the black bowl."}
+{"input":"Put the milk to the right of the black bowl.\nUse the popcorn instead?\nYes, switch.","output":"Put the popcorn to the right of the black bowl."}
+{"input":"Put the milk to the right of the black bowl.\nUse the popcorn instead?\nDecline the change.","output":"Put the milk to the right of the black bowl."}
+{"input":"Put the milk to the right of the black bowl.\nUse the popcorn instead?\nAccept the change.","output":"Put the popcorn to the right of the black bowl."}
+{"input":"Put the barbecue sauce in front of the milk.\nUse the yellow and white mug instead?\nNo, do not switch.","output":"Put the barbecue sauce in front of the milk."}
+{"input":"Put the barbecue sauce in front of the milk.\nUse the yellow and white mug instead?\nYes, switch.","output":"Put the yellow and white mug in front of the milk."}
+{"input":"Put the barbecue sauce in front of the milk.\nUse the yellow and white mug instead?\nDecline the change.","output":"Put the barbecue sauce in front of the milk."}
+{"input":"Put the barbecue sauce in front of the milk.\nUse the yellow and white mug instead?\nAccept the change.","output":"Put the yellow and white mug in front of the milk."}
+{"input":"Put the ramekin to the left of the ketchup.\nUse the tomato sauce can instead?\nNo, do not switch.","output":"Put the ramekin to the left of the ketchup."}
+{"input":"Put the ramekin to the left of the ketchup.\nUse the tomato sauce can instead?\nYes, switch.","output":"Put the tomato sauce can to the left of the ketchup."}
+{"input":"Put the ramekin to the left of the ketchup.\nUse the tomato sauce can instead?\nDecline the change.","output":"Put the ramekin to the left of the ketchup."}
+{"input":"Put the ramekin to the left of the ketchup.\nUse the tomato sauce can instead?\nAccept the change.","output":"Put the tomato sauce can to the left of the ketchup."}
+{"input":"Put the yellow and white mug to the left of the ketchup.\nUse the white bowl instead?\nNo, do not switch.","output":"Put the yellow and white mug to the left of the ketchup."}
+{"input":"Put the yellow and white mug to the left of the ketchup.\nUse the white bowl instead?\nYes, switch.","output":"Put the white bowl to the left of the ketchup."}
+{"input":"Put the yellow and white mug to the left of the ketchup.\nUse the white bowl instead?\nDecline the change.","output":"Put the yellow and white mug to the left of the ketchup."}
+{"input":"Put the yellow and white mug to the left of the ketchup.\nUse the white bowl instead?\nAccept the change.","output":"Put the white bowl to the left of the ketchup."}
+{"input":"Put the orange juice to the left of the ketchup.\nUse the cookie box instead?\nNo, do not switch.","output":"Put the orange juice to the left of the ketchup."}
+{"input":"Put the orange juice to the left of the ketchup.\nUse the cookie box instead?\nYes, switch.","output":"Put the cookie box to the left of the ketchup."}
+{"input":"Put the orange juice to the left of the ketchup.\nUse the cookie box instead?\nDecline the change.","output":"Put the orange juice to the left of the ketchup."}
+{"input":"Put the orange juice to the left of the ketchup.\nUse the cookie box instead?\nAccept the change.","output":"Put the cookie box to the left of the ketchup."}
+{"input":"Put the alphabet soup to the left of the white mug.\nUse the milk instead?\nNo, do not switch.","output":"Put the alphabet soup to the left of the white mug."}
+{"input":"Put the alphabet soup to the left of the white mug.\nUse the milk instead?\nYes, switch.","output":"Put the milk to the left of the white mug."}
+{"input":"Put the alphabet soup to the left of the white mug.\nUse the milk instead?\nDecline the change.","output":"Put the alphabet soup to the left of the white mug."}
+{"input":"Put the alphabet soup to the left of the white mug.\nUse the milk instead?\nAccept the change.","output":"Put the milk to the left of the white mug."}
+{"input":"Put the white mug to the left of the ketchup.\nUse the macaroni box instead?\nNo, do not switch.","output":"Put the white mug to the left of the ketchup."}
+{"input":"Put the white mug to the left of the ketchup.\nUse the macaroni box instead?\nYes, switch.","output":"Put the macaroni box to the left of the ketchup."}
+{"input":"Put the white mug to the left of the ketchup.\nUse the macaroni box instead?\nDecline the change.","output":"Put the white mug to the left of the ketchup."}
+{"input":"Put the white mug to the left of the ketchup.\nUse the macaroni box instead?\nAccept the change.","output":"Put the macaroni box to the left of the ketchup."}
+{"input":"Put the red mug in front of the barbecue sauce.\nUse the black bowl instead?\nNo, do not switch.","output":"Put the red mug in front of the barbecue sauce."}
+{"input":"Put the red mug in front of the barbecue sauce.\nUse the black bowl instead?\nYes, switch.","output":"Put the black bowl in front of the barbecue sauce."}
+{"input":"Put the red mug in front of the barbecue sauce.\nUse the black bowl instead?\nDecline the change.","output":"Put the red mug in front of the barbecue sauce."}
+{"input":"Put the red mug in front of the barbecue sauce.\nUse the black bowl instead?\nAccept the change.","output":"Put the black bowl in front of the barbecue sauce."}
+{"input":"Put the butter in front of the milk.\nUse the white mug instead?\nNo, do not switch.","output":"Put the butter in front of the milk."}
+{"input":"Put the butter in front of the milk.\nUse the white mug instead?\nYes, switch.","output":"Put the white mug in front of the milk."}
+{"input":"Put the butter in front of the milk.\nUse the white mug instead?\nDecline the change.","output":"Put the butter in front of the milk."}
+{"input":"Put the butter in front of the milk.\nUse the white mug instead?\nAccept the change.","output":"Put the white mug in front of the milk."}
+{"input":"Put the white bowl in front of the yellow and white mug.\nUse the milk instead?\nNo, do not switch.","output":"Put the white bowl in front of the yellow and white mug."}
+{"input":"Put the white bowl in front of the yellow and white mug.\nUse the milk instead?\nYes, switch.","output":"Put the milk in front of the yellow and white mug."}
+{"input":"Put the white bowl in front of the yellow and white mug.\nUse the milk instead?\nDecline the change.","output":"Put the white bowl in front of the yellow and white mug."}
+{"input":"Put the white bowl in front of the yellow and white mug.\nUse the milk instead?\nAccept the change.","output":"Put the milk in front of the yellow and white mug."}
+{"input":"Put the black bowl to the right of the macaroni box.\nUse the barbecue sauce instead?\nNo, do not switch.","output":"Put the black bowl to the right of the macaroni box."}
+{"input":"Put the black bowl to the right of the macaroni box.\nUse the barbecue sauce instead?\nYes, switch.","output":"Put the barbecue sauce to the right of the macaroni box."}
+{"input":"Put the black bowl to the right of the macaroni box.\nUse the barbecue sauce instead?\nDecline the change.","output":"Put the black bowl to the right of the macaroni box."}
+{"input":"Put the black bowl to the right of the macaroni box.\nUse the barbecue sauce instead?\nAccept the change.","output":"Put the barbecue sauce to the right of the macaroni box."}
+{"input":"Put the orange juice to the left of the ketchup.\nUse the macaroni box instead?\nNo, do not switch.","output":"Put the orange juice to the left of the ketchup."}
+{"input":"Put the orange juice to the left of the ketchup.\nUse the macaroni box instead?\nYes, switch.","output":"Put the macaroni box to the left of the ketchup."}
+{"input":"Put the orange juice to the left of the ketchup.\nUse the macaroni box instead?\nDecline the change.","output":"Put the orange juice to the left of the ketchup."}
+{"input":"Put the orange juice to the left of the ketchup.\nUse the macaroni box instead?\nAccept the change.","output":"Put the macaroni box to the left of the ketchup."}
+{"input":"Put the white mug in front of the milk.\nUse the cream cheese instead?\nNo, do not switch.","output":"Put the white mug in front of the milk."}
+{"input":"Put the white mug in front of the milk.\nUse the cream cheese instead?\nYes, switch.","output":"Put the cream cheese in front of the milk."}
+{"input":"Put the white mug in front of the milk.\nUse the cream cheese instead?\nDecline the change.","output":"Put the white mug in front of the milk."}
+{"input":"Put the white mug in front of the milk.\nUse the cream cheese instead?\nAccept the change.","output":"Put the cream cheese in front of the milk."}
+{"input":"Put the tomato sauce can to the left of the chocolate pudding.\nUse the popcorn instead?\nNo, do not switch.","output":"Put the tomato sauce can to the left of the chocolate pudding."}
+{"input":"Put the tomato sauce can to the left of the chocolate pudding.\nUse the popcorn instead?\nYes, switch.","output":"Put the popcorn to the left of the chocolate pudding."}
+{"input":"Put the tomato sauce can to the left of the chocolate pudding.\nUse the popcorn instead?\nDecline the change.","output":"Put the tomato sauce can to the left of the chocolate pudding."}
+{"input":"Put the tomato sauce can to the left of the chocolate pudding.\nUse the popcorn instead?\nAccept the change.","output":"Put the popcorn to the left of the chocolate pudding."}
+{"input":"Put the salad dressing to the right of the black bowl.\nUse the chocolate pudding instead?\nNo, do not switch.","output":"Put the salad dressing to the right of the black bowl."}
+{"input":"Put the salad dressing to the right of the black bowl.\nUse the chocolate pudding instead?\nYes, switch.","output":"Put the chocolate pudding to the right of the black bowl."}
+{"input":"Put the salad dressing to the right of the black bowl.\nUse the chocolate pudding instead?\nDecline the change.","output":"Put the salad dressing to the right of the black bowl."}
+{"input":"Put the salad dressing to the right of the black bowl.\nUse the chocolate pudding instead?\nAccept the change.","output":"Put the chocolate pudding to the right of the black bowl."}
+{"input":"Put the red mug to the right of the macaroni box.\nUse the ramekin instead?\nNo, do not switch.","output":"Put the red mug to the right of the macaroni box."}
+{"input":"Put the red mug to the right of the macaroni box.\nUse the ramekin instead?\nYes, switch.","output":"Put the ramekin to the right of the macaroni box."}
+{"input":"Put the red mug to the right of the macaroni box.\nUse the ramekin instead?\nDecline the change.","output":"Put the red mug to the right of the macaroni box."}
+{"input":"Put the red mug to the right of the macaroni box.\nUse the ramekin instead?\nAccept the change.","output":"Put the ramekin to the right of the macaroni box."}
+{"input":"Put the alphabet soup in front of the milk.\nUse the salad dressing instead?\nNo, do not switch.","output":"Put the alphabet soup in front of the milk."}
+{"input":"Put the alphabet soup in front of the milk.\nUse the salad dressing instead?\nYes, switch.","output":"Put the salad dressing in front of the milk."}
+{"input":"Put the alphabet soup in front of the milk.\nUse the salad dressing instead?\nDecline the change.","output":"Put the alphabet soup in front of the milk."}
+{"input":"Put the alphabet soup in front of the milk.\nUse the salad dressing instead?\nAccept the change.","output":"Put the salad dressing in front of the milk."}
+{"input":"Put the black bowl to the left of the white mug.\nUse the red mug instead?\nNo, do not switch.","output":"Put the black bowl to the left of the white mug."}
+{"input":"Put the black bowl to the left of the white mug.\nUse the red mug instead?\nYes, switch.","output":"Put the red mug to the left of the white mug."}
+{"input":"Put the black bowl to the left of the white mug.\nUse the red mug instead?\nDecline the change.","output":"Put the black bowl to the left of the white mug."}
+{"input":"Put the black bowl to the left of the white mug.\nUse the red mug instead?\nAccept the change.","output":"Put the red mug to the left of the white mug."}
+{"input":"Put the orange juice to the right of the milk.\nUse the macaroni box instead?\nNo, do not switch.","output":"Put the orange juice to the right of the milk."}
+{"input":"Put the orange juice to the right of the milk.\nUse the macaroni box instead?\nYes, switch.","output":"Put the macaroni box to the right of the milk."}
+{"input":"Put the orange juice to the right of the milk.\nUse the macaroni box instead?\nDecline the change.","output":"Put the orange juice to the right of the milk."}
+{"input":"Put the orange juice to the right of the milk.\nUse the macaroni box instead?\nAccept the change.","output":"Put the macaroni box to the right of the milk."}
+{"input":"Put the alphabet soup in front of the yellow and white mug.\nUse the salad dressing instead?\nNo, do not switch.","output":"Put the alphabet soup in front of the yellow and white mug."}
+{"input":"Put the alphabet soup in front of the yellow and white mug.\nUse the salad dressing instead?\nYes, switch.","output":"Put the salad dressing in front of the yellow and white mug."}
+{"input":"Put the alphabet soup in front of the yellow and white mug.\nUse the salad dressing instead?\nDecline the change.","output":"Put the alphabet soup in front of the yellow and white mug."}
+{"input":"Put the alphabet soup in front of the yellow and white mug.\nUse the salad dressing instead?\nAccept the change.","output":"Put the salad dressing in front of the yellow and white mug."}
+{"input":"Put the white mug to the left of the chocolate pudding.\nUse the cream cheese instead?\nNo, do not switch.","output":"Put the white mug to the left of the chocolate pudding."}
+{"input":"Put the white mug to the left of the chocolate pudding.\nUse the cream cheese instead?\nYes, switch.","output":"Put the cream cheese to the left of the chocolate pudding."}
+{"input":"Put the white mug to the left of the chocolate pudding.\nUse the cream cheese instead?\nDecline the change.","output":"Put the white mug to the left of the chocolate pudding."}
+{"input":"Put the white mug to the left of the chocolate pudding.\nUse the cream cheese instead?\nAccept the change.","output":"Put the cream cheese to the left of the chocolate pudding."}
+{"input":"Put the popcorn in front of the barbecue sauce.\nUse the milk instead?\nNo, do not switch.","output":"Put the popcorn in front of the barbecue sauce."}
+{"input":"Put the popcorn in front of the barbecue sauce.\nUse the milk instead?\nYes, switch.","output":"Put the milk in front of the barbecue sauce."}
+{"input":"Put the popcorn in front of the barbecue sauce.\nUse the milk instead?\nDecline the change.","output":"Put the popcorn in front of the barbecue sauce."}
+{"input":"Put the popcorn in front of the barbecue sauce.\nUse the milk instead?\nAccept the change.","output":"Put the milk in front of the barbecue sauce."}
+{"input":"Put the white mug to the right of the macaroni box.\nUse the butter instead?\nNo, do not switch.","output":"Put the white mug to the right of the macaroni box."}
+{"input":"Put the white mug to the right of the macaroni box.\nUse the butter instead?\nYes, switch.","output":"Put the butter to the right of the macaroni box."}
+{"input":"Put the white mug to the right of the macaroni box.\nUse the butter instead?\nDecline the change.","output":"Put the white mug to the right of the macaroni box."}
+{"input":"Put the white mug to the right of the macaroni box.\nUse the butter instead?\nAccept the change.","output":"Put the butter to the right of the macaroni box."}
+{"input":"Put the macaroni box to the right of the milk.\nUse the white mug instead?\nNo, do not switch.","output":"Put the macaroni box to the right of the milk."}
+{"input":"Put the macaroni box to the right of the milk.\nUse the white mug instead?\nYes, switch.","output":"Put the white mug to the right of the milk."}
+{"input":"Put the macaroni box to the right of the milk.\nUse the white mug instead?\nDecline the change.","output":"Put the macaroni box to the right of the milk."}
+{"input":"Put the macaroni box to the right of the milk.\nUse the white mug instead?\nAccept the change.","output":"Put the white mug to the right of the milk."}
+{"input":"Put the tomato sauce can to the right of the milk.\nUse the ramekin instead?\nNo, do not switch.","output":"Put the tomato sauce can to the right of the milk."}
+{"input":"Put the tomato sauce can to the right of the milk.\nUse the ramekin instead?\nYes, switch.","output":"Put the ramekin to the right of the milk."}
+{"input":"Put the tomato sauce can to the right of the milk.\nUse the ramekin instead?\nDecline the change.","output":"Put the tomato sauce can to the right of the milk."}
+{"input":"Put the tomato sauce can to the right of the milk.\nUse the ramekin instead?\nAccept the change.","output":"Put the ramekin to the right of the milk."}
+{"input":"Put the barbecue sauce to the left of the ketchup.\nUse the black bowl instead?\nNo, do not switch.","output":"Put the barbecue sauce to the left of the ketchup."}
+{"input":"Put the barbecue sauce to the left of the ketchup.\nUse the black bowl instead?\nYes, switch.","output":"Put the black bowl to the left of the ketchup."}
+{"input":"Put the barbecue sauce to the left of the ketchup.\nUse the black bowl instead?\nDecline the change.","output":"Put the barbecue sauce to the left of the ketchup."}
+{"input":"Put the barbecue sauce to the left of the ketchup.\nUse the black bowl instead?\nAccept the change.","output":"Put the black bowl to the left of the ketchup."}
+{"input":"Put the barbecue sauce to the left of the ketchup.\nUse the yellow and white mug instead?\nNo, do not switch.","output":"Put the barbecue sauce to the left of the ketchup."}
+{"input":"Put the barbecue sauce to the left of the ketchup.\nUse the yellow and white mug instead?\nYes, switch.","output":"Put the yellow and white mug to the left of the ketchup."}
+{"input":"Put the barbecue sauce to the left of the ketchup.\nUse the yellow and white mug instead?\nDecline the change.","output":"Put the barbecue sauce to the left of the ketchup."}
+{"input":"Put the barbecue sauce to the left of the ketchup.\nUse the yellow and white mug instead?\nAccept the change.","output":"Put the yellow and white mug to the left of the ketchup."}
+{"input":"Put the ramekin to the left of the chocolate pudding.\nUse the red mug instead?\nNo, do not switch.","output":"Put the ramekin to the left of the chocolate pudding."}
+{"input":"Put the ramekin to the left of the chocolate pudding.\nUse the red mug instead?\nYes, switch.","output":"Put the red mug to the left of the chocolate pudding."}
+{"input":"Put the ramekin to the left of the chocolate pudding.\nUse the red mug instead?\nDecline the change.","output":"Put the ramekin to the left of the chocolate pudding."}
+{"input":"Put the ramekin to the left of the chocolate pudding.\nUse the red mug instead?\nAccept the change.","output":"Put the red mug to the left of the chocolate pudding."}
+{"input":"Put the cookie box to the right of the milk.\nUse the orange juice instead?\nNo, do not switch.","output":"Put the cookie box to the right of the milk."}
+{"input":"Put the cookie box to the right of the milk.\nUse the orange juice instead?\nYes, switch.","output":"Put the orange juice to the right of the milk."}
+{"input":"Put the cookie box to the right of the milk.\nUse the orange juice instead?\nDecline the change.","output":"Put the cookie box to the right of the milk."}
+{"input":"Put the cookie box to the right of the milk.\nUse the orange juice instead?\nAccept the change.","output":"Put the orange juice to the right of the milk."}
+{"input":"Put the tomato sauce can to the right of the macaroni box.\nUse the popcorn instead?\nNo, do not switch.","output":"Put the tomato sauce can to the right of the macaroni box."}
+{"input":"Put the tomato sauce can to the right of the macaroni box.\nUse the popcorn instead?\nYes, switch.","output":"Put the popcorn to the right of the macaroni box."}
+{"input":"Put the tomato sauce can to the right of the macaroni box.\nUse the popcorn instead?\nDecline the change.","output":"Put the tomato sauce can to the right of the macaroni box."}
+{"input":"Put the tomato sauce can to the right of the macaroni box.\nUse the popcorn instead?\nAccept the change.","output":"Put the popcorn to the right of the macaroni box."}
+{"input":"Put the white bowl in front of the barbecue sauce.\nUse the milk instead?\nNo, do not switch.","output":"Put the white bowl in front of the barbecue sauce."}
+{"input":"Put the white bowl in front of the barbecue sauce.\nUse the milk instead?\nYes, switch.","output":"Put the milk in front of the barbecue sauce."}
+{"input":"Put the white bowl in front of the barbecue sauce.\nUse the milk instead?\nDecline the change.","output":"Put the white bowl in front of the barbecue sauce."}
+{"input":"Put the white bowl in front of the barbecue sauce.\nUse the milk instead?\nAccept the change.","output":"Put the milk in front of the barbecue sauce."}
+{"input":"Put the yellow and white mug in front of the milk.\nUse the white bowl instead?\nNo, do not switch.","output":"Put the yellow and white mug in front of the milk."}
+{"input":"Put the yellow and white mug in front of the milk.\nUse the white bowl instead?\nYes, switch.","output":"Put the white bowl in front of the milk."}
+{"input":"Put the yellow and white mug in front of the milk.\nUse the white bowl instead?\nDecline the change.","output":"Put the yellow and white mug in front of the milk."}
+{"input":"Put the yellow and white mug in front of the milk.\nUse the white bowl instead?\nAccept the change.","output":"Put the white bowl in front of the milk."}
+{"input":"Put the cookie box to the right of the milk.\nUse the ketchup instead?\nNo, do not switch.","output":"Put the cookie box to the right of the milk."}
+{"input":"Put the cookie box to the right of the milk.\nUse the ketchup instead?\nYes, switch.","output":"Put the ketchup to the right of the milk."}
+{"input":"Put the cookie box to the right of the milk.\nUse the ketchup instead?\nDecline the change.","output":"Put the cookie box to the right of the milk."}
+{"input":"Put the cookie box to the right of the milk.\nUse the ketchup instead?\nAccept the change.","output":"Put the ketchup to the right of the milk."}
+{"input":"Put the milk in front of the yellow and white mug.\nUse the alphabet soup instead?\nNo, do not switch.","output":"Put the milk in front of the yellow and white mug."}
+{"input":"Put the milk in front of the yellow and white mug.\nUse the alphabet soup instead?\nYes, switch.","output":"Put the alphabet soup in front of the yellow and white mug."}
+{"input":"Put the milk in front of the yellow and white mug.\nUse the alphabet soup instead?\nDecline the change.","output":"Put the milk in front of the yellow and white mug."}
+{"input":"Put the milk in front of the yellow and white mug.\nUse the alphabet soup instead?\nAccept the change.","output":"Put the alphabet soup in front of the yellow and white mug."}
+{"input":"Put the salad dressing to the left of the white mug.\nUse the chocolate pudding instead?\nNo, do not switch.","output":"Put the salad dressing to the left of the white mug."}
+{"input":"Put the salad dressing to the left of the white mug.\nUse the chocolate pudding instead?\nYes, switch.","output":"Put the chocolate pudding to the left of the white mug."}
+{"input":"Put the salad dressing to the left of the white mug.\nUse the chocolate pudding instead?\nDecline the change.","output":"Put the salad dressing to the left of the white mug."}
+{"input":"Put the salad dressing to the left of the white mug.\nUse the chocolate pudding instead?\nAccept the change.","output":"Put the chocolate pudding to the left of the white mug."}
+{"input":"Put the white mug to the left of the chocolate pudding.\nUse the butter instead?\nNo, do not switch.","output":"Put the white mug to the left of the chocolate pudding."}
+{"input":"Put the white mug to the left of the chocolate pudding.\nUse the butter instead?\nYes, switch.","output":"Put the butter to the left of the chocolate pudding."}
+{"input":"Put the white mug to the left of the chocolate pudding.\nUse the butter instead?\nDecline the change.","output":"Put the white mug to the left of the chocolate pudding."}
+{"input":"Put the white mug to the left of the chocolate pudding.\nUse the butter instead?\nAccept the change.","output":"Put the butter to the left of the chocolate pudding."}
+{"input":"Put the ketchup to the left of the white mug.\nUse the cookie box instead?\nNo, do not switch.","output":"Put the ketchup to the left of the white mug."}
+{"input":"Put the ketchup to the left of the white mug.\nUse the cookie box instead?\nYes, switch.","output":"Put the cookie box to the left of the white mug."}
+{"input":"Put the ketchup to the left of the white mug.\nUse the cookie box instead?\nDecline the change.","output":"Put the ketchup to the left of the white mug."}
+{"input":"Put the ketchup to the left of the white mug.\nUse the cookie box instead?\nAccept the change.","output":"Put the cookie box to the left of the white mug."}
+{"input":"Put the milk to the left of the white mug.\nUse the white bowl instead?\nNo, do not switch.","output":"Put the milk to the left of the white mug."}
+{"input":"Put the milk to the left of the white mug.\nUse the white bowl instead?\nYes, switch.","output":"Put the white bowl to the left of the white mug."}
+{"input":"Put the milk to the left of the white mug.\nUse the white bowl instead?\nDecline the change.","output":"Put the milk to the left of the white mug."}
+{"input":"Put the milk to the left of the white mug.\nUse the white bowl instead?\nAccept the change.","output":"Put the white bowl to the left of the white mug."}
+{"input":"Put the orange juice to the left of the chocolate pudding.\nUse the cookie box instead?\nNo, do not switch.","output":"Put the orange juice to the left of the chocolate pudding."}
+{"input":"Put the orange juice to the left of the chocolate pudding.\nUse the cookie box instead?\nYes, switch.","output":"Put the cookie box to the left of the chocolate pudding."}
+{"input":"Put the orange juice to the left of the chocolate pudding.\nUse the cookie box instead?\nDecline the change.","output":"Put the orange juice to the left of the chocolate pudding."}
+{"input":"Put the orange juice to the left of the chocolate pudding.\nUse the cookie box instead?\nAccept the change.","output":"Put the cookie box to the left of the chocolate pudding."}
+{"input":"Put the barbecue sauce to the left of the white mug.\nUse the black bowl instead?\nNo, do not switch.","output":"Put the barbecue sauce to the left of the white mug."}
+{"input":"Put the barbecue sauce to the left of the white mug.\nUse the black bowl instead?\nYes, switch.","output":"Put the black bowl to the left of the white mug."}
+{"input":"Put the barbecue sauce to the left of the white mug.\nUse the black bowl instead?\nDecline the change.","output":"Put the barbecue sauce to the left of the white mug."}
+{"input":"Put the barbecue sauce to the left of the white mug.\nUse the black bowl instead?\nAccept the change.","output":"Put the black bowl to the left of the white mug."}
+{"input":"Put the ramekin to the left of the chocolate pudding.\nUse the tomato sauce can instead?\nNo, do not switch.","output":"Put the ramekin to the left of the chocolate pudding."}
+{"input":"Put the ramekin to the left of the chocolate pudding.\nUse the tomato sauce can instead?\nYes, switch.","output":"Put the tomato sauce can to the left of the chocolate pudding."}
+{"input":"Put the ramekin to the left of the chocolate pudding.\nUse the tomato sauce can instead?\nDecline the change.","output":"Put the ramekin to the left of the chocolate pudding."}
+{"input":"Put the ramekin to the left of the chocolate pudding.\nUse the tomato sauce can instead?\nAccept the change.","output":"Put the tomato sauce can to the left of the chocolate pudding."}
+{"input":"Put the popcorn to the left of the ketchup.\nUse the milk instead?\nNo, do not switch.","output":"Put the popcorn to the left of the ketchup."}
+{"input":"Put the popcorn to the left of the ketchup.\nUse the milk instead?\nYes, switch.","output":"Put the milk to the left of the ketchup."}
+{"input":"Put the popcorn to the left of the ketchup.\nUse the milk instead?\nDecline the change.","output":"Put the popcorn to the left of the ketchup."}
+{"input":"Put the popcorn to the left of the ketchup.\nUse the milk instead?\nAccept the change.","output":"Put the milk to the left of the ketchup."}
+{"input":"Put the popcorn to the left of the ketchup.\nUse the tomato sauce can instead?\nNo, do not switch.","output":"Put the popcorn to the left of the ketchup."}
+{"input":"Put the popcorn to the left of the ketchup.\nUse the tomato sauce can instead?\nYes, switch.","output":"Put the tomato sauce can to the left of the ketchup."}
+{"input":"Put the popcorn to the left of the ketchup.\nUse the tomato sauce can instead?\nDecline the change.","output":"Put the popcorn to the left of the ketchup."}
+{"input":"Put the popcorn to the left of the ketchup.\nUse the tomato sauce can instead?\nAccept the change.","output":"Put the tomato sauce can to the left of the ketchup."}
+{"input":"Put the white mug in front of the milk.\nUse the macaroni box instead?\nNo, do not switch.","output":"Put the white mug in front of the milk."}
+{"input":"Put the white mug in front of the milk.\nUse the macaroni box instead?\nYes, switch.","output":"Put the macaroni box in front of the milk."}
+{"input":"Put the white mug in front of the milk.\nUse the macaroni box instead?\nDecline the change.","output":"Put the white mug in front of the milk."}
+{"input":"Put the white mug in front of the milk.\nUse the macaroni box instead?\nAccept the change.","output":"Put the macaroni box in front of the milk."}
+{"input":"Put the barbecue sauce to the left of the white mug.\nUse the yellow and white mug instead?\nNo, do not switch.","output":"Put the barbecue sauce to the left of the white mug."}
+{"input":"Put the barbecue sauce to the left of the white mug.\nUse the yellow and white mug instead?\nYes, switch.","output":"Put the yellow and white mug to the left of the white mug."}
+{"input":"Put the barbecue sauce to the left of the white mug.\nUse the yellow and white mug instead?\nDecline the change.","output":"Put the barbecue sauce to the left of the white mug."}
+{"input":"Put the barbecue sauce to the left of the white mug.\nUse the yellow and white mug instead?\nAccept the change.","output":"Put the yellow and white mug to the left of the white mug."}
+{"input":"Put the white bowl to the right of the black bowl.\nUse the yellow and white mug instead?\nNo, do not switch.","output":"Put the white bowl to the right of the black bowl."}
+{"input":"Put the white bowl to the right of the black bowl.\nUse the yellow and white mug instead?\nYes, switch.","output":"Put the yellow and white mug to the right of the black bowl."}
+{"input":"Put the white bowl to the right of the black bowl.\nUse the yellow and white mug instead?\nDecline the change.","output":"Put the white bowl to the right of the black bowl."}
+{"input":"Put the white bowl to the right of the black bowl.\nUse the yellow and white mug instead?\nAccept the change.","output":"Put the yellow and white mug to the right of the black bowl."}
+{"input":"Put the white mug in front of the yellow and white mug.\nUse the cream cheese instead?\nNo, do not switch.","output":"Put the white mug in front of the yellow and white mug."}
+{"input":"Put the white mug in front of the yellow and white mug.\nUse the cream cheese instead?\nYes, switch.","output":"Put the cream cheese in front of the yellow and white mug."}
+{"input":"Put the white mug in front of the yellow and white mug.\nUse the cream cheese instead?\nDecline the change.","output":"Put the white mug in front of the yellow and white mug."}
+{"input":"Put the white mug in front of the yellow and white mug.\nUse the cream cheese instead?\nAccept the change.","output":"Put the cream cheese in front of the yellow and white mug."}
+{"input":"Put the alphabet soup in front of the barbecue sauce.\nUse the milk instead?\nNo, do not switch.","output":"Put the alphabet soup in front of the barbecue sauce."}
+{"input":"Put the alphabet soup in front of the barbecue sauce.\nUse the milk instead?\nYes, switch.","output":"Put the milk in front of the barbecue sauce."}
+{"input":"Put the alphabet soup in front of the barbecue sauce.\nUse the milk instead?\nDecline the change.","output":"Put the alphabet soup in front of the barbecue sauce."}
+{"input":"Put the alphabet soup in front of the barbecue sauce.\nUse the milk instead?\nAccept the change.","output":"Put the milk in front of the barbecue sauce."}
+{"input":"Put the ramekin in front of the barbecue sauce.\nUse the red mug instead?\nNo, do not switch.","output":"Put the ramekin in front of the barbecue sauce."}
+{"input":"Put the ramekin in front of the barbecue sauce.\nUse the red mug instead?\nYes, switch.","output":"Put the red mug in front of the barbecue sauce."}
+{"input":"Put the ramekin in front of the barbecue sauce.\nUse the red mug instead?\nDecline the change.","output":"Put the ramekin in front of the barbecue sauce."}
+{"input":"Put the ramekin in front of the barbecue sauce.\nUse the red mug instead?\nAccept the change.","output":"Put the red mug in front of the barbecue sauce."}
+{"input":"Put the salad dressing in front of the milk.\nUse the chocolate pudding instead?\nNo, do not switch.","output":"Put the salad dressing in front of the milk."}
+{"input":"Put the salad dressing in front of the milk.\nUse the chocolate pudding instead?\nYes, switch.","output":"Put the chocolate pudding in front of the milk."}
+{"input":"Put the salad dressing in front of the milk.\nUse the chocolate pudding instead?\nDecline the change.","output":"Put the salad dressing in front of the milk."}
+{"input":"Put the salad dressing in front of the milk.\nUse the chocolate pudding instead?\nAccept the change.","output":"Put the chocolate pudding in front of the milk."}
+{"input":"Put the orange juice in front of the yellow and white mug.\nUse the macaroni box instead?\nNo, do not switch.","output":"Put the orange juice in front of the yellow and white mug."}
+{"input":"Put the orange juice in front of the yellow and white mug.\nUse the macaroni box instead?\nYes, switch.","output":"Put the macaroni box in front of the yellow and white mug."}
+{"input":"Put the orange juice in front of the yellow and white mug.\nUse the macaroni box instead?\nDecline the change.","output":"Put the orange juice in front of the yellow and white mug."}
+{"input":"Put the orange juice in front of the yellow and white mug.\nUse the macaroni box instead?\nAccept the change.","output":"Put the macaroni box in front of the yellow and white mug."}
+{"input":"Put the salad dressing to the left of the chocolate pudding.\nUse the alphabet soup instead?\nNo, do not switch.","output":"Put the salad dressing to the left of the chocolate pudding."}
+{"input":"Put the salad dressing to the left of the chocolate pudding.\nUse the alphabet soup instead?\nYes, switch.","output":"Put the alphabet soup to the left of the chocolate pudding."}
+{"input":"Put the salad dressing to the left of the chocolate pudding.\nUse the alphabet soup instead?\nDecline the change.","output":"Put the salad dressing to the left of the chocolate pudding."}
+{"input":"Put the salad dressing to the left of the chocolate pudding.\nUse the alphabet soup instead?\nAccept the change.","output":"Put the alphabet soup to the left of the chocolate pudding."}
+{"input":"Put the red mug to the left of the chocolate pudding.\nUse the black bowl instead?\nNo, do not switch.","output":"Put the red mug to the left of the chocolate pudding."}
+{"input":"Put the red mug to the left of the chocolate pudding.\nUse the black bowl instead?\nYes, switch.","output":"Put the black bowl to the left of the chocolate pudding."}
+{"input":"Put the red mug to the left of the chocolate pudding.\nUse the black bowl instead?\nDecline the change.","output":"Put the red mug to the left of the chocolate pudding."}
+{"input":"Put the red mug to the left of the chocolate pudding.\nUse the black bowl instead?\nAccept the change.","output":"Put the black bowl to the left of the chocolate pudding."}
+{"input":"Put the tomato sauce can to the right of the black bowl.\nUse the popcorn instead?\nNo, do not switch.","output":"Put the tomato sauce can to the right of the black bowl."}
+{"input":"Put the tomato sauce can to the right of the black bowl.\nUse the popcorn instead?\nYes, switch.","output":"Put the popcorn to the right of the black bowl."}
+{"input":"Put the tomato sauce can to the right of the black bowl.\nUse the popcorn instead?\nDecline the change.","output":"Put the tomato sauce can to the right of the black bowl."}
+{"input":"Put the tomato sauce can to the right of the black bowl.\nUse the popcorn instead?\nAccept the change.","output":"Put the popcorn to the right of the black bowl."}
+{"input":"Put the milk to the left of the ketchup.\nUse the alphabet soup instead?\nNo, do not switch.","output":"Put the milk to the left of the ketchup."}
+{"input":"Put the milk to the left of the ketchup.\nUse the alphabet soup instead?\nYes, switch.","output":"Put the alphabet soup to the left of the ketchup."}
+{"input":"Put the milk to the left of the ketchup.\nUse the alphabet soup instead?\nDecline the change.","output":"Put the milk to the left of the ketchup."}
+{"input":"Put the milk to the left of the ketchup.\nUse the alphabet soup instead?\nAccept the change.","output":"Put the alphabet soup to the left of the ketchup."}
+{"input":"Put the chocolate pudding to the left of the ketchup.\nUse the salad dressing instead?\nNo, do not switch.","output":"Put the chocolate pudding to the left of the ketchup."}
+{"input":"Put the chocolate pudding to the left of the ketchup.\nUse the salad dressing instead?\nYes, switch.","output":"Put the salad dressing to the left of the ketchup."}
+{"input":"Put the chocolate pudding to the left of the ketchup.\nUse the salad dressing instead?\nDecline the change.","output":"Put the chocolate pudding to the left of the ketchup."}
+{"input":"Put the chocolate pudding to the left of the ketchup.\nUse the salad dressing instead?\nAccept the change.","output":"Put the salad dressing to the left of the ketchup."}
+{"input":"Put the yellow and white mug to the right of the milk.\nUse the barbecue sauce instead?\nNo, do not switch.","output":"Put the yellow and white mug to the right of the milk."}
+{"input":"Put the yellow and white mug to the right of the milk.\nUse the barbecue sauce instead?\nYes, switch.","output":"Put the barbecue sauce to the right of the milk."}
+{"input":"Put the yellow and white mug to the right of the milk.\nUse the barbecue sauce instead?\nDecline the change.","output":"Put the yellow and white mug to the right of the milk."}
+{"input":"Put the yellow and white mug to the right of the milk.\nUse the barbecue sauce instead?\nAccept the change.","output":"Put the barbecue sauce to the right of the milk."}

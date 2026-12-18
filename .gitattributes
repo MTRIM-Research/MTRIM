@@ -1,0 +1,4 @@
+* -text
+*.npz binary
+*.safetensors binary
+*.zip binary

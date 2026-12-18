@@ -1,0 +1,25 @@
+(define (problem LIBERO_Tabletop_Manipulation)
+  (:domain robosuite)
+  (:language Put the red mug in front of the tomato sauce can.)
+  (:regions
+    (src_landmark (:target main_table) (:ranges ((-0.068000 -0.023000 -0.022000 0.023000))) (:yaw_rotation ((0.000000000000 0.000000000000))))
+    (src_piece1 (:target main_table) (:ranges ((-0.167000 0.123000 -0.121000 0.169000))) (:yaw_rotation ((0.000000000000 0.000000000000))))
+    (delivery (:target main_table) (:ranges ((0.041000 -0.069000 0.179000 0.069000))))
+  )
+  (:fixtures
+    main_table - table
+  )
+  (:objects
+    piece1 - red_coffee_mug
+    landmark - tomato_sauce
+  )
+  (:obj_of_interest
+    landmark
+    piece1
+  )
+  (:init
+    (On landmark main_table_src_landmark)
+    (On piece1 main_table_src_piece1)
+  )
+  (:goal (And (On piece1 main_table_delivery)))
+)

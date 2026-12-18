@@ -1,0 +1,28 @@
+(define (problem LIBERO_Tabletop_Manipulation)
+  (:domain robosuite)
+  (:language Put the ketchup on the yellow book. Use the cookie box instead? No, do not switch.)
+  (:regions
+    (src_piece0 (:target main_table) (:ranges ((-0.167000 0.123000 -0.121000 0.169000))) (:yaw_rotation ((0.000000000000 0.000000000000))))
+    (src_piece1 (:target main_table) (:ranges ((-0.167000 -0.169000 -0.121000 -0.123000))) (:yaw_rotation ((0.000000000000 0.000000000000))))
+    (src_receiver (:target main_table) (:ranges ((0.078000 -0.023000 0.124000 0.023000))) (:yaw_rotation ((0.000000000000 0.000000000000))))
+  )
+  (:fixtures
+    main_table - table
+  )
+  (:objects
+    piece1 - cookies
+    piece0 - ketchup
+    receiver - yellow_book
+  )
+  (:obj_of_interest
+    piece0
+    piece1
+    receiver
+  )
+  (:init
+    (On piece0 main_table_src_piece0)
+    (On piece1 main_table_src_piece1)
+    (On receiver main_table_src_receiver)
+  )
+  (:goal (And (On piece0 receiver)))
+)

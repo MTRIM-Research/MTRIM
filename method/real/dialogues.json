@@ -1,0 +1,6 @@
+[
+ "Grasp the green box without lifting it.\nUse the yellow box instead?\nNo, do not switch.",
+ "Grasp the green box without lifting it.\nUse the yellow box instead?\nYes, switch.",
+ "Grasp the yellow box without lifting it.\nUse the green box instead?\nNo, do not switch.",
+ "Grasp the yellow box without lifting it.\nUse the green box instead?\nYes, switch."
+]

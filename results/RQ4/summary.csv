@@ -1,0 +1,7 @@
+model,method,decisions,front,wrist,both_A,both_B,both,wrong,background_only,inner,outer,both_G,both_Y,both_goals_per_pair
+molmo,dialogue,100,0,50,0,0,0,50,50,0,0,0,0,0
+molmo,rewrite,100,50,75,0,25,25,25,50,0,25,25,0,0
+molmo,mtrim,100,50,100,25,25,50,0,50,50,50,25,25,0
+r15,dialogue,100,100,100,50,50,100,0,0,100,100,50,50,50
+r15,rewrite,100,100,100,50,50,100,0,0,100,100,50,50,50
+r15,mtrim,100,100,100,50,50,100,0,0,100,100,50,50,50

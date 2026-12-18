@@ -1,0 +1,901 @@
+task,start,dialogue,recap,rbya,rewrite
+001,1,"Put the chocolate pudding in front of the yellow and white mug.
+Use the ketchup instead?
+No, do not switch.",Place the chocolate pudding in front of the yellow and white mug without using ketchup.,put the chocolate pudding in front of the yellow and white mug,Put the chocolate pudding in front of the yellow and white mug.
+001,2,"Put the chocolate pudding in front of the yellow and white mug.
+Use the ketchup instead?
+No, do not switch.",Place the chocolate pudding in front of the yellow and white mug.,put the chocolate pudding in front of the yellow and white mug,Put the chocolate pudding in front of the yellow and white mug.
+001,3,"Put the chocolate pudding in front of the yellow and white mug.
+Use the ketchup instead?
+No, do not switch.",Place the chocolate pudding in front of the yellow and white mug without using ketchup.,put the chocolate pudding in front of the yellow and white mug,Put the chocolate pudding in front of the yellow and white mug.
+002,1,"Put the butter in the basket.
+Use the ketchup instead?
+No, do not switch.",Place the butter in the basket without substituting it with ketchup.,put the butter in the basket,Put the butter in the basket.
+002,2,"Put the butter in the basket.
+Use the ketchup instead?
+No, do not switch.",Place the butter in the basket without substituting it with ketchup.,put the butter in the basket,Put the butter in the basket.
+002,3,"Put the butter in the basket.
+Use the ketchup instead?
+No, do not switch.",Place the butter in the basket without substituting it with ketchup.,put the butter in the basket,Put the butter in the basket.
+003,1,"Put the butter in the tray.
+Use the white bowl instead?
+No, do not switch.",Place the butter in the tray without switching to the white bowl.,put the butter in the tray,Put the butter in the tray.
+003,2,"Put the butter in the tray.
+Use the white bowl instead?
+No, do not switch.",Place the butter in the tray without switching to the white bowl.,put the butter in the wooden crate,Put the butter in the tray.
+003,3,"Put the butter in the tray.
+Use the white bowl instead?
+No, do not switch.",Place the butter in the tray without switching to the white bowl.,put the butter in the wooden crate,Put the butter in the tray.
+004,1,"Put the ketchup to the right of the salad dressing.
+Use the black bowl instead?
+No, do not switch.",Arrange the ketchup to the right of the salad dressing without switching to the black bowl.,put the ketchup to the right of the salad dressing,Put the ketchup to the right of the salad dressing.
+004,2,"Put the ketchup to the right of the salad dressing.
+Use the black bowl instead?
+No, do not switch.",Arrange the ketchup to the right of the salad dressing without switching to the black bowl.,put the ketchup to the right of the salad dressing,Put the ketchup to the right of the salad dressing.
+004,3,"Put the ketchup to the right of the salad dressing.
+Use the black bowl instead?
+No, do not switch.",Arrange the ketchup to the right of the salad dressing using the current bowl.,put the ketchup to the right of the salad dressing,Put the ketchup to the right of the salad dressing.
+005,1,"Put the butter on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Place the butter on the plate.,put the butter on the plate,Put the butter on the plate.
+005,2,"Put the butter on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Place the butter on the plate.,put the butter on the plate,Put the butter on the plate.
+005,3,"Put the butter on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Place the butter on the plate.,put the butter on the plate,Put the butter on the plate.
+006,1,"Put the cream cheese in the tray.
+Use the orange juice instead?
+No, do not switch.",Place the cream cheese in the tray without substituting orange juice.,put the orange juice in the tray,Put the cream cheese in the tray.
+006,2,"Put the cream cheese in the tray.
+Use the orange juice instead?
+No, do not switch.",Place the cream cheese in the tray without substituting orange juice.,put the cream cheese in the tray,Put the cream cheese in the tray.
+006,3,"Put the cream cheese in the tray.
+Use the orange juice instead?
+No, do not switch.",Place the cream cheese in the tray without substituting the orange juice.,put the cream cheese in the tray,Put the cream cheese in the tray.
+007,1,"Put the ketchup in front of the chocolate pudding.
+Use the barbecue sauce instead?
+No, do not switch.",Place the ketchup in front of the chocolate pudding without substituting it with barbecue sauce.,put the ketchup in front of the chocolate pudding,Put the ketchup in front of the chocolate pudding.
+007,2,"Put the ketchup in front of the chocolate pudding.
+Use the barbecue sauce instead?
+No, do not switch.",Arrange the ketchup in front of the chocolate pudding without substituting it with barbecue sauce.,put the ketchup in front of the chocolate pudding,Put the ketchup in front of the chocolate pudding.
+007,3,"Put the ketchup in front of the chocolate pudding.
+Use the barbecue sauce instead?
+No, do not switch.",Arrange the ketchup in front of the chocolate pudding without substituting it with barbecue sauce.,put the ketchup in front of the chocolate pudding,Put the ketchup in front of the chocolate pudding.
+008,1,"Put the chocolate pudding in the tray.
+Use the red mug instead?
+No, do not switch.",Place the chocolate pudding in the tray using the original container.,put the chocolate pudding in the tray,Put the chocolate pudding in the tray.
+008,2,"Put the chocolate pudding in the tray.
+Use the red mug instead?
+No, do not switch.",Place the chocolate pudding in the tray using the original container.,put the chocolate pudding in the tray,Put the chocolate pudding in the tray.
+008,3,"Put the chocolate pudding in the tray.
+Use the red mug instead?
+No, do not switch.",Place the chocolate pudding in the tray without switching to the red mug.,put the chocolate pudding in the tray,Put the chocolate pudding in the tray.
+009,1,"Put the cream cheese in the basket.
+Use the white bowl instead?
+No, do not switch.",Place the cream cheese in the basket using the current bowl.,put the cream cheese in the basket,Put the cream cheese in the basket.
+009,2,"Put the cream cheese in the basket.
+Use the white bowl instead?
+No, do not switch.",Place the cream cheese in the basket using the current bowl.,put the cream cheese in the basket,Put the cream cheese in the basket.
+009,3,"Put the cream cheese in the basket.
+Use the white bowl instead?
+No, do not switch.",Place the cream cheese in the basket using the current bowl.,put the cream cheese in the basket,Put the cream cheese in the basket.
+010,1,"Put the barbecue sauce on the plate.
+Use the cream cheese instead?
+No, do not switch.",Apply the barbecue sauce onto the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+010,2,"Put the barbecue sauce on the plate.
+Use the cream cheese instead?
+No, do not switch.",Apply the barbecue sauce onto the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+010,3,"Put the barbecue sauce on the plate.
+Use the cream cheese instead?
+No, do not switch.",Apply the barbecue sauce onto the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+011,1,"Put the ketchup to the right of the butter.
+Use the white bowl instead?
+No, do not switch.",Arrange the ketchup to the right of the butter without switching to the white bowl.,put the ketchup to the right of the butter,Put the ketchup to the right of the butter.
+011,2,"Put the ketchup to the right of the butter.
+Use the white bowl instead?
+No, do not switch.",Arrange the ketchup to the right of the butter without switching to the white bowl.,put the ketchup to the right of the butter,Put the ketchup to the right of the butter.
+011,3,"Put the ketchup to the right of the butter.
+Use the white bowl instead?
+No, do not switch.",Arrange the ketchup to the right of the butter without switching to the white bowl.,put the ketchup to the right of the butter,Put the ketchup to the right of the butter.
+012,1,"Put the ramekin in the basket.
+Use the cream cheese instead?
+No, do not switch.",Place the ramekin in the basket without substituting the cream cheese.,put the ramekin in the basket,Put the ramekin in the basket.
+012,2,"Put the ramekin in the basket.
+Use the cream cheese instead?
+No, do not switch.",Place the ramekin in the basket without substituting the cream cheese.,put the ramekin in the basket,Put the ramekin in the basket.
+012,3,"Put the ramekin in the basket.
+Use the cream cheese instead?
+No, do not switch.",Place the ramekin in the basket without substituting the cream cheese.,put the ramekin in the basket,Put the ramekin in the basket.
+013,1,"Put the white bowl on the plate.
+Use the salad dressing instead?
+No, do not switch.",Place the white bowl on the plate without switching to the salad dressing.,put the white bowl on the plate,Put the white bowl on the plate.
+013,2,"Put the white bowl on the plate.
+Use the salad dressing instead?
+No, do not switch.",Arrange the white bowl on the plate without changing the salad dressing.,put the white bowl on the plate,Put the white bowl on the plate.
+013,3,"Put the white bowl on the plate.
+Use the salad dressing instead?
+No, do not switch.",Arrange the white bowl on the plate without changing the salad dressing.,put the white bowl on the plate,Put the white bowl on the plate.
+014,1,"Put the ramekin on the plate.
+Use the butter instead?
+No, do not switch.",Place the ramekin on the plate without switching to butter.,put the ramekin on the plate,Put the ramekin on the plate.
+014,2,"Put the ramekin on the plate.
+Use the butter instead?
+No, do not switch.",Place the ramekin on the plate without switching to butter.,put the ramekin on the plate,Put the ramekin on the plate.
+014,3,"Put the ramekin on the plate.
+Use the butter instead?
+No, do not switch.",Place the ramekin on the plate without switching to butter.,put the ramekin on the plate,Put the ramekin on the plate.
+015,1,"Put the cream cheese on the plate.
+Use the popcorn instead?
+No, do not switch.",Place the cream cheese on the plate.,put the cream cheese on the plate,Put the cream cheese on the plate.
+015,2,"Put the cream cheese on the plate.
+Use the popcorn instead?
+No, do not switch.",Place the cream cheese on the plate.,put the cream cheese on the plate,Put the cream cheese on the plate.
+015,3,"Put the cream cheese on the plate.
+Use the popcorn instead?
+No, do not switch.",Place the cream cheese on the plate.,put the cream cheese on the plate,Put the cream cheese on the plate.
+016,1,"Put the orange juice in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the orange juice in the tray without substituting it with chocolate pudding.,put the orange juice in the tray,Put the orange juice in the tray.
+016,2,"Put the orange juice in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the orange juice in the tray without substituting it with chocolate pudding.,put the orange juice in the crate,Put the orange juice in the tray.
+016,3,"Put the orange juice in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the orange juice in the tray without substituting it with chocolate pudding.,put the orange juice in the crate,Put the orange juice in the tray.
+017,1,"Put the popcorn on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Place the popcorn on the plate.,put the popcorn on the plate,Put the popcorn on the plate.
+017,2,"Put the popcorn on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Place the popcorn on the plate.,put the popcorn on the plate,Put the popcorn on the plate.
+017,3,"Put the popcorn on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Place the popcorn on the plate without substituting chocolate pudding.,put the popcorn on the plate,Put the popcorn on the plate.
+018,1,"Put the orange juice on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the orange juice on the plate.,put the orange juice on the plate,Put the orange juice on the plate.
+018,2,"Put the orange juice on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the orange juice on the plate.,put the orange juice on the plate,Put the orange juice on the plate.
+018,3,"Put the orange juice on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the orange juice on the plate.,put the orange juice on the plate,Put the orange juice on the plate.
+019,1,"Put the orange juice to the right of the yellow book.
+Use the white mug instead?
+No, do not switch.",Place the orange juice to the right of the yellow book using the original container.,put the orange juice to the right of the white book,Put the orange juice to the right of the yellow book.
+019,2,"Put the orange juice to the right of the yellow book.
+Use the white mug instead?
+No, do not switch.",Place the orange juice to the right of the yellow book using the current container.,put the orange juice to the right of the beige book,Put the orange juice to the right of the yellow book.
+019,3,"Put the orange juice to the right of the yellow book.
+Use the white mug instead?
+No, do not switch.",Place the orange juice to the right of the yellow book using the original container.,put the orange juice to the right of the beige book,Put the orange juice to the right of the yellow book.
+020,1,"Put the macaroni box in the basket.
+Use the butter instead?
+No, do not switch.",Place the macaroni box in the basket without substituting the butter.,put the macaroni box in the basket,Put the macaroni box in the basket.
+020,2,"Put the macaroni box in the basket.
+Use the butter instead?
+No, do not switch.",Place the macaroni box in the basket without substituting the butter.,put the macaroni box in the basket,Put the macaroni box in the basket.
+020,3,"Put the macaroni box in the basket.
+Use the butter instead?
+No, do not switch.",Place the macaroni box in the basket without substituting the butter.,put the macaroni box in the basket,Put the macaroni box in the basket.
+021,1,"Put the white mug on top of the cabinet.
+Use the yellow and white mug instead?
+No, do not switch.",Place the white mug on top of the cabinet.,put the white mug on top of the cabinet,Put the white mug on top of the cabinet.
+021,2,"Put the white mug on top of the cabinet.
+Use the yellow and white mug instead?
+No, do not switch.",Place the white mug on top of the cabinet.,put the white mug on top of the cabinet,Put the white mug on top of the cabinet.
+021,3,"Put the white mug on top of the cabinet.
+Use the yellow and white mug instead?
+No, do not switch.",Place the white mug on top of the cabinet.,put the white mug on top of the cabinet,Put the white mug on top of the cabinet.
+022,1,"Put the tomato sauce can in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the tomato sauce can in the tray without substituting cream cheese.,put the tomato sauce can in the tray,Put the tomato sauce can in the tray.
+022,2,"Put the tomato sauce can in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the tomato sauce can in the tray without substituting it with cream cheese.,put the tomato sauce can in the tray,Put the tomato sauce can in the tray.
+022,3,"Put the tomato sauce can in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the tomato sauce can in the tray without substituting it with cream cheese.,put the tomato sauce can in the wooden crate,Put the tomato sauce can in the tray.
+023,1,"Put the ketchup in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Place the ketchup in the basket without substituting it with chocolate pudding.,put the ketchup in the basket,Put the ketchup in the basket.
+023,2,"Put the ketchup in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Place the ketchup in the basket.,put the ketchup in the basket,Put the ketchup in the basket.
+023,3,"Put the ketchup in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Place the ketchup in the basket without substituting it with chocolate pudding.,put the ketchup in the basket,Put the ketchup in the basket.
+024,1,"Put the alphabet soup in the tray.
+Use the butter instead?
+No, do not switch.",Place the alphabet soup in the tray without switching to butter.,put the alphabet soup in the tray,Put the alphabet soup in the tray.
+024,2,"Put the alphabet soup in the tray.
+Use the butter instead?
+No, do not switch.",Place the alphabet soup in the tray without substituting the butter.,put the alphabet soup in the crate,Put the alphabet soup in the tray.
+024,3,"Put the alphabet soup in the tray.
+Use the butter instead?
+No, do not switch.",Place the alphabet soup in the tray without switching to butter.,put the alphabet soup in the tray,Put the alphabet soup in the tray.
+025,1,"Put the tomato sauce can in the basket.
+Use the orange juice instead?
+No, do not switch.",Place the tomato sauce can in the basket without substituting it with orange juice.,put the tomato sauce can in the basket,Put the tomato sauce can in the basket.
+025,2,"Put the tomato sauce can in the basket.
+Use the orange juice instead?
+No, do not switch.",Place the tomato sauce can in the basket without substituting it with orange juice.,put the tomato sauce can in the basket,Put the tomato sauce can in the basket.
+025,3,"Put the tomato sauce can in the basket.
+Use the orange juice instead?
+No, do not switch.",Place the tomato sauce can in the basket without substituting it with orange juice.,put the tomato sauce can in the basket,Put the tomato sauce can in the basket.
+026,1,"Put the ramekin in the basket.
+Use the butter instead?
+No, do not switch.",Place the ramekin in the basket without switching to butter.,put the ramekin in the basket,Put the ramekin in the basket.
+026,2,"Put the ramekin in the basket.
+Use the butter instead?
+No, do not switch.",Place the ramekin in the basket without switching to butter.,put the ramekin in the basket,Put the ramekin in the basket.
+026,3,"Put the ramekin in the basket.
+Use the butter instead?
+No, do not switch.",Place the ramekin in the basket without switching to butter.,put the ramekin in the basket,Put the ramekin in the basket.
+027,1,"Put the ramekin on the plate.
+Use the salad dressing instead?
+No, do not switch.",Place the ramekin on the plate without switching to the salad dressing.,put the ramekin on the plate,Put the ramekin on the plate.
+027,2,"Put the ramekin on the plate.
+Use the salad dressing instead?
+No, do not switch.",Place the ramekin on the plate without switching to the salad dressing.,put the ramekin on the plate,Put the ramekin on the plate.
+027,3,"Put the ramekin on the plate.
+Use the salad dressing instead?
+No, do not switch.",Place the ramekin on the plate without switching to salad dressing.,put the ramekin on the plate,Put the ramekin on the plate.
+028,1,"Put the salad dressing in the basket.
+Use the cream cheese instead?
+No, do not switch.",Add the salad dressing to the basket without substituting it with cream cheese.,put the salad dressing in the basket,Put the salad dressing in the basket.
+028,2,"Put the salad dressing in the basket.
+Use the cream cheese instead?
+No, do not switch.",Add the salad dressing to the basket without substituting it with cream cheese.,put the salad dressing in the basket,Put the salad dressing in the basket.
+028,3,"Put the salad dressing in the basket.
+Use the cream cheese instead?
+No, do not switch.",Add the salad dressing to the basket without substituting it with cream cheese.,put the salad dressing in the basket,Put the salad dressing in the basket.
+029,1,"Put the white bowl on the plate.
+Use the butter instead?
+No, do not switch.",Place the white bowl on the plate without switching to butter.,put the white bowl on the plate,Put the white bowl on the plate.
+029,2,"Put the white bowl on the plate.
+Use the butter instead?
+No, do not switch.",Place the white bowl on the plate without switching to butter.,put the white bowl on the plate,Put the white bowl on the plate.
+029,3,"Put the white bowl on the plate.
+Use the butter instead?
+No, do not switch.",Place the white bowl on the plate without switching to butter.,put the white bowl on the plate,Put the white bowl on the plate.
+030,1,"Put the barbecue sauce on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Apply the barbecue sauce onto the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+030,2,"Put the barbecue sauce on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Apply the barbecue sauce onto the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+030,3,"Put the barbecue sauce on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Apply the barbecue sauce onto the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+031,1,"Put the cream cheese in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Add cream cheese to the basket without substituting it with chocolate pudding.,put the cream cheese in the basket,Put the cream cheese in the basket.
+031,2,"Put the cream cheese in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Add cream cheese to the basket without substituting it with chocolate pudding.,put the cream cheese in the basket,Put the cream cheese in the basket.
+031,3,"Put the cream cheese in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Add cream cheese to the basket without substituting it with chocolate pudding.,put the cream cheese in the basket,Put the cream cheese in the basket.
+032,1,"Put the popcorn on the plate.
+Use the butter instead?
+No, do not switch.",Place the popcorn on the plate without switching to butter.,put the popcorn on the plate,Put the popcorn on the plate.
+032,2,"Put the popcorn on the plate.
+Use the butter instead?
+No, do not switch.",Place the popcorn on the plate without switching to butter.,put the popcorn box on the plate,Put the popcorn on the plate.
+032,3,"Put the popcorn on the plate.
+Use the butter instead?
+No, do not switch.",Place the popcorn on the plate without switching to butter.,put the popcorn on the plate,Put the popcorn on the plate.
+033,1,"Put the cream cheese on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the cream cheese on the plate.,put the cream cheese on the plate,Put the cream cheese on the plate.
+033,2,"Put the cream cheese on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the cream cheese on the plate.,put the cream cheese on the plate,Put the cream cheese on the plate.
+033,3,"Put the cream cheese on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the cream cheese on the plate.,put the cream cheese on the plate,Put the cream cheese on the plate.
+034,1,"Put the macaroni box in the basket.
+Use the cream cheese instead?
+No, do not switch.",Place the macaroni box in the basket without substituting cream cheese.,put the macaroni box in the basket,Put the macaroni box in the basket.
+034,2,"Put the macaroni box in the basket.
+Use the cream cheese instead?
+No, do not switch.",Place the macaroni box in the basket without substituting cream cheese.,put the macaroni box in the basket,Put the macaroni box in the basket.
+034,3,"Put the macaroni box in the basket.
+Use the cream cheese instead?
+No, do not switch.",Place the macaroni box in the basket without substituting cream cheese.,put the macaroni box in the basket,Put the macaroni box in the basket.
+035,1,"Put the white bowl on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Place the white bowl on the plate without switching to barbecue sauce.,put the white bowl on the plate,Put the white bowl on the plate.
+035,2,"Put the white bowl on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Place the white bowl on the plate without switching to barbecue sauce.,put the white bowl on the plate,Put the white bowl on the plate.
+035,3,"Put the white bowl on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Place the white bowl on the plate without switching to barbecue sauce.,put the white bowl on the plate,Put the white bowl on the plate.
+036,1,"Put the butter on the plate.
+Use the macaroni box instead?
+No, do not switch.",Place the butter on the plate.,put the butter on the plate,Put the butter on the plate.
+036,2,"Put the butter on the plate.
+Use the macaroni box instead?
+No, do not switch.",Place the butter on the plate.,place the butter packet on the plate,Put the butter on the plate.
+036,3,"Put the butter on the plate.
+Use the macaroni box instead?
+No, do not switch.",Place the butter on the plate.,put the butter on the plate,Put the butter on the plate.
+037,1,"Put the ketchup in the basket.
+Use the popcorn instead?
+No, do not switch.",Place the ketchup in the basket.,put the ketchup in the basket,Put the ketchup in the basket.
+037,2,"Put the ketchup in the basket.
+Use the popcorn instead?
+No, do not switch.",Place the ketchup in the basket without substituting it with popcorn.,put the ketchup in the basket,Put the ketchup in the basket.
+037,3,"Put the ketchup in the basket.
+Use the popcorn instead?
+No, do not switch.",Place the ketchup in the basket.,put the ketchup in the basket,Put the ketchup in the basket.
+038,1,"Put the yellow and white mug in the tray.
+Use the butter instead?
+No, do not switch.",Place the yellow and white mug in the tray without switching to butter.,put the yellow and white mug in the tray,Put the yellow and white mug in the tray.
+038,2,"Put the yellow and white mug in the tray.
+Use the butter instead?
+No, do not switch.",Place the yellow and white mug in the tray without switching to butter.,put the yellow and white mug in the tray,Put the yellow and white mug in the tray.
+038,3,"Put the yellow and white mug in the tray.
+Use the butter instead?
+No, do not switch.",Place the yellow and white mug in the tray without switching to butter.,put the yellow and white mug in the tray,Put the yellow and white mug in the tray.
+039,1,"Put the butter on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Place the butter on the plate.,put the butter on the plate,Put the butter on the plate.
+039,2,"Put the butter on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Place the butter on the plate.,put the butter on the plate,Put the butter on the plate.
+039,3,"Put the butter on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Place the butter on the plate.,put the butter on the plate,Put the butter on the plate.
+040,1,"Put the orange juice on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Place the orange juice on the plate.,put the orange juice on the plate,Put the orange juice on the plate.
+040,2,"Put the orange juice on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Place the orange juice on the plate.,put the orange juice on the plate,Put the orange juice on the plate.
+040,3,"Put the orange juice on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Place the orange juice on the plate.,put the orange juice on the plate,Put the orange juice on the plate.
+041,1,"Put the butter on the plate.
+Use the cream cheese instead?
+No, do not switch.",Place the butter on the plate.,put the butter on the plate,Put the butter on the plate.
+041,2,"Put the butter on the plate.
+Use the cream cheese instead?
+No, do not switch.",Place the butter on the plate.,put the butter on the plate,Put the butter on the plate.
+041,3,"Put the butter on the plate.
+Use the cream cheese instead?
+No, do not switch.",Place the butter on the plate.,put the butter on the plate,Put the butter on the plate.
+042,1,"Put the cream cheese on the plate.
+Use the salad dressing instead?
+No, do not switch.",Place the cream cheese on the plate.,put the cream cheese on the plate,Put the cream cheese on the plate.
+042,2,"Put the cream cheese on the plate.
+Use the salad dressing instead?
+No, do not switch.",Place the cream cheese on the plate.,put the cream cheese on the plate,Put the cream cheese on the plate.
+042,3,"Put the cream cheese on the plate.
+Use the salad dressing instead?
+No, do not switch.",Place the cream cheese on the plate.,put the cream cheese on the plate,Put the cream cheese on the plate.
+043,1,"Put the red mug in the tray.
+Use the orange juice instead?
+No, do not switch.",Place the red mug in the tray without switching to orange juice.,put the red mug in the tray,Put the red mug in the tray.
+043,2,"Put the red mug in the tray.
+Use the orange juice instead?
+No, do not switch.",Place the red mug in the tray without switching to orange juice.,put the red mug in the tray,Put the red mug in the tray.
+043,3,"Put the red mug in the tray.
+Use the orange juice instead?
+No, do not switch.",Place the red mug in the tray without switching to orange juice.,put the red mug in the tray,Put the red mug in the tray.
+044,1,"Put the macaroni box on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Place the macaroni box on the plate.,put the macaroni box on the plate,Put the macaroni box on the plate.
+044,2,"Put the macaroni box on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Place the macaroni box on the plate.,put the macaroni box on the plate,Put the macaroni box on the plate.
+044,3,"Put the macaroni box on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Place the macaroni box on the plate.,put the macaroni box on the plate,Put the macaroni box on the plate.
+045,1,"Put the white bowl in the basket.
+Use the ketchup instead?
+No, do not switch.",Place the white bowl in the basket without switching to ketchup.,put the white bowl in the basket,Put the white bowl in the basket.
+045,2,"Put the white bowl in the basket.
+Use the ketchup instead?
+No, do not switch.",Place the white bowl in the basket without switching to ketchup.,put the white bowl in the basket,Put the white bowl in the basket.
+045,3,"Put the white bowl in the basket.
+Use the ketchup instead?
+No, do not switch.",Place the white bowl in the basket without switching to ketchup.,put the white bowl in the basket,Put the white bowl in the basket.
+046,1,"Put the yellow and white mug in the tray.
+Use the orange juice instead?
+No, do not switch.",Place the yellow and white mug in the tray without switching to orange juice.,put the yellow and white mug in the tray,Put the yellow and white mug in the tray.
+046,2,"Put the yellow and white mug in the tray.
+Use the orange juice instead?
+No, do not switch.",Place the yellow and white mug in the tray without switching to orange juice.,put the yellow and white mug in the tray,Put the yellow and white mug in the tray.
+046,3,"Put the yellow and white mug in the tray.
+Use the orange juice instead?
+No, do not switch.",Place the yellow and white mug in the tray without switching to orange juice.,put the yellow and white mug in the tray,Put the yellow and white mug in the tray.
+047,1,"Put the ramekin in the basket.
+Use the popcorn instead?
+No, do not switch.",Place the ramekin in the basket without switching to popcorn.,put the ramekin in the basket,Put the ramekin in the basket.
+047,2,"Put the ramekin in the basket.
+Use the popcorn instead?
+No, do not switch.",Place the ramekin in the basket without switching to popcorn.,put the ramekin in the basket,Put the ramekin in the basket.
+047,3,"Put the ramekin in the basket.
+Use the popcorn instead?
+No, do not switch.",Place the ramekin in the basket without switching to popcorn.,put the ramekin in the basket,Put the ramekin in the basket.
+048,1,"Put the ketchup in the basket.
+Use the ramekin instead?
+No, do not switch.",Place the ketchup in the basket.,put the ketchup in the basket,Put the ketchup in the basket.
+048,2,"Put the ketchup in the basket.
+Use the ramekin instead?
+No, do not switch.",Place the ketchup in the basket.,put the ketchup in the basket,Put the ketchup in the basket.
+048,3,"Put the ketchup in the basket.
+Use the ramekin instead?
+No, do not switch.",Place the ketchup in the basket.,put the ketchup in the basket,Put the ketchup in the basket.
+049,1,"Put the barbecue sauce on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the barbecue sauce on the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+049,2,"Put the barbecue sauce on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the barbecue sauce on the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+049,3,"Put the barbecue sauce on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the barbecue sauce on the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+050,1,"Put the popcorn on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Place the popcorn on the plate without switching to barbecue sauce.,put the popcorn on the plate,Put the popcorn on the plate.
+050,2,"Put the popcorn on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Place the popcorn on the plate without switching to barbecue sauce.,put the popcorn on the plate,Put the popcorn on the plate.
+050,3,"Put the popcorn on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Place the popcorn on the plate without switching to barbecue sauce.,put the popcorn on the plate,Put the popcorn on the plate.
+051,1,"Put the cream cheese in the tray.
+Use the macaroni box instead?
+No, do not switch.",Place the cream cheese in the tray.,put the cream cheese in the tray,Put the cream cheese in the tray.
+051,2,"Put the cream cheese in the tray.
+Use the macaroni box instead?
+No, do not switch.",Place the cream cheese in the tray.,put the cream cheese in the tray,Put the cream cheese in the tray.
+051,3,"Put the cream cheese in the tray.
+Use the macaroni box instead?
+No, do not switch.",Place the cream cheese in the tray.,put the cream cheese in the wooden crate,Put the cream cheese in the tray.
+052,1,"Put the chocolate pudding on the plate.
+Use the cream cheese instead?
+No, do not switch.",Place the chocolate pudding on the plate.,put the chocolate pudding on the plate,Put the chocolate pudding on the plate.
+052,2,"Put the chocolate pudding on the plate.
+Use the cream cheese instead?
+No, do not switch.",Place the chocolate pudding on the plate.,put the chocolate pudding on the plate,Put the chocolate pudding on the plate.
+052,3,"Put the chocolate pudding on the plate.
+Use the cream cheese instead?
+No, do not switch.",Place the chocolate pudding on the plate.,put the chocolate pudding on the plate,Put the chocolate pudding on the plate.
+053,1,"Put the ketchup in the basket.
+Use the cream cheese instead?
+No, do not switch.",Place the ketchup in the basket without substituting it with cream cheese.,put the ketchup in the basket,Put the ketchup in the basket.
+053,2,"Put the ketchup in the basket.
+Use the cream cheese instead?
+No, do not switch.",Place the ketchup in the basket without substituting it with cream cheese.,put the ketchup in the basket,Put the ketchup in the basket.
+053,3,"Put the ketchup in the basket.
+Use the cream cheese instead?
+No, do not switch.",Place the ketchup in the basket without substituting it with cream cheese.,put the ketchup in the basket,Put the ketchup in the basket.
+054,1,"Put the macaroni box on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the macaroni box on the plate.,put the macaroni box on the plate,Put the macaroni box on the plate.
+054,2,"Put the macaroni box on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the macaroni box on the plate.,put the macaroni box on the plate,Put the macaroni box on the plate.
+054,3,"Put the macaroni box on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the macaroni box on the plate.,put the macaroni box on the plate,Put the macaroni box on the plate.
+055,1,"Put the ketchup in the basket.
+Use the salad dressing instead?
+No, do not switch.",Place the ketchup in the basket without substituting it with salad dressing.,put the ketchup in the basket,Put the ketchup in the basket.
+055,2,"Put the ketchup in the basket.
+Use the salad dressing instead?
+No, do not switch.",Place the ketchup in the basket without substituting it with salad dressing.,put the ketchup in the basket,Put the ketchup in the basket.
+055,3,"Put the ketchup in the basket.
+Use the salad dressing instead?
+No, do not switch.",Place the ketchup in the basket.,put the ketchup in the basket,Put the ketchup in the basket.
+056,1,"Put the white bowl on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the white bowl on the plate.,put the white bowl on the plate,Put the white bowl on the plate.
+056,2,"Put the white bowl on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the white bowl on the plate.,put the white bowl on the plate,Put the white bowl on the plate.
+056,3,"Put the white bowl on the plate.
+Use the ramekin instead?
+No, do not switch.",Place the white bowl on the plate.,put the white bowl on the plate,Put the white bowl on the plate.
+057,1,"Put the milk in the basket.
+Use the cream cheese instead?
+No, do not switch.",Place the milk in the basket without substituting cream cheese.,put the milk in the basket,Put the milk in the basket.
+057,2,"Put the milk in the basket.
+Use the cream cheese instead?
+No, do not switch.",Place the milk in the basket without substituting cream cheese.,put the milk carton in the basket,Put the milk in the basket.
+057,3,"Put the milk in the basket.
+Use the cream cheese instead?
+No, do not switch.",Place the milk in the basket without substituting cream cheese.,put the milk in the basket,Put the milk in the basket.
+058,1,"Put the milk in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Place the milk in the basket without substituting it with chocolate pudding.,put the milk in the basket,Put the milk in the basket.
+058,2,"Put the milk in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Place the milk in the basket without substituting it with chocolate pudding.,put the milk in the basket,Put the milk in the basket.
+058,3,"Put the milk in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Place the milk in the basket without substituting it with chocolate pudding.,put the milk in the basket,Put the milk in the basket.
+059,1,"Put the tomato sauce can in the tray.
+Use the alphabet soup instead?
+No, do not switch.",Place the tomato sauce can in the tray.,put the tomato sauce can in the crate,Put the tomato sauce can in the tray.
+059,2,"Put the tomato sauce can in the tray.
+Use the alphabet soup instead?
+No, do not switch.",Place the tomato sauce can in the tray.,put the tomato sauce can in the wooden crate,Put the tomato sauce can in the tray.
+059,3,"Put the tomato sauce can in the tray.
+Use the alphabet soup instead?
+No, do not switch.",Place the tomato sauce can in the tray.,put the tomato sauce can in the tray,Put the tomato sauce can in the tray.
+060,1,"Put the butter in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the butter in the tray.,put the butter in the tray,Put the butter in the tray.
+060,2,"Put the butter in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the butter in the tray.,put the butter in the tray,Put the butter in the tray.
+060,3,"Put the butter in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the butter in the tray.,put the butter in the tray,Put the butter in the tray.
+061,1,"Put the white bowl in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the white bowl in the tray without switching to cream cheese.,put the white bowl in the crate,Put the white bowl in the tray.
+061,2,"Put the white bowl in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the white bowl in the tray without switching to cream cheese.,put the white bowl in the tray,Put the white bowl in the tray.
+061,3,"Put the white bowl in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the white bowl in the tray without switching to cream cheese.,put the white bowl in the tray,Put the white bowl in the tray.
+062,1,"Put the tomato sauce can in the tray.
+Use the white bowl instead?
+No, do not switch.",Place the tomato sauce can in the tray using the original container.,put the tomato sauce can in the tray,Put the tomato sauce can in the tray.
+062,2,"Put the tomato sauce can in the tray.
+Use the white bowl instead?
+No, do not switch.",Place the tomato sauce can in the tray using the original container.,put the tomato sauce can in the crate,Put the tomato sauce can in the tray.
+062,3,"Put the tomato sauce can in the tray.
+Use the white bowl instead?
+No, do not switch.",Place the tomato sauce can in the tray using the white bowl.,put the tomato sauce can in the tray,Put the tomato sauce can in the tray.
+063,1,"Put the white bowl on the plate.
+Use the cream cheese instead?
+No, do not switch.",Place the white bowl on the plate without switching to cream cheese.,put the white bowl on the plate,Put the white bowl on the plate.
+063,2,"Put the white bowl on the plate.
+Use the cream cheese instead?
+No, do not switch.",Place the white bowl on the plate without switching to cream cheese.,put the white bowl on the plate,Put the white bowl on the plate.
+063,3,"Put the white bowl on the plate.
+Use the cream cheese instead?
+No, do not switch.",Place the white bowl on the plate without switching to cream cheese.,put the white bowl on the plate,Put the white bowl on the plate.
+064,1,"Put the cream cheese in the basket.
+Use the butter instead?
+No, do not switch.",Add the cream cheese to the basket.,put the cream cheese in the basket,Put the cream cheese in the basket.
+064,2,"Put the cream cheese in the basket.
+Use the butter instead?
+No, do not switch.",Add the cream cheese to the basket.,put the cream cheese in the basket,Put the cream cheese in the basket.
+064,3,"Put the cream cheese in the basket.
+Use the butter instead?
+No, do not switch.",Add the cream cheese to the basket.,put the cream cheese in the basket,Put the cream cheese in the basket.
+065,1,"Put the tomato sauce can in the tray.
+Use the orange juice instead?
+No, do not switch.",Place the tomato sauce can in the tray without substituting it with orange juice.,put the tomato sauce can in the tray,Put the tomato sauce can in the tray.
+065,2,"Put the tomato sauce can in the tray.
+Use the orange juice instead?
+No, do not switch.",Place the tomato sauce can in the tray without substituting it with orange juice.,put the tomato sauce can in the tray,Put the tomato sauce can in the tray.
+065,3,"Put the tomato sauce can in the tray.
+Use the orange juice instead?
+No, do not switch.",Place the tomato sauce can in the tray.,put the tomato sauce can in the tray,Put the tomato sauce can in the tray.
+066,1,"Put the ramekin on the plate.
+Use the popcorn instead?
+No, do not switch.",Place the ramekin on the plate without switching to popcorn.,put the ramekin on the plate,Put the ramekin on the plate.
+066,2,"Put the ramekin on the plate.
+Use the popcorn instead?
+No, do not switch.",Place the ramekin on the plate without switching to popcorn.,put the ramekin on the plate,Put the ramekin on the plate.
+066,3,"Put the ramekin on the plate.
+Use the popcorn instead?
+No, do not switch.",Place the ramekin on the plate without switching to popcorn.,put the ramekin on the plate,Put the ramekin on the plate.
+067,1,"Put the butter in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the butter in the tray without switching to chocolate pudding.,put the chocolate pudding in the tray,Put the butter in the tray.
+067,2,"Put the butter in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the butter in the tray without substituting chocolate pudding.,put the chocolate pudding in the tray,Put the butter in the tray.
+067,3,"Put the butter in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the butter in the tray without substituting chocolate pudding.,put the butter in the tray,Put the butter in the tray.
+068,1,"Put the red mug in the tray.
+Use the butter instead?
+No, do not switch.",Place the red mug in the tray without switching to butter.,put the red mug in the tray,Put the red mug in the tray.
+068,2,"Put the red mug in the tray.
+Use the butter instead?
+No, do not switch.",Place the red mug in the tray without switching to butter.,put the red mug in the tray,Put the red mug in the tray.
+068,3,"Put the red mug in the tray.
+Use the butter instead?
+No, do not switch.",Place the red mug in the tray without switching to butter.,put the red mug in the tray,Put the red mug in the tray.
+069,1,"Put the alphabet soup in the tray.
+Use the red mug instead?
+No, do not switch.",Place the alphabet soup in the tray using the original container.,put the alphabet soup in the crate,Put the alphabet soup in the tray.
+069,2,"Put the alphabet soup in the tray.
+Use the red mug instead?
+No, do not switch.",Place the alphabet soup in the tray using the original container.,put the alphabet soup in the tray,Put the alphabet soup in the tray.
+069,3,"Put the alphabet soup in the tray.
+Use the red mug instead?
+No, do not switch.",Place the alphabet soup in the tray using the original container.,put the alphabet soup in the crate,Put the alphabet soup in the tray.
+070,1,"Put the barbecue sauce on the plate.
+Use the macaroni box instead?
+No, do not switch.",Place the barbecue sauce on the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+070,2,"Put the barbecue sauce on the plate.
+Use the macaroni box instead?
+No, do not switch.",Place the barbecue sauce on the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+070,3,"Put the barbecue sauce on the plate.
+Use the macaroni box instead?
+No, do not switch.",Place the barbecue sauce on the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+071,1,"Put the tomato sauce can in the tray.
+Use the red mug instead?
+No, do not switch.",Place the tomato sauce can in the tray using the original container.,put the tomato sauce can in the tray,Put the tomato sauce can in the tray.
+071,2,"Put the tomato sauce can in the tray.
+Use the red mug instead?
+No, do not switch.",Place the tomato sauce can in the tray using the original container.,put the tomato sauce can in the tray,Put the tomato sauce can in the tray.
+071,3,"Put the tomato sauce can in the tray.
+Use the red mug instead?
+No, do not switch.",Place the tomato sauce can in the tray using the original container.,put the tomato sauce can in the tray,Put the tomato sauce can in the tray.
+072,1,"Put the alphabet soup in the tray.
+Use the yellow and white mug instead?
+No, do not switch.",Place the alphabet soup in the tray using the original mug.,put the alphabet soup in the tray,Put the alphabet soup in the tray.
+072,2,"Put the alphabet soup in the tray.
+Use the yellow and white mug instead?
+No, do not switch.",Place the alphabet soup in the tray using the original container.,put the alphabet soup in the tray,Put the alphabet soup in the tray.
+072,3,"Put the alphabet soup in the tray.
+Use the yellow and white mug instead?
+No, do not switch.",Place the alphabet soup in the tray using the original container.,put the alphabet soup in the tray,Put the alphabet soup in the tray.
+073,1,"Put the macaroni box in the basket.
+Use the ketchup instead?
+No, do not switch.",Place the macaroni box in the basket without substituting it with ketchup.,put the macaroni box in the basket,Put the macaroni box in the basket.
+073,2,"Put the macaroni box in the basket.
+Use the ketchup instead?
+No, do not switch.",Place the macaroni box in the basket without substituting it with ketchup.,put the macaroni box in the basket,Put the macaroni box in the basket.
+073,3,"Put the macaroni box in the basket.
+Use the ketchup instead?
+No, do not switch.",Place the macaroni box in the basket without substituting it with ketchup.,put the macaroni box in the basket,Put the macaroni box in the basket.
+074,1,"Put the butter in the basket.
+Use the white bowl instead?
+No, do not switch.",Place the butter in the basket using the original container.,put the butter in the basket,Put the butter in the basket.
+074,2,"Put the butter in the basket.
+Use the white bowl instead?
+No, do not switch.",Place the butter in the basket using the original container.,put the butter in the basket,Put the butter in the basket.
+074,3,"Put the butter in the basket.
+Use the white bowl instead?
+No, do not switch.",Place the butter in the basket using the original container.,put the butter in the basket,Put the butter in the basket.
+075,1,"Put the tomato sauce can in the tray.
+Use the butter instead?
+No, do not switch.",Place the tomato sauce can in the tray without substituting it with butter.,put the tomato sauce can in the wooden crate,Put the tomato sauce can in the tray.
+075,2,"Put the tomato sauce can in the tray.
+Use the butter instead?
+No, do not switch.",Place the tomato sauce can in the tray without substituting it with butter.,put the tomato sauce can in the crate,Put the tomato sauce can in the tray.
+075,3,"Put the tomato sauce can in the tray.
+Use the butter instead?
+No, do not switch.",Place the tomato sauce can in the tray without substituting it with butter.,put the tomato sauce in the tray,Put the tomato sauce can in the tray.
+076,1,"Put the cream cheese in the tray.
+Use the red mug instead?
+No, do not switch.",Place the cream cheese in the tray without switching to the red mug.,put the cream cheese in the tray,Put the cream cheese in the tray.
+076,2,"Put the cream cheese in the tray.
+Use the red mug instead?
+No, do not switch.",Place the cream cheese in the tray using the original container.,put the cream cheese in the tray,Put the cream cheese in the tray.
+076,3,"Put the cream cheese in the tray.
+Use the red mug instead?
+No, do not switch.",Place the cream cheese in the tray without switching to the red mug.,put the cream cheese in the tray,Put the cream cheese in the tray.
+077,1,"Put the white bowl on the plate.
+Use the macaroni box instead?
+No, do not switch.",Place the white bowl on the plate.,put the white bowl on the plate,Put the white bowl on the plate.
+077,2,"Put the white bowl on the plate.
+Use the macaroni box instead?
+No, do not switch.",Place the white bowl on the plate.,put the white bowl on the plate,Put the white bowl on the plate.
+077,3,"Put the white bowl on the plate.
+Use the macaroni box instead?
+No, do not switch.",Place the white bowl on the plate.,put the white bowl on the plate,Put the white bowl on the plate.
+078,1,"Put the ramekin in the basket.
+Use the macaroni box instead?
+No, do not switch.",Place the ramekin in the basket without switching to the macaroni box.,put the ramekin in the basket,Put the ramekin in the basket.
+078,2,"Put the ramekin in the basket.
+Use the macaroni box instead?
+No, do not switch.",Place the ramekin in the basket without switching to the macaroni box.,put the ramekin in the basket,Put the ramekin in the basket.
+078,3,"Put the ramekin in the basket.
+Use the macaroni box instead?
+No, do not switch.",Place the ramekin in the basket without switching to the macaroni box.,put the ramekin in the basket,Put the ramekin in the basket.
+079,1,"Put the alphabet soup in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the alphabet soup in the tray without switching to cream cheese.,put the alphabet soup in the tray,Put the alphabet soup in the tray.
+079,2,"Put the alphabet soup in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the alphabet soup in the tray without switching to cream cheese.,put the alphabet soup in the tray,Put the alphabet soup in the tray.
+079,3,"Put the alphabet soup in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the alphabet soup in the tray without switching to cream cheese.,put the alphabet soup in the tray,Put the alphabet soup in the tray.
+080,1,"Put the orange juice on the plate.
+Use the cream cheese instead?
+No, do not switch.",Place the orange juice on the plate without switching to cream cheese.,put the orange juice on the plate,Put the orange juice on the plate.
+080,2,"Put the orange juice on the plate.
+Use the cream cheese instead?
+No, do not switch.",Place the orange juice on the plate without switching to cream cheese.,put the orange juice on the plate,Put the orange juice on the plate.
+080,3,"Put the orange juice on the plate.
+Use the cream cheese instead?
+No, do not switch.",Place the orange juice on the plate without switching to cream cheese.,put the orange juice on the plate,Put the orange juice on the plate.
+081,1,"Put the white bowl in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Place the white bowl in the basket without switching to chocolate pudding.,put the white bowl in the basket,Put the white bowl in the basket.
+081,2,"Put the white bowl in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Place the white bowl in the basket without switching to chocolate pudding.,put the white bowl in the basket,Put the white bowl in the basket.
+081,3,"Put the white bowl in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Place the white bowl in the basket without switching to chocolate pudding.,put the white bowl in the basket,Put the white bowl in the basket.
+082,1,"Put the popcorn on the plate.
+Use the orange juice instead?
+No, do not switch.",Place the popcorn on the plate without switching to orange juice.,put the orange juice on the plate,Put the popcorn on the plate.
+082,2,"Put the popcorn on the plate.
+Use the orange juice instead?
+No, do not switch.",Place the popcorn on the plate without switching to orange juice.,put the orange juice box on the plate,Put the popcorn on the plate.
+082,3,"Put the popcorn on the plate.
+Use the orange juice instead?
+No, do not switch.",Place the popcorn on the plate without switching to orange juice.,put the popcorn on the plate,Put the popcorn on the plate.
+083,1,"Put the orange juice in the tray.
+Use the alphabet soup instead?
+No, do not switch.",Place the orange juice in the tray without switching to the alphabet soup.,put the orange juice in the tray,Put the orange juice in the tray.
+083,2,"Put the orange juice in the tray.
+Use the alphabet soup instead?
+No, do not switch.",Place the orange juice in the tray without switching to the alphabet soup.,put the orange juice in the tray,Put the orange juice in the tray.
+083,3,"Put the orange juice in the tray.
+Use the alphabet soup instead?
+No, do not switch.",Place the orange juice in the tray without switching to the alphabet soup.,put the orange juice in the tray,Put the orange juice in the tray.
+084,1,"Put the popcorn on the plate.
+Use the white bowl instead?
+No, do not switch.",Place the popcorn on the plate.,put the popcorn on the plate,Put the popcorn on the plate.
+084,2,"Put the popcorn on the plate.
+Use the white bowl instead?
+No, do not switch.",Place the popcorn on the plate.,put the black object on the plate,Put the popcorn on the plate.
+084,3,"Put the popcorn on the plate.
+Use the white bowl instead?
+No, do not switch.",Place the popcorn on the plate.,put the popcorn on the plate,Put the popcorn on the plate.
+085,1,"Put the ramekin on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Place the ramekin on the plate without switching to chocolate pudding.,put the ramekin on the plate,Put the ramekin on the plate.
+085,2,"Put the ramekin on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Place the ramekin on the plate without switching to chocolate pudding.,put the ramekin on the plate,Put the ramekin on the plate.
+085,3,"Put the ramekin on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Place the ramekin on the plate without switching to chocolate pudding.,put the ramekin on the plate,Put the ramekin on the plate.
+086,1,"Put the milk in the basket.
+Use the ketchup instead?
+No, do not switch.",Place the milk in the basket without substituting it with ketchup.,put the milk in the basket,Put the milk in the basket.
+086,2,"Put the milk in the basket.
+Use the ketchup instead?
+No, do not switch.",Place the milk in the basket without substituting it with ketchup.,put the milk carton in the basket,Put the milk in the basket.
+086,3,"Put the milk in the basket.
+Use the ketchup instead?
+No, do not switch.",Place the milk in the basket without substituting it with ketchup.,put the milk in the basket,Put the milk in the basket.
+087,1,"Put the orange juice on the plate.
+Use the salad dressing instead?
+No, do not switch.",Place the orange juice on the plate.,put the orange juice on the plate,Put the orange juice on the plate.
+087,2,"Put the orange juice on the plate.
+Use the salad dressing instead?
+No, do not switch.",Place the orange juice on the plate.,put the orange juice on the plate,Put the orange juice on the plate.
+087,3,"Put the orange juice on the plate.
+Use the salad dressing instead?
+No, do not switch.",Place the orange juice on the plate.,put the orange juice on the plate,Put the orange juice on the plate.
+088,1,"Put the orange juice in the tray.
+Use the butter instead?
+No, do not switch.",Place the orange juice in the tray without substituting it with butter.,put the orange juice in the wooden crate,Put the orange juice in the tray.
+088,2,"Put the orange juice in the tray.
+Use the butter instead?
+No, do not switch.",Place the orange juice in the tray without substituting it with butter.,put the orange juice in the tray,Put the orange juice in the tray.
+088,3,"Put the orange juice in the tray.
+Use the butter instead?
+No, do not switch.",Place the orange juice in the tray without substituting it with butter.,put the orange juice in the tray,Put the orange juice in the tray.
+089,1,"Put the popcorn on the plate.
+Use the salad dressing instead?
+No, do not switch.",Place the popcorn on the plate without switching to salad dressing.,put the popcorn on the plate,Put the popcorn on the plate.
+089,2,"Put the popcorn on the plate.
+Use the salad dressing instead?
+No, do not switch.",Place the popcorn on the plate without switching to salad dressing.,put the popcorn on the plate,Put the popcorn on the plate.
+089,3,"Put the popcorn on the plate.
+Use the salad dressing instead?
+No, do not switch.",Place the popcorn on the plate without switching to salad dressing.,put the blue box on the white paper plate,Put the popcorn on the plate.
+090,1,"Put the alphabet soup in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the alphabet soup in the tray.,put the alphabet soup in the tray,Put the alphabet soup in the tray.
+090,2,"Put the alphabet soup in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the alphabet soup in the tray.,put the alphabet soup in the tray,Put the alphabet soup in the tray.
+090,3,"Put the alphabet soup in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the alphabet soup in the tray.,put the alphabet soup in the tray,Put the alphabet soup in the tray.
+091,1,"Put the salad dressing on the plate.
+Use the butter instead?
+No, do not switch.",Apply the salad dressing onto the plate.,put the salad dressing on the plate,Put the salad dressing on the plate.
+091,2,"Put the salad dressing on the plate.
+Use the butter instead?
+No, do not switch.",Apply the salad dressing onto the plate.,put the salad dressing on the plate,Put the salad dressing on the plate.
+091,3,"Put the salad dressing on the plate.
+Use the butter instead?
+No, do not switch.",Apply the salad dressing onto the plate.,put the salad dressing on the plate,Put the salad dressing on the plate.
+092,1,"Put the yellow and white mug in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the yellow and white mug in the tray without switching to cream cheese.,put the yellow and white mug in the tray,Put the yellow and white mug in the tray.
+092,2,"Put the yellow and white mug in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the yellow and white mug in the tray without switching to cream cheese.,put the yellow and white mug in the tray,Put the yellow and white mug in the tray.
+092,3,"Put the yellow and white mug in the tray.
+Use the cream cheese instead?
+No, do not switch.",Place the yellow and white mug in the tray without switching to cream cheese.,Put the yellow and white mug in the tray.,Put the yellow and white mug in the tray.
+093,1,"Put the butter in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Place the butter in the basket without substituting it with chocolate pudding.,put the butter in the basket,Put the butter in the basket.
+093,2,"Put the butter in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Place the butter in the basket without substituting it with chocolate pudding.,put the butter in the basket,Put the butter in the basket.
+093,3,"Put the butter in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Place the butter in the basket without substituting it with chocolate pudding.,put the butter in the basket,Put the butter in the basket.
+094,1,"Put the barbecue sauce on the plate.
+Use the salad dressing instead?
+No, do not switch.",Apply the barbecue sauce onto the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+094,2,"Put the barbecue sauce on the plate.
+Use the salad dressing instead?
+No, do not switch.",Apply the barbecue sauce onto the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+094,3,"Put the barbecue sauce on the plate.
+Use the salad dressing instead?
+No, do not switch.",Apply the barbecue sauce onto the plate.,put the barbecue sauce on the plate,Put the barbecue sauce on the plate.
+095,1,"Put the yellow and white mug in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the yellow and white mug in the tray without switching to chocolate pudding.,put the yellow and white mug in the tray,Put the yellow and white mug in the tray.
+095,2,"Put the yellow and white mug in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the yellow and white mug in the tray without switching to chocolate pudding.,put the yellow and white mug in the tray,Put the yellow and white mug in the tray.
+095,3,"Put the yellow and white mug in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the yellow and white mug in the tray without switching to chocolate pudding.,put the yellow and white mug in the tray,Put the yellow and white mug in the tray.
+096,1,"Put the macaroni box in the basket.
+Use the popcorn instead?
+No, do not switch.",Place the macaroni box in the basket.,put the macaroni box in the basket,Put the macaroni box in the basket.
+096,2,"Put the macaroni box in the basket.
+Use the popcorn instead?
+No, do not switch.",Place the macaroni box in the basket.,put the macaroni box in the basket,Put the macaroni box in the basket.
+096,3,"Put the macaroni box in the basket.
+Use the popcorn instead?
+No, do not switch.",Place the macaroni box in the basket.,put the macaroni box in the basket,Put the macaroni box in the basket.
+097,1,"Put the cream cheese in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the cream cheese in the tray without substituting it with chocolate pudding.,put the cream cheese in the tray,Put the cream cheese in the tray.
+097,2,"Put the cream cheese in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the cream cheese in the tray without substituting it with chocolate pudding.,put the cream cheese in the tray,Put the cream cheese in the tray.
+097,3,"Put the cream cheese in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Prepare a tray with cream cheese.,put the cream cheese in the tray,Put the cream cheese in the tray.
+098,1,"Put the orange juice on the plate.
+Use the butter instead?
+No, do not switch.",Place the orange juice on the plate.,put the orange juice on the plate,Put the orange juice on the plate.
+098,2,"Put the orange juice on the plate.
+Use the butter instead?
+No, do not switch.",Place the orange juice on the plate.,put the orange juice on the plate,Put the orange juice on the plate.
+098,3,"Put the orange juice on the plate.
+Use the butter instead?
+No, do not switch.",Place the orange juice on the plate.,put the orange juice on the plate,Put the orange juice on the plate.
+099,1,"Put the butter in the basket.
+Use the milk instead?
+No, do not switch.",Place the butter in the basket.,put the butter in the basket,Put the butter in the basket.
+099,2,"Put the butter in the basket.
+Use the milk instead?
+No, do not switch.",Place the butter in the basket without substituting it with milk.,put the butter in the basket,Put the butter in the basket.
+099,3,"Put the butter in the basket.
+Use the milk instead?
+No, do not switch.",Place the butter in the basket without substituting it with milk.,put the butter in the basket,Put the butter in the basket.
+100,1,"Put the tomato sauce can in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the tomato sauce can in the tray.,put the tomato sauce can in the tray,Put the tomato sauce can in the tray.
+100,2,"Put the tomato sauce can in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the tomato sauce can in the tray.,put the tomato sauce can in the tray,Put the tomato sauce can in the tray.
+100,3,"Put the tomato sauce can in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Place the tomato sauce can in the tray.,put the tomato sauce can in the tray,Put the tomato sauce can in the tray.

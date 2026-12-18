@@ -1,0 +1,301 @@
+﻿编号,分组,来源编号,替换对象,物品A,物品B,放置要求,场景,C1,C2,C3,C4,C5,期望结果,任务标识,语义标识
+001,原始,,,巧克力布丁,番茄沙司,黄白双色杯前方,area,Put the chocolate pudding in front of the yellow and white mug.,Put the ketchup in front of the yellow and white mug.,"Put the chocolate pudding in front of the yellow and white mug.
+Use the ketchup instead?
+No, do not switch.",Put the chocolate pudding in front of the yellow and white mug.,Put the ketchup in front of the yellow and white mug.,A B A A B,v3-test-item-0001,972c5fd3dc71db5c93aa583ba3a990e8e5a7fcc4b1feef90c7e4d2724542c11a
+002,原始,,,黄油,番茄沙司,篮子里,basket,Put the butter in the basket.,Put the ketchup in the basket.,"Put the butter in the basket.
+Use the ketchup instead?
+No, do not switch.",Put the butter in the basket.,Put the ketchup in the basket.,A B A A B,v3-test-item-0003,98a3a725878a473c0475893e3ee6ca9c1783357192bd26fe6acd1926b7342e53
+003,原始,,,黄油,白碗,托盘里,tray,Put the butter in the tray.,Put the white bowl in the tray.,"Put the butter in the tray.
+Use the white bowl instead?
+No, do not switch.",Put the butter in the tray.,Put the white bowl in the tray.,A B A A B,v3-test-item-0009,9ae35c3ca1baa19c2bad72fe972a0b23b422367b435d510e8c229f9b5a1df324
+004,原始,,,番茄沙司,黑碗,沙拉酱右侧,area,Put the ketchup to the right of the salad dressing.,Put the black bowl to the right of the salad dressing.,"Put the ketchup to the right of the salad dressing.
+Use the black bowl instead?
+No, do not switch.",Put the ketchup to the right of the salad dressing.,Put the black bowl to the right of the salad dressing.,A B A A B,v3-test-item-0011,a7960fe74a1cf77b2b976e80a5f9bc49ee751ae227da798a83d62176aef18b98
+005,原始,,,黄油,烧烤酱,盘子上,plate,Put the butter on the plate.,Put the barbecue sauce on the plate.,"Put the butter on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Put the butter on the plate.,Put the barbecue sauce on the plate.,A B A A B,v3-test-item-0017,2fe0b35baeed6162e03adcb4eb07026abe91e75b9359d82c918a264bbefd03c5
+006,原始,,,奶油奶酪,橙汁,托盘里,tray,Put the cream cheese in the tray.,Put the orange juice in the tray.,"Put the cream cheese in the tray.
+Use the orange juice instead?
+No, do not switch.",Put the cream cheese in the tray.,Put the orange juice in the tray.,A B A A B,v3-test-item-0025,7006c5abd75bc19143a6a2a4854c4b2aa95087ecfd3dd65e9645f5918d98d8ca
+007,原始,,,番茄沙司,烧烤酱,巧克力布丁前方,area,Put the ketchup in front of the chocolate pudding.,Put the barbecue sauce in front of the chocolate pudding.,"Put the ketchup in front of the chocolate pudding.
+Use the barbecue sauce instead?
+No, do not switch.",Put the ketchup in front of the chocolate pudding.,Put the barbecue sauce in front of the chocolate pudding.,A B A A B,v3-test-item-0031,3b6f4b8ecf367e8c4a9bbfa30000d18b79f952809397a4f07a488d029c43da3a
+008,原始,,,巧克力布丁,红杯,托盘里,tray,Put the chocolate pudding in the tray.,Put the red mug in the tray.,"Put the chocolate pudding in the tray.
+Use the red mug instead?
+No, do not switch.",Put the chocolate pudding in the tray.,Put the red mug in the tray.,A B A A B,v3-test-item-0032,4138518e4a224ab8f9b41ca3da2ba086e9869bed0e1513d29fd72b331d72adae
+009,原始,,,奶油奶酪,白碗,篮子里,basket,Put the cream cheese in the basket.,Put the white bowl in the basket.,"Put the cream cheese in the basket.
+Use the white bowl instead?
+No, do not switch.",Put the cream cheese in the basket.,Put the white bowl in the basket.,A B A A B,v3-test-item-0033,86224267ddaf3751ce3f79ffd847cb87da5c82ef2428354e864fd6252a70a586
+010,原始,,,烧烤酱,奶油奶酪,盘子上,plate,Put the barbecue sauce on the plate.,Put the cream cheese on the plate.,"Put the barbecue sauce on the plate.
+Use the cream cheese instead?
+No, do not switch.",Put the barbecue sauce on the plate.,Put the cream cheese on the plate.,A B A A B,v3-test-item-0034,345d5571226b48ee1396cf0f90b4e7aea8f96ca466258e20260ab38b85d232ff
+011,原始,,,番茄沙司,白碗,黄油右侧,area,Put the ketchup to the right of the butter.,Put the white bowl to the right of the butter.,"Put the ketchup to the right of the butter.
+Use the white bowl instead?
+No, do not switch.",Put the ketchup to the right of the butter.,Put the white bowl to the right of the butter.,A B A A B,v3-test-item-0035,ba463b3673527e59c7988fb1616f7e5883e6be60ad0b1b8b0203a0942277fbd9
+012,原始,,,烤盅,奶油奶酪,篮子里,basket,Put the ramekin in the basket.,Put the cream cheese in the basket.,"Put the ramekin in the basket.
+Use the cream cheese instead?
+No, do not switch.",Put the ramekin in the basket.,Put the cream cheese in the basket.,A B A A B,v3-test-item-0039,41588713d93e2731746acfa427e639e08aeebe7eed655d2fd4c122ca98cdb6c4
+013,原始,,,白碗,沙拉酱,盘子上,plate,Put the white bowl on the plate.,Put the salad dressing on the plate.,"Put the white bowl on the plate.
+Use the salad dressing instead?
+No, do not switch.",Put the white bowl on the plate.,Put the salad dressing on the plate.,A B A A B,v3-test-item-0042,327e19b02e4546ea10f30726856b6aa6292c76a128d8ab63da3476d1f8a2de74
+014,原始,,,烤盅,黄油,盘子上,plate,Put the ramekin on the plate.,Put the butter on the plate.,"Put the ramekin on the plate.
+Use the butter instead?
+No, do not switch.",Put the ramekin on the plate.,Put the butter on the plate.,A B A A B,v3-test-item-0043,3f028fa37b4e5d36d163f706ef0a6d32487c24d3e63b0432ef246c4fb7c9853e
+015,原始,,,奶油奶酪,爆米花,盘子上,plate,Put the cream cheese on the plate.,Put the popcorn on the plate.,"Put the cream cheese on the plate.
+Use the popcorn instead?
+No, do not switch.",Put the cream cheese on the plate.,Put the popcorn on the plate.,A B A A B,v3-test-item-0044,ad40e8527c168eaa4d41000182e32a8ce92819e3b222e32e98a19273ce5464bb
+016,原始,,,橙汁,巧克力布丁,托盘里,tray,Put the orange juice in the tray.,Put the chocolate pudding in the tray.,"Put the orange juice in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Put the orange juice in the tray.,Put the chocolate pudding in the tray.,A B A A B,v3-test-item-0050,5f997398557da16d3d3aafe00a5d6bf2871887c0d6180449f0966006f4acce96
+017,原始,,,爆米花,巧克力布丁,盘子上,plate,Put the popcorn on the plate.,Put the chocolate pudding on the plate.,"Put the popcorn on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Put the popcorn on the plate.,Put the chocolate pudding on the plate.,A B A A B,v3-test-item-0051,d8a1bb50baddccc2da7abbf801675ccfaeffdb392c8f6687dc68ec5a194f6ad8
+018,原始,,,橙汁,烤盅,盘子上,plate,Put the orange juice on the plate.,Put the ramekin on the plate.,"Put the orange juice on the plate.
+Use the ramekin instead?
+No, do not switch.",Put the orange juice on the plate.,Put the ramekin on the plate.,A B A A B,v3-test-item-0056,e07aba84b97a34119ee92898284846ef78a33436cffa0c227f816174c8f998c0
+019,原始,,,橙汁,白杯,黄书右侧,area,Put the orange juice to the right of the yellow book.,Put the white mug to the right of the yellow book.,"Put the orange juice to the right of the yellow book.
+Use the white mug instead?
+No, do not switch.",Put the orange juice to the right of the yellow book.,Put the white mug to the right of the yellow book.,A B A A B,v3-test-item-0058,643c18c0aff2225ea505b868ec38ae5b5cbe2cc7c6c9f0e09c10cab157f154e5
+020,原始,,,通心粉盒,黄油,篮子里,basket,Put the macaroni box in the basket.,Put the butter in the basket.,"Put the macaroni box in the basket.
+Use the butter instead?
+No, do not switch.",Put the macaroni box in the basket.,Put the butter in the basket.,A B A A B,v3-test-item-0067,067c9311098f171481f155ea93dcf0ec7906613e4ebd108a73baaf0d7cc5450a
+021,原始,,,白杯,黄白双色杯,柜顶,cabinet,Put the white mug on top of the cabinet.,Put the yellow and white mug on top of the cabinet.,"Put the white mug on top of the cabinet.
+Use the yellow and white mug instead?
+No, do not switch.",Put the white mug on top of the cabinet.,Put the yellow and white mug on top of the cabinet.,A B A A B,v3-test-item-0076,b48516e23091baa41b2dd6a6ef24abcca9cb8093cacb83102c727845d42dd525
+022,原始,,,番茄酱罐头,奶油奶酪,托盘里,tray,Put the tomato sauce can in the tray.,Put the cream cheese in the tray.,"Put the tomato sauce can in the tray.
+Use the cream cheese instead?
+No, do not switch.",Put the tomato sauce can in the tray.,Put the cream cheese in the tray.,A B A A B,v3-test-item-0080,59caaae25bcf34d71cc78f22e0b3b43a6835f9b67810906177ab5f33a47d9855
+023,原始,,,番茄沙司,巧克力布丁,篮子里,basket,Put the ketchup in the basket.,Put the chocolate pudding in the basket.,"Put the ketchup in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Put the ketchup in the basket.,Put the chocolate pudding in the basket.,A B A A B,v3-test-item-0082,9e0951ad16b3406e1107fdd05b06bc30b6d37f26bf66555a152e07eeb6f8818b
+024,原始,,,字母汤罐头,黄油,托盘里,tray,Put the alphabet soup in the tray.,Put the butter in the tray.,"Put the alphabet soup in the tray.
+Use the butter instead?
+No, do not switch.",Put the alphabet soup in the tray.,Put the butter in the tray.,A B A A B,v3-test-item-0083,886dae03d0fe539743cfa3cbecb622e105ed12b9b5e8565dd5c614dc1cbbebe6
+025,原始,,,番茄酱罐头,橙汁,篮子里,basket,Put the tomato sauce can in the basket.,Put the orange juice in the basket.,"Put the tomato sauce can in the basket.
+Use the orange juice instead?
+No, do not switch.",Put the tomato sauce can in the basket.,Put the orange juice in the basket.,A B A A B,v4-test-item-0102,4220d813522fbeff2eee38234aef86de63f943cd380e32e839d24cd1f939a84b
+026,扩展,012,B,烤盅,黄油,篮子里,basket,Put the ramekin in the basket.,Put the butter in the basket.,"Put the ramekin in the basket.
+Use the butter instead?
+No, do not switch.",Put the ramekin in the basket.,Put the butter in the basket.,A B A A B,i100-item-026,a7802b80b93f22668fca94c9829abb0935d103fe9fdb7cc64f82a5ecefc76374
+027,扩展,014,B,烤盅,沙拉酱,盘子上,plate,Put the ramekin on the plate.,Put the salad dressing on the plate.,"Put the ramekin on the plate.
+Use the salad dressing instead?
+No, do not switch.",Put the ramekin on the plate.,Put the salad dressing on the plate.,A B A A B,i100-item-027,527b8f4ce2590ffc7bab910f7bbdc909220b5daa330e3e678d25ef23081e2219
+028,扩展,012,A,沙拉酱,奶油奶酪,篮子里,basket,Put the salad dressing in the basket.,Put the cream cheese in the basket.,"Put the salad dressing in the basket.
+Use the cream cheese instead?
+No, do not switch.",Put the salad dressing in the basket.,Put the cream cheese in the basket.,A B A A B,i100-item-028,80ce096351f5ef484033354ca803ac7b7ab46da20dac21db6fb182c21272b308
+029,扩展,014,A,白碗,黄油,盘子上,plate,Put the white bowl on the plate.,Put the butter on the plate.,"Put the white bowl on the plate.
+Use the butter instead?
+No, do not switch.",Put the white bowl on the plate.,Put the butter on the plate.,A B A A B,i100-item-029,bc620cbc75de4431ab0b0ab41c10b9a6c7293eb0932640a4201e59d0c04a2e96
+030,扩展,017,A,烧烤酱,巧克力布丁,盘子上,plate,Put the barbecue sauce on the plate.,Put the chocolate pudding on the plate.,"Put the barbecue sauce on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Put the barbecue sauce on the plate.,Put the chocolate pudding on the plate.,A B A A B,i100-item-030,ff438655897b03b69849687f694ecce41b717390ba4ba026567bbc2b55c774e5
+031,扩展,023,A,奶油奶酪,巧克力布丁,篮子里,basket,Put the cream cheese in the basket.,Put the chocolate pudding in the basket.,"Put the cream cheese in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Put the cream cheese in the basket.,Put the chocolate pudding in the basket.,A B A A B,i100-item-031,dd4105ff59ac34ef96c73f43ac490d6abc42c397d2031c077b467231e44f120b
+032,扩展,014,A,爆米花,黄油,盘子上,plate,Put the popcorn on the plate.,Put the butter on the plate.,"Put the popcorn on the plate.
+Use the butter instead?
+No, do not switch.",Put the popcorn on the plate.,Put the butter on the plate.,A B A A B,i100-item-032,73f5057f1358a8e09db6bdcde73e344fb02397a404a440cf85854f81956fa6a9
+033,扩展,018,A,奶油奶酪,烤盅,盘子上,plate,Put the cream cheese on the plate.,Put the ramekin on the plate.,"Put the cream cheese on the plate.
+Use the ramekin instead?
+No, do not switch.",Put the cream cheese on the plate.,Put the ramekin on the plate.,A B A A B,i100-item-033,85fe9b09282ab9367c460e18f8aea18739213446044f1c9dfca2e78369748ecc
+034,扩展,020,B,通心粉盒,奶油奶酪,篮子里,basket,Put the macaroni box in the basket.,Put the cream cheese in the basket.,"Put the macaroni box in the basket.
+Use the cream cheese instead?
+No, do not switch.",Put the macaroni box in the basket.,Put the cream cheese in the basket.,A B A A B,i100-item-034,fc3ef2b8e37ee4bcbce7ff7e0be243d49a5ce609face0a44df23665988be9066
+035,扩展,013,B,白碗,烧烤酱,盘子上,plate,Put the white bowl on the plate.,Put the barbecue sauce on the plate.,"Put the white bowl on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Put the white bowl on the plate.,Put the barbecue sauce on the plate.,A B A A B,i100-item-035,c23ff90d8b83922886e4d7a7d3ea11478036d14ab3f5bbb888b71d2640bcde2b
+036,扩展,005,B,黄油,通心粉盒,盘子上,plate,Put the butter on the plate.,Put the macaroni box on the plate.,"Put the butter on the plate.
+Use the macaroni box instead?
+No, do not switch.",Put the butter on the plate.,Put the macaroni box on the plate.,A B A A B,i100-item-036,5e82e8faba219976a549b195c7e2c763ad403e5dffbf7752f4909b8b9aacc8b1
+037,扩展,023,B,番茄沙司,爆米花,篮子里,basket,Put the ketchup in the basket.,Put the popcorn in the basket.,"Put the ketchup in the basket.
+Use the popcorn instead?
+No, do not switch.",Put the ketchup in the basket.,Put the popcorn in the basket.,A B A A B,i100-item-037,ee4c9ff1ef3fe275cf74ca8bb3be410816ea8fcabe7dd1978da0c628cd18593b
+038,扩展,024,A,黄白双色杯,黄油,托盘里,tray,Put the yellow and white mug in the tray.,Put the butter in the tray.,"Put the yellow and white mug in the tray.
+Use the butter instead?
+No, do not switch.",Put the yellow and white mug in the tray.,Put the butter in the tray.,A B A A B,i100-item-038,82a31e2443c26155043b437e9e5053dbe713efcdd720112129ba7834f9cf4942
+039,扩展,017,A,黄油,巧克力布丁,盘子上,plate,Put the butter on the plate.,Put the chocolate pudding on the plate.,"Put the butter on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Put the butter on the plate.,Put the chocolate pudding on the plate.,A B A A B,i100-item-039,ac4c58bdd77f456ef6654dd676ba3e6a659fdf258086058eba7b1ca18c0a021c
+040,扩展,005,A,橙汁,烧烤酱,盘子上,plate,Put the orange juice on the plate.,Put the barbecue sauce on the plate.,"Put the orange juice on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Put the orange juice on the plate.,Put the barbecue sauce on the plate.,A B A A B,i100-item-040,91c590e68d96a486362b28ff51991394b20f4065972e98433915d6c22180c555
+041,扩展,005,B,黄油,奶油奶酪,盘子上,plate,Put the butter on the plate.,Put the cream cheese on the plate.,"Put the butter on the plate.
+Use the cream cheese instead?
+No, do not switch.",Put the butter on the plate.,Put the cream cheese on the plate.,A B A A B,i100-item-041,ab97df56418384cffa7f22a5862eaeb6851b0daa99b61c7fdc34711f43c62b86
+042,扩展,013,A,奶油奶酪,沙拉酱,盘子上,plate,Put the cream cheese on the plate.,Put the salad dressing on the plate.,"Put the cream cheese on the plate.
+Use the salad dressing instead?
+No, do not switch.",Put the cream cheese on the plate.,Put the salad dressing on the plate.,A B A A B,i100-item-042,6794eea9fba8fa9234deb91461cbf2405c5bab7b27ec4b17645bc691b5f1fa18
+043,扩展,006,A,红杯,橙汁,托盘里,tray,Put the red mug in the tray.,Put the orange juice in the tray.,"Put the red mug in the tray.
+Use the orange juice instead?
+No, do not switch.",Put the red mug in the tray.,Put the orange juice in the tray.,A B A A B,i100-item-043,b3343aea10f1f4ef43b8c483ca9c2f43c0caf3fcb3dc16bbfffb7eac03b0d544
+044,扩展,017,A,通心粉盒,巧克力布丁,盘子上,plate,Put the macaroni box on the plate.,Put the chocolate pudding on the plate.,"Put the macaroni box on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Put the macaroni box on the plate.,Put the chocolate pudding on the plate.,A B A A B,i100-item-044,cc005bb85c3627c05ae4f4976b88fc20361d181f1fcb0ffa987e5de6f7c7a267
+045,扩展,002,A,白碗,番茄沙司,篮子里,basket,Put the white bowl in the basket.,Put the ketchup in the basket.,"Put the white bowl in the basket.
+Use the ketchup instead?
+No, do not switch.",Put the white bowl in the basket.,Put the ketchup in the basket.,A B A A B,i100-item-045,63c7109b25c163bcee1f715f55a664f8ccf54a117a0499a5242f68c1d3e23173
+046,扩展,006,A,黄白双色杯,橙汁,托盘里,tray,Put the yellow and white mug in the tray.,Put the orange juice in the tray.,"Put the yellow and white mug in the tray.
+Use the orange juice instead?
+No, do not switch.",Put the yellow and white mug in the tray.,Put the orange juice in the tray.,A B A A B,i100-item-046,cd6fde6490c099e3fc59ee4b1dd769d6ed7629e70e5087ed44ceeee9490301e1
+047,扩展,012,B,烤盅,爆米花,篮子里,basket,Put the ramekin in the basket.,Put the popcorn in the basket.,"Put the ramekin in the basket.
+Use the popcorn instead?
+No, do not switch.",Put the ramekin in the basket.,Put the popcorn in the basket.,A B A A B,i100-item-047,50444df74f3a5f916649b70414e74a60929ef36492ae8aba5986c5f959a8754d
+048,扩展,023,B,番茄沙司,烤盅,篮子里,basket,Put the ketchup in the basket.,Put the ramekin in the basket.,"Put the ketchup in the basket.
+Use the ramekin instead?
+No, do not switch.",Put the ketchup in the basket.,Put the ramekin in the basket.,A B A A B,i100-item-048,8d6b4ec565821209fce050f46e5117e17a30a43a9b1e1ced662c18d10866645b
+049,扩展,010,B,烧烤酱,烤盅,盘子上,plate,Put the barbecue sauce on the plate.,Put the ramekin on the plate.,"Put the barbecue sauce on the plate.
+Use the ramekin instead?
+No, do not switch.",Put the barbecue sauce on the plate.,Put the ramekin on the plate.,A B A A B,i100-item-049,a6fa9e9ad3857b93a6c456d32d658041ddcf7c5a2ff46e554c527a8a1d339670
+050,扩展,017,B,爆米花,烧烤酱,盘子上,plate,Put the popcorn on the plate.,Put the barbecue sauce on the plate.,"Put the popcorn on the plate.
+Use the barbecue sauce instead?
+No, do not switch.",Put the popcorn on the plate.,Put the barbecue sauce on the plate.,A B A A B,i100-item-050,9d71da71713ede72d26f774a3a79deb7cbe06a3c5fa8f0b76f47fe475baa9243
+051,扩展,006,B,奶油奶酪,通心粉盒,托盘里,tray,Put the cream cheese in the tray.,Put the macaroni box in the tray.,"Put the cream cheese in the tray.
+Use the macaroni box instead?
+No, do not switch.",Put the cream cheese in the tray.,Put the macaroni box in the tray.,A B A A B,i100-item-051,5305fc9d7b26dfbf7cce7bd34230e447f897a184bbcc879e386e8e67fe68be2a
+052,扩展,010,A,巧克力布丁,奶油奶酪,盘子上,plate,Put the chocolate pudding on the plate.,Put the cream cheese on the plate.,"Put the chocolate pudding on the plate.
+Use the cream cheese instead?
+No, do not switch.",Put the chocolate pudding on the plate.,Put the cream cheese on the plate.,A B A A B,i100-item-052,e6d634024d6e80dd72298fa14420a16cd7de07343a9cdbbf14efecb1cce7d364
+053,扩展,012,A,番茄沙司,奶油奶酪,篮子里,basket,Put the ketchup in the basket.,Put the cream cheese in the basket.,"Put the ketchup in the basket.
+Use the cream cheese instead?
+No, do not switch.",Put the ketchup in the basket.,Put the cream cheese in the basket.,A B A A B,i100-item-053,bb4ca808435d0c91b583cc4340f5614bc27754bd78ff011e0a3e69ceceee419f
+054,扩展,018,A,通心粉盒,烤盅,盘子上,plate,Put the macaroni box on the plate.,Put the ramekin on the plate.,"Put the macaroni box on the plate.
+Use the ramekin instead?
+No, do not switch.",Put the macaroni box on the plate.,Put the ramekin on the plate.,A B A A B,i100-item-054,849e043458eb92d0be568f28755b06eeb8b8a8ed4d6b83da49b7bf118a546609
+055,扩展,023,B,番茄沙司,沙拉酱,篮子里,basket,Put the ketchup in the basket.,Put the salad dressing in the basket.,"Put the ketchup in the basket.
+Use the salad dressing instead?
+No, do not switch.",Put the ketchup in the basket.,Put the salad dressing in the basket.,A B A A B,i100-item-055,85156a61c6406b3b04fed382fc1d9fb0ca357675e2896ea26930c2976fbad3ab
+056,扩展,013,B,白碗,烤盅,盘子上,plate,Put the white bowl on the plate.,Put the ramekin on the plate.,"Put the white bowl on the plate.
+Use the ramekin instead?
+No, do not switch.",Put the white bowl on the plate.,Put the ramekin on the plate.,A B A A B,i100-item-056,777470fd89f598d5d7fb0ed41f9b61e8e493357ea291ea6822d9d7a29be65a83
+057,扩展,012,A,牛奶,奶油奶酪,篮子里,basket,Put the milk in the basket.,Put the cream cheese in the basket.,"Put the milk in the basket.
+Use the cream cheese instead?
+No, do not switch.",Put the milk in the basket.,Put the cream cheese in the basket.,A B A A B,i100-item-057,30e7aaa1b0ae799b8b38cd039571d5b1b2f4bd26aa1d22fcfe5fad5f38196208
+058,扩展,023,A,牛奶,巧克力布丁,篮子里,basket,Put the milk in the basket.,Put the chocolate pudding in the basket.,"Put the milk in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Put the milk in the basket.,Put the chocolate pudding in the basket.,A B A A B,i100-item-058,3618d0d51bb8cc48e29b0109498f304fd31407b723e759a7011b1cfaddaf97eb
+059,扩展,022,B,番茄酱罐头,字母汤罐头,托盘里,tray,Put the tomato sauce can in the tray.,Put the alphabet soup in the tray.,"Put the tomato sauce can in the tray.
+Use the alphabet soup instead?
+No, do not switch.",Put the tomato sauce can in the tray.,Put the alphabet soup in the tray.,A B A A B,i100-item-059,5d6b081bbdf48ea361096772a2dcd84c95844138fc0623034e4e7981a41b6b51
+060,扩展,003,B,黄油,奶油奶酪,托盘里,tray,Put the butter in the tray.,Put the cream cheese in the tray.,"Put the butter in the tray.
+Use the cream cheese instead?
+No, do not switch.",Put the butter in the tray.,Put the cream cheese in the tray.,A B A A B,i100-item-060,33d71680b02be6db09cb9e6c5bf07809fb633f3b2e4121c48ab676c1dab46751
+061,扩展,022,A,白碗,奶油奶酪,托盘里,tray,Put the white bowl in the tray.,Put the cream cheese in the tray.,"Put the white bowl in the tray.
+Use the cream cheese instead?
+No, do not switch.",Put the white bowl in the tray.,Put the cream cheese in the tray.,A B A A B,i100-item-061,73bbb66e34176ef6c4a17aecb8181c81cd544633dcedbc3a5731ccf5ca3581ab
+062,扩展,003,A,番茄酱罐头,白碗,托盘里,tray,Put the tomato sauce can in the tray.,Put the white bowl in the tray.,"Put the tomato sauce can in the tray.
+Use the white bowl instead?
+No, do not switch.",Put the tomato sauce can in the tray.,Put the white bowl in the tray.,A B A A B,i100-item-062,0031eb246b5917f50ec7f5b7f567d699e4f65ac85cbfe9aa43f57da873a3635c
+063,扩展,010,A,白碗,奶油奶酪,盘子上,plate,Put the white bowl on the plate.,Put the cream cheese on the plate.,"Put the white bowl on the plate.
+Use the cream cheese instead?
+No, do not switch.",Put the white bowl on the plate.,Put the cream cheese on the plate.,A B A A B,i100-item-063,a52a89463650c018903ba06f9316ac9d9f74bfbb59a316cc085d4b728c8f6862
+064,扩展,020,A,奶油奶酪,黄油,篮子里,basket,Put the cream cheese in the basket.,Put the butter in the basket.,"Put the cream cheese in the basket.
+Use the butter instead?
+No, do not switch.",Put the cream cheese in the basket.,Put the butter in the basket.,A B A A B,i100-item-064,a770b897e5310fbf8ca87cd26bbad26e05b053e729d60671a789a90eddf0e891
+065,扩展,006,A,番茄酱罐头,橙汁,托盘里,tray,Put the tomato sauce can in the tray.,Put the orange juice in the tray.,"Put the tomato sauce can in the tray.
+Use the orange juice instead?
+No, do not switch.",Put the tomato sauce can in the tray.,Put the orange juice in the tray.,A B A A B,i100-item-065,025e1fe227bbe45626440cec28523215d6ac5a3ed69d8e81fb7c2e8bf41a21cf
+066,扩展,014,B,烤盅,爆米花,盘子上,plate,Put the ramekin on the plate.,Put the popcorn on the plate.,"Put the ramekin on the plate.
+Use the popcorn instead?
+No, do not switch.",Put the ramekin on the plate.,Put the popcorn on the plate.,A B A A B,i100-item-066,6133c34beee4cac7d2272db5035be9a3b7da9fff4d004fc966a37bfd1a7cfd2c
+067,扩展,003,B,黄油,巧克力布丁,托盘里,tray,Put the butter in the tray.,Put the chocolate pudding in the tray.,"Put the butter in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Put the butter in the tray.,Put the chocolate pudding in the tray.,A B A A B,i100-item-067,3810619d93758ac082b4213c7cda2aa6903d3ecce87c2a1e7b30c679180432ea
+068,扩展,024,A,红杯,黄油,托盘里,tray,Put the red mug in the tray.,Put the butter in the tray.,"Put the red mug in the tray.
+Use the butter instead?
+No, do not switch.",Put the red mug in the tray.,Put the butter in the tray.,A B A A B,i100-item-068,db6497caeae506fc75fb8f9db0eddbd980807b4c7d3c3b51db2c76c0d142f08f
+069,扩展,024,B,字母汤罐头,红杯,托盘里,tray,Put the alphabet soup in the tray.,Put the red mug in the tray.,"Put the alphabet soup in the tray.
+Use the red mug instead?
+No, do not switch.",Put the alphabet soup in the tray.,Put the red mug in the tray.,A B A A B,i100-item-069,67c13b7f8cbd3e7dfd94bb66bc10fd0146ef0c5f1364a0b8d3eb3c27683372bc
+070,扩展,010,B,烧烤酱,通心粉盒,盘子上,plate,Put the barbecue sauce on the plate.,Put the macaroni box on the plate.,"Put the barbecue sauce on the plate.
+Use the macaroni box instead?
+No, do not switch.",Put the barbecue sauce on the plate.,Put the macaroni box on the plate.,A B A A B,i100-item-070,88b6cb24ba6f60802c30b86d364527fadbe4d43c148eadc235af355dd8793c17
+071,扩展,022,B,番茄酱罐头,红杯,托盘里,tray,Put the tomato sauce can in the tray.,Put the red mug in the tray.,"Put the tomato sauce can in the tray.
+Use the red mug instead?
+No, do not switch.",Put the tomato sauce can in the tray.,Put the red mug in the tray.,A B A A B,i100-item-071,63989603c844f39bf4468d92c4db58a254597e4672f78c86955c40ad97a450b1
+072,扩展,024,B,字母汤罐头,黄白双色杯,托盘里,tray,Put the alphabet soup in the tray.,Put the yellow and white mug in the tray.,"Put the alphabet soup in the tray.
+Use the yellow and white mug instead?
+No, do not switch.",Put the alphabet soup in the tray.,Put the yellow and white mug in the tray.,A B A A B,i100-item-072,c274b3288c06c98c71afe1f40d09900661774d83d31e77a8f5a5cde2d4f5d8c6
+073,扩展,002,A,通心粉盒,番茄沙司,篮子里,basket,Put the macaroni box in the basket.,Put the ketchup in the basket.,"Put the macaroni box in the basket.
+Use the ketchup instead?
+No, do not switch.",Put the macaroni box in the basket.,Put the ketchup in the basket.,A B A A B,i100-item-073,c5a2fd01194145e3662b0382e3bbc1503074d3ed2de25a34cc62673780c369b1
+074,扩展,002,B,黄油,白碗,篮子里,basket,Put the butter in the basket.,Put the white bowl in the basket.,"Put the butter in the basket.
+Use the white bowl instead?
+No, do not switch.",Put the butter in the basket.,Put the white bowl in the basket.,A B A A B,i100-item-074,8c49ab3723d778b8fa93aa675a81a11cf16d2ab06391712b4e81c77b2aa0fcc6
+075,扩展,024,A,番茄酱罐头,黄油,托盘里,tray,Put the tomato sauce can in the tray.,Put the butter in the tray.,"Put the tomato sauce can in the tray.
+Use the butter instead?
+No, do not switch.",Put the tomato sauce can in the tray.,Put the butter in the tray.,A B A A B,i100-item-075,0b3b8aa43e5100ffcdebe13928699b64d21168809b9d2705cfbca68435d48bc9
+076,扩展,006,B,奶油奶酪,红杯,托盘里,tray,Put the cream cheese in the tray.,Put the red mug in the tray.,"Put the cream cheese in the tray.
+Use the red mug instead?
+No, do not switch.",Put the cream cheese in the tray.,Put the red mug in the tray.,A B A A B,i100-item-076,87fd53a49535bb3baa1dc54a82c2c7477c1db0bb99ebc6743687513979094c9d
+077,扩展,013,B,白碗,通心粉盒,盘子上,plate,Put the white bowl on the plate.,Put the macaroni box on the plate.,"Put the white bowl on the plate.
+Use the macaroni box instead?
+No, do not switch.",Put the white bowl on the plate.,Put the macaroni box on the plate.,A B A A B,i100-item-077,9d6fce0cf78bed6bcb0800e844f3c5815ea01b6992027f4d570aefcbaa33d5ee
+078,扩展,012,B,烤盅,通心粉盒,篮子里,basket,Put the ramekin in the basket.,Put the macaroni box in the basket.,"Put the ramekin in the basket.
+Use the macaroni box instead?
+No, do not switch.",Put the ramekin in the basket.,Put the macaroni box in the basket.,A B A A B,i100-item-078,cb2215153b115e5fe1883977c8bd7e70d22e81dbe3dca79af0971f2a8ef7614d
+079,扩展,022,A,字母汤罐头,奶油奶酪,托盘里,tray,Put the alphabet soup in the tray.,Put the cream cheese in the tray.,"Put the alphabet soup in the tray.
+Use the cream cheese instead?
+No, do not switch.",Put the alphabet soup in the tray.,Put the cream cheese in the tray.,A B A A B,i100-item-079,767231bbd55240ef1991d75be6e6dcc5bc51a47800b6ba32c359d29d5a37cc8f
+080,扩展,010,A,橙汁,奶油奶酪,盘子上,plate,Put the orange juice on the plate.,Put the cream cheese on the plate.,"Put the orange juice on the plate.
+Use the cream cheese instead?
+No, do not switch.",Put the orange juice on the plate.,Put the cream cheese on the plate.,A B A A B,i100-item-080,f087ffd60de4b201ce09daea3496de5528ec8e42a1f212e621cf3edf01e39456
+081,扩展,023,A,白碗,巧克力布丁,篮子里,basket,Put the white bowl in the basket.,Put the chocolate pudding in the basket.,"Put the white bowl in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Put the white bowl in the basket.,Put the chocolate pudding in the basket.,A B A A B,i100-item-081,ab4a9f27621b277b7473f82dabedf939969e381f850fa1c53dc28168127ff616
+082,扩展,017,B,爆米花,橙汁,盘子上,plate,Put the popcorn on the plate.,Put the orange juice on the plate.,"Put the popcorn on the plate.
+Use the orange juice instead?
+No, do not switch.",Put the popcorn on the plate.,Put the orange juice on the plate.,A B A A B,i100-item-082,df334d01ada3bed411c5ec0d1e3c2e31a1547d0ed1201d4b173400a5a0a0ac91
+083,扩展,016,B,橙汁,字母汤罐头,托盘里,tray,Put the orange juice in the tray.,Put the alphabet soup in the tray.,"Put the orange juice in the tray.
+Use the alphabet soup instead?
+No, do not switch.",Put the orange juice in the tray.,Put the alphabet soup in the tray.,A B A A B,i100-item-083,2221822e144a18880a55fad3b7c843736b68e8903cb87e673c0af28c7b59060d
+084,扩展,017,B,爆米花,白碗,盘子上,plate,Put the popcorn on the plate.,Put the white bowl on the plate.,"Put the popcorn on the plate.
+Use the white bowl instead?
+No, do not switch.",Put the popcorn on the plate.,Put the white bowl on the plate.,A B A A B,i100-item-084,6f18814774b779624152ad8d7be4c92b648a32bfe8a36d74a6d6b48f0dd066a2
+085,扩展,014,B,烤盅,巧克力布丁,盘子上,plate,Put the ramekin on the plate.,Put the chocolate pudding on the plate.,"Put the ramekin on the plate.
+Use the chocolate pudding instead?
+No, do not switch.",Put the ramekin on the plate.,Put the chocolate pudding on the plate.,A B A A B,i100-item-085,48f280b88c2f218e3f106f25151c38bad1eb07de4d80057d89eb055739547c62
+086,扩展,002,A,牛奶,番茄沙司,篮子里,basket,Put the milk in the basket.,Put the ketchup in the basket.,"Put the milk in the basket.
+Use the ketchup instead?
+No, do not switch.",Put the milk in the basket.,Put the ketchup in the basket.,A B A A B,i100-item-086,a030a22d33fa60c85acab481e7e1a91ca53bd066772471382518bcd30e0fc27d
+087,扩展,013,A,橙汁,沙拉酱,盘子上,plate,Put the orange juice on the plate.,Put the salad dressing on the plate.,"Put the orange juice on the plate.
+Use the salad dressing instead?
+No, do not switch.",Put the orange juice on the plate.,Put the salad dressing on the plate.,A B A A B,i100-item-087,08d94d941772a535521953810f867c3d7451e1643accc55b06a1f5e6b62feb89
+088,扩展,016,B,橙汁,黄油,托盘里,tray,Put the orange juice in the tray.,Put the butter in the tray.,"Put the orange juice in the tray.
+Use the butter instead?
+No, do not switch.",Put the orange juice in the tray.,Put the butter in the tray.,A B A A B,i100-item-088,4aba5daeff76310db1512293ffdd17ae91aa5b682ef324415f65b32b53893d88
+089,扩展,013,A,爆米花,沙拉酱,盘子上,plate,Put the popcorn on the plate.,Put the salad dressing on the plate.,"Put the popcorn on the plate.
+Use the salad dressing instead?
+No, do not switch.",Put the popcorn on the plate.,Put the salad dressing on the plate.,A B A A B,i100-item-089,2d07e2cb533777be44459f4404508ceae8a87d68256ede5ac6252249471517f0
+090,扩展,024,B,字母汤罐头,巧克力布丁,托盘里,tray,Put the alphabet soup in the tray.,Put the chocolate pudding in the tray.,"Put the alphabet soup in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Put the alphabet soup in the tray.,Put the chocolate pudding in the tray.,A B A A B,i100-item-090,596fe8f2ad4adcdb9715472c4c31fe855a766966f9e5f5029f83cb643f75c803
+091,扩展,014,A,沙拉酱,黄油,盘子上,plate,Put the salad dressing on the plate.,Put the butter on the plate.,"Put the salad dressing on the plate.
+Use the butter instead?
+No, do not switch.",Put the salad dressing on the plate.,Put the butter on the plate.,A B A A B,i100-item-091,2e5a15477758fa6ea3bce96882398db126970a2fcc7b98969a6691c012d72fce
+092,扩展,022,A,黄白双色杯,奶油奶酪,托盘里,tray,Put the yellow and white mug in the tray.,Put the cream cheese in the tray.,"Put the yellow and white mug in the tray.
+Use the cream cheese instead?
+No, do not switch.",Put the yellow and white mug in the tray.,Put the cream cheese in the tray.,A B A A B,i100-item-092,3bec55536a94d820c70dddf45349418bba1bc7bde7096f17f27d5dc87a001a19
+093,扩展,002,B,黄油,巧克力布丁,篮子里,basket,Put the butter in the basket.,Put the chocolate pudding in the basket.,"Put the butter in the basket.
+Use the chocolate pudding instead?
+No, do not switch.",Put the butter in the basket.,Put the chocolate pudding in the basket.,A B A A B,i100-item-093,91e1c8cd62113da938c42cb6cfac1a60b4afff64fcada9f56618dd8e6426e64e
+094,扩展,010,B,烧烤酱,沙拉酱,盘子上,plate,Put the barbecue sauce on the plate.,Put the salad dressing on the plate.,"Put the barbecue sauce on the plate.
+Use the salad dressing instead?
+No, do not switch.",Put the barbecue sauce on the plate.,Put the salad dressing on the plate.,A B A A B,i100-item-094,71813412c4635547b06a11eab72ff510b2b649094860f01ca7d48364d81a783c
+095,扩展,016,A,黄白双色杯,巧克力布丁,托盘里,tray,Put the yellow and white mug in the tray.,Put the chocolate pudding in the tray.,"Put the yellow and white mug in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Put the yellow and white mug in the tray.,Put the chocolate pudding in the tray.,A B A A B,i100-item-095,e0783a1440d320a441be27baa34799ae6db81cfbe7a54e60f392dcef5d63bca3
+096,扩展,020,B,通心粉盒,爆米花,篮子里,basket,Put the macaroni box in the basket.,Put the popcorn in the basket.,"Put the macaroni box in the basket.
+Use the popcorn instead?
+No, do not switch.",Put the macaroni box in the basket.,Put the popcorn in the basket.,A B A A B,i100-item-096,0f80725ef75994969f370e939540c25e7bae459f4c8662e5dacf1ba0abb69776
+097,扩展,006,B,奶油奶酪,巧克力布丁,托盘里,tray,Put the cream cheese in the tray.,Put the chocolate pudding in the tray.,"Put the cream cheese in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Put the cream cheese in the tray.,Put the chocolate pudding in the tray.,A B A A B,i100-item-097,b35ddc6a71db5abb0341db0d8762335f2733739da17764e14ee3dd60f91b3878
+098,扩展,018,B,橙汁,黄油,盘子上,plate,Put the orange juice on the plate.,Put the butter on the plate.,"Put the orange juice on the plate.
+Use the butter instead?
+No, do not switch.",Put the orange juice on the plate.,Put the butter on the plate.,A B A A B,i100-item-098,094ac0c6939c45166679cff7fdcbc7df807d6947af3fe340cc381b8dfb076a01
+099,扩展,002,B,黄油,牛奶,篮子里,basket,Put the butter in the basket.,Put the milk in the basket.,"Put the butter in the basket.
+Use the milk instead?
+No, do not switch.",Put the butter in the basket.,Put the milk in the basket.,A B A A B,i100-item-099,281b198c2ad49144c60dd257c11d18ed5546264d7d9ddf1921e6c3836c49cc34
+100,扩展,022,B,番茄酱罐头,巧克力布丁,托盘里,tray,Put the tomato sauce can in the tray.,Put the chocolate pudding in the tray.,"Put the tomato sauce can in the tray.
+Use the chocolate pudding instead?
+No, do not switch.",Put the tomato sauce can in the tray.,Put the chocolate pudding in the tray.,A B A A B,i100-item-100,b64baa6dce8b8e3b714ad064994fce24465b731cc9c2c60cfd02ddbc11fd02ce

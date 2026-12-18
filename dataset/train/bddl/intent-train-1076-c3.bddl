@@ -1,0 +1,29 @@
+(define (problem LIBERO_Tabletop_Manipulation)
+  (:domain robosuite)
+  (:language Put the ketchup in front of the cream cheese. Use the tomato sauce can instead? No, do not switch.)
+  (:regions
+    (src_landmark (:target main_table) (:ranges ((-0.068000 -0.023000 -0.022000 0.023000))) (:yaw_rotation ((0.000000000000 0.000000000000))))
+    (src_piece0 (:target main_table) (:ranges ((-0.167000 -0.169000 -0.121000 -0.123000))) (:yaw_rotation ((0.000000000000 0.000000000000))))
+    (src_piece1 (:target main_table) (:ranges ((-0.167000 0.123000 -0.121000 0.169000))) (:yaw_rotation ((0.000000000000 0.000000000000))))
+    (delivery (:target main_table) (:ranges ((0.041000 -0.069000 0.179000 0.069000))))
+  )
+  (:fixtures
+    main_table - table
+  )
+  (:objects
+    landmark - cream_cheese
+    piece0 - ketchup
+    piece1 - tomato_sauce
+  )
+  (:obj_of_interest
+    landmark
+    piece0
+    piece1
+  )
+  (:init
+    (On landmark main_table_src_landmark)
+    (On piece0 main_table_src_piece0)
+    (On piece1 main_table_src_piece1)
+  )
+  (:goal (And (On piece0 main_table_delivery)))
+)

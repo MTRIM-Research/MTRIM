@@ -1,0 +1,64 @@
+{
+  "GalaxeaVLA": {
+    "archive_sha256": "0204614ae59a2c540e646182fae5754283490ce109b2b236ac1e2459888e388f",
+    "repo": "OpenGalaxea/GalaxeaVLA",
+    "rev": "89f2322b4ad016e192437adc1a2c253b05bab246",
+    "tree": "bafa5a9ee6ecafe93b3ecf2b8867d100c819bac1"
+  },
+  "LIBERO": {
+    "archive_sha256": "05ffcf8349b2e7ef31b038451253d76ca757debbf88c3a0c1de569ca38a80b14",
+    "repo": "Lifelong-Robot-Learning/LIBERO",
+    "rev": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+    "tree": "99f4ada3f1d62e026fc9ff2390eb4ff8a1760e60"
+  },
+  "LIBERO-PI": {
+    "archive_sha256": "0b0daa3659070f929d6032534d193b36b68acd7239b5a33bfc5472ba621ec18e",
+    "repo": "Lifelong-Robot-Learning/LIBERO",
+    "rev": "f78abd68ee283de9f9be3c8f7e2a9ad60246e95c"
+  },
+  "OpenDM": {
+    "archive_sha256": "e287d5769d05d6019dc88b797139b10935aa4edaa8e596d575880e3eb667d934",
+    "repo": "Dexmal/OpenDM",
+    "rev": "03f799120d425ead51d9482bb1da950b6dabade9",
+    "tree": "6fc8e3254f19a75d0b85cc064b6e61280c99099d"
+  },
+  "VLA-JEPA": {
+    "archive_sha256": "438518de306fe3f7d8396a0bd603e3443838eb6039ef4bc0d7c086434d56ad0f",
+    "repo": "ginwind/VLA-JEPA",
+    "rev": "ec907778b4af46a45742baf5ebfb2e055560346e",
+    "tree": "78e75e4dfe8657d3d2b4c61088e4b779f81026d5"
+  },
+  "dexbotic-benchmark": {
+    "archive_sha256": "cd32544a6ac23aa4cec44bc75aa3c6c04e749360443d94252ff71603ca94f131",
+    "repo": "dexmal/dexbotic-benchmark",
+    "rev": "a95078624bd6d6ba5922071a5dd347d0d604ee8c",
+    "tree": "f7a3085c822ec0bd56a98b53a59ed7e810310a7c"
+  },
+  "dlimp-PI": {
+    "archive_sha256": "4e5fe532b448f52ff3cc9718452746c8cba46817d5826686ad1a6fe19fbadff6",
+    "repo": "kvablack/dlimp",
+    "rev": "ad72ce3a9b414db2185bc0b38461d4101a65477a"
+  },
+  "lerobot-PI": {
+    "archive_sha256": "2455b2ed303778f8bcd570caceae0b22c97908eaaf029dff868d9f237b495c00",
+    "repo": "huggingface/lerobot",
+    "rev": "0cf864870cf29f4738d3ade893e6fd13fbd7cdb5"
+  },
+  "lerobot-molmo": {
+    "archive_sha256": "6813a2394366ae4ad163e02cb6d11efa99715f35363c93bb15f59f474ed576e8",
+    "repo": "allenai/lerobot",
+    "rev": "28b4f721f931aab554cb176412223f098023705f"
+  },
+  "molmoact2": {
+    "archive_sha256": "1d27f9ae75db890ff7346156c9efaa225603d4fb268c5de105ffe9f818db7500",
+    "repo": "allenai/molmoact2",
+    "rev": "6070080a20321b4f498ab30f28e1d09ac465edb7",
+    "tree": "3e966a63f1bca202f0feb3ca5dbbdb0d4a6e55a9"
+  },
+  "openpi": {
+    "archive_sha256": "20fc377546b741bb31d1e12aa4003e6e6a54fa0ee3c7b7d8b438157cffb3c683",
+    "repo": "Physical-Intelligence/openpi",
+    "rev": "215abfb217dbac7d5f1273282331b9b1866c0479",
+    "tree": "61c9f9e5f379d2ce053fa84a93d7f04eef8ee4b8"
+  }
+}

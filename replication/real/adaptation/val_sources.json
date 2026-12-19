@@ -1,0 +1,57 @@
+{
+  "cameras": {
+    "front": {
+      "counts": [
+        5441481,
+        161878,
+        98273
+      ],
+      "input": "c2dfbc7cd281fd228b6042205f9b4537ef2dc29b9423af0fae705eda7b1ac337",
+      "label": "74cd7c57cb87c9d70c5810812230c21b70e4072c3eff87f4f89e06ac24effae0",
+      "names": "8eb2f29c1944b5dc3f8b9baedf77d879320a3991fb5605668b9dd64acb7942f5",
+      "samples": 87,
+      "seed": 1473,
+      "sha": "754ee441c741b99774636dd4709947c2442abde15f7847b85c48d701a26fbf2f",
+      "shape": [
+        87,
+        256,
+        256,
+        3
+      ]
+    },
+    "wrist": {
+      "counts": [
+        5276013,
+        245029,
+        246126
+      ],
+      "input": "4e3fe4366c1c76ffbcc092d25e4923045daa3481d58d52f1a52447a2132cddfe",
+      "label": "3e834b485fc4fa35233201600ecb11a53570369568a2ae337f4626a4d351a5b0",
+      "names": "c9bfe1691f73e46ddd450edb73f8735b3df54f6b97078adabb61acdc57c05295",
+      "samples": 88,
+      "seed": 1573,
+      "sha": "4d4135e56ec5c12dfedf3181fa0d55366a8c2df31e28a8590389b2274cc24862",
+      "shape": [
+        88,
+        256,
+        256,
+        3
+      ]
+    }
+  },
+  "code": "7a687d26c818cf37e30972bb80ea8e9446bcbc3d65a270913da5a8ca540ca85f",
+  "computer_time": 1797575763.966398,
+  "labels": "6b6dfb7422cff668921764d341c94ec53a032e6d87f301c30dfeda0565c59290",
+  "opencv": "4.11.0",
+  "plan": "3ca83a79c850b4716fcacd2ec83c1b49bb96fc8a7cb0313afcb93d8eda808d38",
+  "sources": {
+    "bfv": "743e9e8c4e50a2a5289f5c5670d0c8dae8f1c793b601c69d585fd49495924fb7",
+    "bwv": "3e9dddd018cd2a78b6400eab2cbc32ac797e24b98baabbcc04190d78f5a4338c",
+    "f1": "846498ee9136ddc0f5573a21c6883e1a5dc3da90d9c8ea18f9eba009642250ec",
+    "f7": "314a31b39a1d025fcd6f74a37c5f9e6a177c10df830144b77746dbb236703ac2",
+    "w1": "2329494b4f98ac795a59a7862bf14280b63f724c3e1a43de234d135107132282",
+    "w2": "0571aadc761da651749f494553c1cc67ba4a7db56884a8038aadee480451a9cb",
+    "w7": "9a510a3045512bc0af6aeb9c647c90b38fc4b2af27c7bcaa5d11d5bddef08e80"
+  },
+  "split": "val"
+}

@@ -1,0 +1,58 @@
+{
+  "cameras": {
+    "front": {
+      "counts": [
+        25288377,
+        583934,
+        342089
+      ],
+      "input": "d0ae06de1e130c17ff96b67b294dba5ace0cd220d1288ba6b625aeaad0cadd66",
+      "label": "6e219b4eb5cdfeb639316c82ebf066a1ede4c302532c8d8592bbdbd3fc4f40a7",
+      "names": "89be549fb6dc787ea47c81aa0154a2a22629832093e924f1d1583dfc394672b9",
+      "samples": 1600,
+      "seed": 173,
+      "sha": "45eb0dd66ed7a7f3194182c00583c2863a3ce9fdc3ace1a2028e78215216d1ac",
+      "shape": [
+        1600,
+        128,
+        128,
+        3
+      ]
+    },
+    "wrist": {
+      "counts": [
+        21941272,
+        1802819,
+        2470309
+      ],
+      "input": "2a659bd8de05ad00e7c1193f75448e5830d02fc403843b0aa09a92c0152a8131",
+      "label": "7a06f450a1e982064b312faa89f4f803b897c7d46d776492d83ed7c262e77576",
+      "names": "7d24a966a17bf980d884bc77871f1cf4106f31c84c94ee023e4c19a987b5aabc",
+      "samples": 1600,
+      "seed": 273,
+      "sha": "94cb6b7d5d09183eab85b20d6bfa7edc51198479b3874f3d5e0372de10212e49",
+      "shape": [
+        1600,
+        128,
+        128,
+        3
+      ]
+    }
+  },
+  "code": "7a687d26c818cf37e30972bb80ea8e9446bcbc3d65a270913da5a8ca540ca85f",
+  "computer_time": 1797575752.9154625,
+  "labels": "6b6dfb7422cff668921764d341c94ec53a032e6d87f301c30dfeda0565c59290",
+  "opencv": "4.11.0",
+  "plan": "3ca83a79c850b4716fcacd2ec83c1b49bb96fc8a7cb0313afcb93d8eda808d38",
+  "sources": {
+    "bf": "2cc934133b6b452cf0dc32c916ffc234c6798d37eb9682e866e3127ec56ee1ad",
+    "bw": "74bb2e01434a05bca0d95d981f437bb12f1b520e1c55ef9fcc184b2bf6fd283b",
+    "f3": "6193d0b73c8e1ae45df49113e8df596894c26474628f04d557f4f7ba1f027de5",
+    "f5": "48ed75081e5e2109b388c67668811f4737d53b29345887c411fea1f5b6063d90",
+    "w3": "37a52445c7ba6835456bb74258ae789e279173343d5d07c3a61d4d5b0d10b329",
+    "w5": "a5a29ca09598e925e27accf1c4e16fe82dd77b1c411defc121d3eb27e079b111",
+    "w6": "6e1a9a213461e11d1145ccbf2d0aa875aa6a0470222422ae6c424f81c43cf3e7",
+    "wa": "93622baf3db86fdbed8546fda8765b0ff504c5095ddbe6b6a54e5565ceba0b7d"
+  },
+  "split": "train"
+}

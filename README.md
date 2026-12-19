@@ -14,10 +14,11 @@ A user asks a robot to put a can of tomato sauce in a basket, considers orange j
 | [RQ2 · Mitigation](results/RQ2/) | Comparisons with RECAP, Rephrase Before You Act and TF-CAG on the same starts |
 | [RQ3 · Ablation](results/RQ3/) | Original, intervention only, rewrite only and both components |
 | [RQ4 · Transfer to real images](results/RQ4/) | Two camera views, two layouts and two point predictors, scored from recorded outputs |
+| [Replication files](replication/) | Original simulation trajectories, training images and masks, paired camera inputs, batch schedules, environment versions and launch instructions |
 
 ## Reproduce the tables
 
-Run from the repository root with Python 3.10–3.12. The checks use a CPU and need no model downloads, hosted inference, simulator, cameras or robot. Keep Python assertions enabled. The scripts were exercised with Python 3.10 on Linux and Python 3.12 on macOS.
+Use a full checkout and run from the repository root with Python 3.10–3.12. The archive includes binary training and evaluation inputs. Allow at least 6 GiB for the Git objects and working tree, plus space for the Python environment. The table checks need only a CPU and the root dependencies. Keep Python assertions enabled. The original table workflow used Python 3.10 on Linux and Python 3.12 on macOS.
 
 ```sh
 git clone https://github.com/MTRIM-Research/MTRIM.git
@@ -82,7 +83,9 @@ The [real-image evaluation](results/RQ4/summary.csv) requires a correct point fr
 
 ## Release scope
 
-This repository shares the dataset, our method, recorded outcomes for all comparisons, and scripts that recalculate the reported statistics. It includes the selected adapters and visual checkpoints. Obtain the upstream model weights separately as described in the [method guide](method/README.md). The comparison methods' implementations, external VLA runners and weights, private camera photographs, raw training image caches and machine logs are outside this distribution. Input and trajectory digests identify source records. Recalculating a table uses the released observations and does not rerun a VLA or reconstruct missing image pixels.
+The [replication guide](replication/) separates table reconstruction, controller replay, training and fresh model evaluation. The release contains the Intent2200 definitions, MTRIM source and selected checkpoints, [visual training inputs](replication/vision/), [execution records](replication/runs/), [numeric trajectories](replication/trajectories/) and [camera inputs](replication/real/). Each of the 22,458 completed simulator trials has an index row. Identical trajectories share a stored file. The 100 camera evaluation images form 50 pairs. The 15 development images are stored separately.
+
+For new executions, obtain the upstream code and weights from their original providers using the [version and checksum lists](replication/environments/). The [simulation entry points](replication/simulation/) cover the original policies, MTRIM and its component ablations. For the three external mitigation methods, the release supplies their recorded outcomes and trajectories. Their implementations, machine-specific logs, installed environments and third-party foundation weights are outside this repository. The camera study measures point localization on saved images.
 
 The [physical check archive](method/construction/physics.zip) contains 2,220 development candidate records and 100 test checks. The shared failure record for `intent-val-0004` retains the reason and original SHA-256 digest but omits the machine-specific traceback. The public selection manifest hashes the distributed record. Task definitions, outcomes and the replacement decision are unchanged.
 

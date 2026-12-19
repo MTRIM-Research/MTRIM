@@ -69,7 +69,7 @@ These are the original simulation configurations. The OpenPI identifiers are che
 | `molmo` | [allenai/MolmoAct2-LIBERO](https://huggingface.co/allenai/MolmoAct2-LIBERO/tree/0d24a92bd1faf321ef497c3bbd5681af97c65aa2) | 3.8.1 | 50 | 5.1.0 |
 | `jepa` | [ginwind/VLA-JEPA](https://huggingface.co/ginwind/VLA-JEPA/tree/db32b4a4457c39921869f667ac76cf8a8fc39da8/LIBERO) | 3.2.3 | 10 | 4.6.0 |
 
-The dataset reader returns the horizon of each task. For the evaluated tasks it is 280 or 300 actions after settling. Use upstream projects for policy and simulator installation. The source for building the scenes and checking the physical constraints is in [data2200](ops/data2200/). [The reconstruction script](../rebuild.py) reuses saved physical checks and does not invoke a simulator. Full visual retraining requires separately generated simulator images and the private development photographs.
+The dataset reader returns the horizon of each task. For the evaluated tasks it is 280 or 300 actions after settling. Use the [environment inventory](../replication/environments/) and [simulation guide](../replication/simulation/) for a fresh installation. The source for building the scenes and checking the physical constraints is in [data2200](ops/data2200/). [The reconstruction script](../rebuild.py) reuses saved physical checks and does not invoke a simulator. The [visual training guide](../replication/vision/) explains how to prepare the released simulator inputs and [camera development images](real/sources/) in a separate directory.
 
 ## Real observations
 

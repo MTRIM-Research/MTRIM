@@ -1,5 +1,7 @@
 # RQ3 · Component ablation
 
+Use the [simulation guide](../../replication/simulation/) for the four intervention settings. The [trajectory index](../../replication/trajectories/) includes each setting under a distinct method name.
+
 Each of the 1,800 model–task–start keys has four outcomes in [ablation.csv](records/ablation.csv). Each model has 100 tasks and three starts per task. [episodes.csv](records/episodes.csv) records the policy input and intervention input for the two configurations with intervention enabled.
 
 | Configuration | Policy instruction | Intervention |

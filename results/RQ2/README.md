@@ -1,5 +1,7 @@
 # RQ2 · Mitigation on the same starts
 
+The [trajectory index](../../replication/trajectories/) covers the six original policies, the three external comparisons and MTRIM. The [simulation guide](../../replication/simulation/) shows how to run the original and full arms on saved starts.
+
 Each model receives 100 C3 tasks with three starts. We compare MTRIM against three external methods on all 300 starts per model. The VLA weights and terminal scoring rule are held fixed within a model. No retry replaces a first attempt.
 
 ## Records

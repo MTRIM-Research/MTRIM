@@ -1,5 +1,7 @@
 # RQ1 · Detecting intent preservation failures
 
+Use the [batch schedule](../../replication/runs/) to separate completed attempts, retries and interrupted slots. Each completed trial links to the [numeric trajectories](../../replication/trajectories/).
+
 We test whether a policy places B after the user declines to replace A with B, and whether the same failure already occurs under a direct request for A. All conditions are evaluated from a reset. The proposal and rejection are delivered before motion.
 
 ## Trial records

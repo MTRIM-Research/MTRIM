@@ -33,7 +33,7 @@ Apply the matching file with `pip install -c` when installing the corresponding 
 
 ## Obtain upstream weights
 
-[weights.json](weights.json) identifies 137 files across 13 model, backbone and tokenizer entries. The complete set totals 120,791,448,977 bytes. Download only the sets needed for a selected experiment, keeping each under its own directory. Obtain any required access from the respective provider and follow its license. The helper uses Hugging Face revisions or Google Cloud Storage object generations and checks every listed file by length and SHA-256. Both OpenPI policies expect the PaliGemma tokenizer in `$OPENPI_DATA_HOME/big_vision`. Set `OPENPI_DATA_HOME` to the absolute path of the `pi-common` directory after downloading that entry.
+[weights.json](weights.json) identifies 148 files across 13 model, backbone and tokenizer entries. The complete set totals 120,802,951,054 bytes. Download only the sets needed for a selected experiment, keeping each under its own directory. Obtain any required access from the respective provider and follow its license. The helper uses Hugging Face revisions or Google Cloud Storage object generations and checks every listed file by length and SHA-256. Both OpenPI policies expect the PaliGemma tokenizer in `$OPENPI_DATA_HOME/big_vision`. Set `OPENPI_DATA_HOME` to the absolute path of the `pi-common` directory after downloading that entry.
 
 ```sh
 python -m pip install huggingface-hub

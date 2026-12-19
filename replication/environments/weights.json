@@ -361,10 +361,22 @@
   "jepa-video": {
     "files": [
       {
+        "bytes": 785,
+        "git": "668b8313f1fba53d2e40c8ef22782b8ca0f461ba",
+        "path": "config.json",
+        "sha256": "3dec96fe962e94e569182d3a7b9ef0dd74b6b8c89c337a428e43e10d593e70c9"
+      },
+      {
         "bytes": 1303947864,
         "git": "6c833283f113f6ae0f44658855f76640fac72faa",
         "path": "model.safetensors",
         "sha256": "25466aef85727d16546c6cf8c99f12fcfad9cbca8225d45f23685e2e025b786b"
+      },
+      {
+        "bytes": 1298,
+        "git": "c5dd15b27643a7fd207aa6f59373f255036b9a8b",
+        "path": "video_preprocessor_config.json",
+        "sha256": "d2fab4418fc0390b62c4cd72ade56908a7929f80c62288adbe10dd8d23421227"
       }
     ],
     "repo": "facebook/vjepa2-vitl-fpc64-256",
@@ -373,10 +385,64 @@
   "jepa-vlm": {
     "files": [
       {
+        "bytes": 5502,
+        "git": "e49e75bdda104c8de941eb20e0b3765184fb27bc",
+        "path": "chat_template.json",
+        "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+      },
+      {
+        "bytes": 1505,
+        "git": "0cd8c646eb55794594b14fefcd1d3acea5cc000f",
+        "path": "config.json",
+        "sha256": "bec4b3d446efa05807365c9e1cec03ac590836879d02f3a6da879971154bdd3b"
+      },
+      {
+        "bytes": 269,
+        "git": "7bb37933d2d86e4ceaabcc6540be989658f238e9",
+        "path": "generation_config.json",
+        "sha256": "1e241830b48b397cb0900101421df5450baddc7adf01e5fc86b5615865f3bae4"
+      },
+      {
+        "bytes": 1671839,
+        "git": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+        "path": "merges.txt",
+        "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+      },
+      {
         "bytes": 4255140312,
         "git": "756540b03375b1bb98d2b4b2c562f02eaf569821",
         "path": "model.safetensors",
         "sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+      },
+      {
+        "bytes": 390,
+        "git": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+        "path": "preprocessor_config.json",
+        "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+      },
+      {
+        "bytes": 7032403,
+        "git": "c6cc1014128b19d1fc46b1d30a23e3b1d35db421",
+        "path": "tokenizer.json",
+        "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7"
+      },
+      {
+        "bytes": 10868,
+        "git": "d3d3763207692c78780f4bf42d4dadf49a5c8012",
+        "path": "tokenizer_config.json",
+        "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+      },
+      {
+        "bytes": 385,
+        "git": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+        "path": "video_preprocessor_config.json",
+        "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+      },
+      {
+        "bytes": 2776833,
+        "git": "4783fe10ac3adce15ac8f358ef5462739852c569",
+        "path": "vocab.json",
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
       }
     ],
     "repo": "Qwen/Qwen3-VL-2B-Instruct",

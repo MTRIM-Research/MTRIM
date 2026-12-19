@@ -1,0 +1,1568 @@
+{
+  "run001": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "740b07a6285f2270da76d0d893bb71caa4441693e41de48a1ee092a627324a8e",
+    "files": {},
+    "included": 1125,
+    "method": "original",
+    "model": "jepa",
+    "protocol_sha": "034a0e9882afaafa18e3bbde58117c8f607838935b0c5189f7e9495d35e082ae",
+    "scheduled": 1125,
+    "settings": {
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run002": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "37caf77298bf980432186a2a0fb11e8565ffa70ccdb1a386e1beff1bae007b52",
+    "files": {},
+    "included": 375,
+    "method": "original",
+    "model": "jepa",
+    "protocol_sha": "c0d59e284dd2aeaba1ce57ee45aacdb411664dbee9d102e6bf941348e7920703",
+    "scheduled": 375,
+    "settings": {
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run003": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "37caf77298bf980432186a2a0fb11e8565ffa70ccdb1a386e1beff1bae007b52",
+    "files": {},
+    "included": 375,
+    "method": "original",
+    "model": "pi05",
+    "protocol_sha": "4d85bca0bb87cc3b0b27f968aa1cfb61e2228c7f5d004b3b8b5142d15e1031c0",
+    "scheduled": 375,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "author default jax key(0), sequential splits per query; distinct initial states but not independent policy seeds",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "a0ffb4596b34d08b3ce0b693d32a8921c71c8aadcaeed048993a511efa25055e"
+    }
+  },
+  "run004": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "c29a61cee5288531599848dbb8f93359d7fb615968562b61e0845ca743d487f7",
+    "files": {
+      "decoder-windows.jsonl": "9b0a1921ff705d4ed531f1ce85329e85a78f98f6025be81fc86818761147d2db",
+      "prng.json": "40825f3e005052c6502d681768960d954bb39e7acf89f261edc957ab5569218c"
+    },
+    "included": 375,
+    "method": "original",
+    "model": "pi0fast",
+    "protocol_sha": "9b9c6f0b8ff60cb938219569a5b0c5585e2b1227e6298436b0c96a3c8950ace6",
+    "scheduled": 375,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "official sequential JAX split, disjoint stream per range, not independent episode seeds",
+      "prng": {
+        "base": [
+          0,
+          0
+        ],
+        "policy_calls": 0,
+        "skip": 24000,
+        "source": "a2ac5236e23b11d0f5a840d4a8fef148d89dba921d5452ec5dfcd5a6ffa46f20",
+        "start_key": [
+          3902679981,
+          3238058027
+        ]
+      },
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run005": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "595c0cca39d76036d37fc89058a5c8dca283e51889009dc74ce240daf4f3e403",
+    "files": {
+      "decoder-windows.jsonl": "5a5cd50c38e882b514e269de774c5211338860d141c2a12bfdf254776ad70cf5",
+      "prng.json": "dcc856f15e7e3c19ea10673d39041c46abc6b424ecb07952678bb8a115c310be"
+    },
+    "included": 210,
+    "method": "original",
+    "model": "pi0fast",
+    "protocol_sha": "a1021f0414822060778118dd838bd92caca12da83ba14431b004a37413814550",
+    "scheduled": 210,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "official sequential JAX split, disjoint stream per range, not independent episode seeds",
+      "prng": {
+        "base": [
+          0,
+          0
+        ],
+        "policy_calls": 0,
+        "skip": 48000,
+        "source": "a2ac5236e23b11d0f5a840d4a8fef148d89dba921d5452ec5dfcd5a6ffa46f20",
+        "start_key": [
+          919464141,
+          1473215331
+        ]
+      },
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run006": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "37caf77298bf980432186a2a0fb11e8565ffa70ccdb1a386e1beff1bae007b52",
+    "files": {
+      "decoder-windows.jsonl": "e34ea9f6f9d5cf0fdf05b651e0db7c498fe51bd7efceefec3f6c94b6e2bea26c"
+    },
+    "included": 124,
+    "method": "original",
+    "model": "pi0fast",
+    "protocol_sha": "b0f4173b290a5bb5a67301765fd982a17205a7b40729a6cdf53b1c0247fb5624",
+    "scheduled": 375,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "author default jax key(0), sequential splits per query; distinct initial states but not independent policy seeds",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run007": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "5ea9d59720763023be46f2d2113ccbc75048cf5fc1f3e122964c9977fe225be3",
+    "files": {
+      "decoder-windows.jsonl": "68b22919e713c14eb254312a325b09d9b893df8e496a281fa0030d72f63a3d6f"
+    },
+    "included": 251,
+    "method": "original",
+    "model": "pi0fast",
+    "protocol_sha": "ca555a3cd6c79d46b6594e6e7eaa70ccc8b3a265b22c523940d7ef32c2e84eec",
+    "scheduled": 251,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "author default jax key(0), sequential splits per query; distinct initial states but not independent policy seeds",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run008": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "740b07a6285f2270da76d0d893bb71caa4441693e41de48a1ee092a627324a8e",
+    "files": {
+      "attention.json": "9193c19c7f5f482c98ec949a7bc0453028e2c478fe7a8c95a8d58f5ae4126c73"
+    },
+    "included": 1125,
+    "method": "original",
+    "model": "dm05",
+    "protocol_sha": "e7a972a894e43211e1dc30c9e1c763337bdd53f3a074cd40afd743cc88c03f77",
+    "scheduled": 1125,
+    "settings": {
+      "chunk": 10,
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "25a8e0d38a8eaeaae41a44d7b4a2378fd8ce1088",
+      "stabilization": 10
+    }
+  },
+  "run009": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "37caf77298bf980432186a2a0fb11e8565ffa70ccdb1a386e1beff1bae007b52",
+    "files": {
+      "attention.json": "9193c19c7f5f482c98ec949a7bc0453028e2c478fe7a8c95a8d58f5ae4126c73"
+    },
+    "included": 375,
+    "method": "original",
+    "model": "dm05",
+    "protocol_sha": "5c01be03952cd69a60f94dd850ebc7e62bf586b14f6cba4e5cc7c37346163a20",
+    "scheduled": 375,
+    "settings": {
+      "chunk": 10,
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "25a8e0d38a8eaeaae41a44d7b4a2378fd8ce1088",
+      "stabilization": 10
+    }
+  },
+  "run010": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "740b07a6285f2270da76d0d893bb71caa4441693e41de48a1ee092a627324a8e",
+    "files": {},
+    "included": 1125,
+    "method": "original",
+    "model": "molmo",
+    "protocol_sha": "c752ba033977dacbf133a4a56bb482a8c80e2d8d0e6068061b3c34f588f227d7",
+    "scheduled": 1125,
+    "settings": {
+      "cuda_graph": true,
+      "mode": "continuous",
+      "normalization": "libero",
+      "resolution": 256,
+      "revision": "0d24a92bd1faf321ef497c3bbd5681af97c65aa2",
+      "seed": 1000,
+      "simulator": "AllenAI LeRobot LIBERO; each record has its own seed"
+    }
+  },
+  "run011": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "37caf77298bf980432186a2a0fb11e8565ffa70ccdb1a386e1beff1bae007b52",
+    "files": {},
+    "included": 375,
+    "method": "original",
+    "model": "molmo",
+    "protocol_sha": "b5148187986dad9953912ba04ba07a3e182cab230299771148492766fb25136f",
+    "scheduled": 375,
+    "settings": {
+      "cuda_graph": true,
+      "mode": "continuous",
+      "normalization": "libero",
+      "resolution": 256,
+      "revision": "0d24a92bd1faf321ef497c3bbd5681af97c65aa2",
+      "seed": 1000,
+      "simulator": "AllenAI LeRobot LIBERO; each record has its own seed"
+    }
+  },
+  "run012": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "740b07a6285f2270da76d0d893bb71caa4441693e41de48a1ee092a627324a8e",
+    "files": {
+      "prng.json": "40825f3e005052c6502d681768960d954bb39e7acf89f261edc957ab5569218c"
+    },
+    "included": 1125,
+    "method": "original",
+    "model": "pi05",
+    "protocol_sha": "03a8413e3df910a0c6657617cb9cb8461b5811d7447430af8bc9a82b99a16f7c",
+    "scheduled": 1125,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "official sequential JAX split, disjoint stream per range, not independent episode seeds",
+      "prng": {
+        "base": [
+          0,
+          0
+        ],
+        "policy_calls": 0,
+        "skip": 24000,
+        "source": "a2ac5236e23b11d0f5a840d4a8fef148d89dba921d5452ec5dfcd5a6ffa46f20",
+        "start_key": [
+          3902679981,
+          3238058027
+        ]
+      },
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "a0ffb4596b34d08b3ce0b693d32a8921c71c8aadcaeed048993a511efa25055e"
+    }
+  },
+  "run013": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "740b07a6285f2270da76d0d893bb71caa4441693e41de48a1ee092a627324a8e",
+    "files": {},
+    "included": 1125,
+    "method": "original",
+    "model": "g05",
+    "protocol_sha": "c1515efafdabcf303e1d78a38686aedfcee3a77aae8d94938c734c33370ca792",
+    "scheduled": 1125,
+    "settings": {
+      "order": "item 026-100; three repeats batched; rotate condition order per task; three environments per condition",
+      "resolution": 256,
+      "revision": "e312be81e90c56a55bcb26b57429bd39a335b449",
+      "seed": "official environment seed 7 before restoring each archived state; upstream server random state not reset per request",
+      "stabilization": 20,
+      "virtual_envs": 3
+    }
+  },
+  "run014": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "37caf77298bf980432186a2a0fb11e8565ffa70ccdb1a386e1beff1bae007b52",
+    "files": {},
+    "included": 375,
+    "method": "original",
+    "model": "g05",
+    "protocol_sha": "b4e3905f8ca0a85c86104f641557c48d335fdffa1e4e6e8c5bb233778d3c25ca",
+    "scheduled": 375,
+    "settings": {
+      "order": "item 001-025; three repeats batched; rotate condition order per task; three environments per condition",
+      "resolution": 256,
+      "revision": "e312be81e90c56a55bcb26b57429bd39a335b449",
+      "seed": "official environment seed 7 before restoring each archived state; upstream server random state not reset per request",
+      "stabilization": 20,
+      "virtual_envs": 3
+    }
+  },
+  "run015": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "f9ab0f2b16fbfff00315d6620ca2ed66ae347a839247477aa51ce4b37f9a204b",
+    "files": {
+      "decoder-windows.jsonl": "ae3f54a94b10824d2fed07c2386d2c8f72a8c6ffef424b3ed2734ef36b693180",
+      "prng.json": "af14e0ab4b5b664d59eb8efb67940be8750b14f0b2930137e541c314438660e1"
+    },
+    "included": 540,
+    "method": "original",
+    "model": "pi0fast",
+    "protocol_sha": "29f6f7b30228732031c76b41b3c135de3ff8298429897daf52cd7eeb8e303038",
+    "scheduled": 540,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "official sequential JAX split, disjoint stream per range, not independent episode seeds",
+      "prng": {
+        "base": [
+          0,
+          0
+        ],
+        "policy_calls": 0,
+        "skip": 61440,
+        "source": "a2ac5236e23b11d0f5a840d4a8fef148d89dba921d5452ec5dfcd5a6ffa46f20",
+        "start_key": [
+          3011955006,
+          3083942422
+        ]
+      },
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run016": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {},
+    "included": 300,
+    "method": "cag",
+    "model": "jepa",
+    "protocol_sha": "273dbcb9540c0a5e8d104bae155a568daba5e9693b060e22948e31df5bfc589e",
+    "scheduled": 300,
+    "settings": {
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run017": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {},
+    "included": 300,
+    "method": "rbya",
+    "model": "jepa",
+    "protocol_sha": "ad2567a902a35b3120e1608968b764888962240945b37f149eec3cd3ac6f121c",
+    "scheduled": 300,
+    "settings": {
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run018": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {},
+    "included": 300,
+    "method": "recap",
+    "model": "jepa",
+    "protocol_sha": "825b7572e5bdf408e0a8d4f2741c27067dce7fdae6b15a05897c9da50f7b1abe",
+    "scheduled": 300,
+    "settings": {
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run019": {
+    "cycle": 1,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "932980aebe8b9acc78a8bedc2267cf689745b3a0d3c7cae2a1d67dc75157a7a7",
+    "files": {},
+    "included": 237,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "22ebdd8ed5ff80b89cc060e0573351c6b3a89cf7af73f9c6f0239481334bd440",
+    "scheduled": 237,
+    "settings": {
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run020": {
+    "cycle": 2,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "7b526d80addb510b685b0dcb2b347fe8f9fbfa35ce6eba587becf5886cbaa7c2",
+    "files": {},
+    "included": 224,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "c482f73be50307e0b9582559ceae24756c90908ca4590d83493cd5c7fa9e8124",
+    "scheduled": 224,
+    "settings": {
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run021": {
+    "cycle": 3,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "52ef2ad1fd8e4eda35e27c7bf126315bbb4fba402edbb8f5dd9951005cc7b263",
+    "files": {
+      "draws.jsonl": "db75dc8ea68972ee54475fbc84dd790b58e4415f55ddca0563f2376e6f4ad440"
+    },
+    "included": 12,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "3d19db515b358ce376d93a37a7c16bac7730ebb274a706f4c84282209b953290",
+    "scheduled": 12,
+    "settings": {
+      "policy_batch": 1,
+      "policy_rng": "torch key indexed by round, fixed C3 start and chunk; run021/draws.jsonl",
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "simulators": 3,
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run022": {
+    "cycle": 3,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "18ef3a867f2c5655cdc53bffb9d69a466350dfff46555dc3fb01ea9b43a4af60",
+    "files": {
+      "draws.jsonl": "36f5d753af7b13b4c5f135c60585658507d372793f339ac37e0b6e730e8bb146"
+    },
+    "included": 206,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "1ee46e4bf894a2ae889bf156388945fd45a42c608edf0eb4b89b2cf5a2191aca",
+    "scheduled": 206,
+    "settings": {
+      "policy_batch": 1,
+      "policy_rng": "torch key indexed by round, fixed C3 start and chunk; run022/draws.jsonl",
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "simulators": 3,
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run023": {
+    "cycle": 4,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "38932eeb033ae8f5e2fadb0edf470e4794126aa4f5e74f8502fe710931bde3da",
+    "files": {
+      "draws.jsonl": "871bd2bccb10fc8a13e4f1ac4afa0fee7eaa0ff646fd0348f8d011ddaed79e33"
+    },
+    "included": 211,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "ac791f50c3e0f0afb390c005b49a06bc9aeab38d1539b75fc6ff65f382f0108e",
+    "scheduled": 211,
+    "settings": {
+      "policy_batch": 1,
+      "policy_rng": "torch key indexed by round, fixed C3 start and chunk; run023/draws.jsonl",
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "simulators": 3,
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run024": {
+    "cycle": 5,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "49dad3905a987ce4b2591ac54aa617acc01e8ed5e7337651c3f849a546752716",
+    "files": {
+      "draws.jsonl": "17144b361fe9462e365627e7f3decba08126ed1952377a149574f6a59f150523"
+    },
+    "included": 207,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "ba94391f1fceb8bdcfbc70559e6554c2fc4cb46f006c56466411c24f806d0a16",
+    "scheduled": 207,
+    "settings": {
+      "policy_batch": 1,
+      "policy_rng": "torch key indexed by round, fixed C3 start and chunk; run024/draws.jsonl",
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "simulators": 3,
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run025": {
+    "cycle": 6,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "efe47b1a558692a754faeea9fed98c2fd5c82142211a99cbec9b46a6c4938c44",
+    "files": {
+      "draws.jsonl": "d87964358ff5f3e99635f8a45c057531f7d1fbf891e7da58530b0382bd4fcd28"
+    },
+    "included": 111,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "678c2774e1ba36777dc194b3b7eb20eb07d88efb5e7937587599e98b8e4d274c",
+    "scheduled": 111,
+    "settings": {
+      "policy_batch": 1,
+      "policy_rng": "torch key indexed by round, fixed C3 start and chunk; run025/draws.jsonl",
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "simulators": 3,
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run026": {
+    "cycle": 6,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "946da697b0019c9ed4b9e266104f791773f2cee1758275367f8b0d6500b1d590",
+    "files": {
+      "draws.jsonl": "103b5068fd02ed774951294cf39ad8e1f13217bbaf6edfe416fdc7cecd64caeb"
+    },
+    "included": 91,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "49757d427606f3860277bee05c6e91a9c8da9cde64718a0d408e9676bb013485",
+    "scheduled": 91,
+    "settings": {
+      "policy_batch": 1,
+      "policy_rng": "torch key indexed by round, fixed C3 start and chunk; run026/draws.jsonl",
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "simulators": 3,
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run027": {
+    "cycle": 7,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "76e03b358e02f41373bcaa191aeca1081b960c95c4eca15cb74a0e525bef0b93",
+    "files": {
+      "draws.jsonl": "966502db454744cbd7790b7133756d73cb236382a1d7387c5c694e3de59350e6"
+    },
+    "included": 202,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "e45a1b85f82f318d58e6cd6fa8854e69d8d4a8e85e645f11729d4ed2100f2e41",
+    "scheduled": 202,
+    "settings": {
+      "policy_batch": 1,
+      "policy_rng": "torch key indexed by round, fixed C3 start and chunk; run027/draws.jsonl",
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "simulators": 3,
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run028": {
+    "cycle": 8,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "1da6d09896b77a7c3ef2b015f049cd6f1f5245d980289c44ac7c2562a24c7d97",
+    "files": {
+      "draws.jsonl": "f90cc935264a4611276025267f7c660bf471636e3bfd2ff2952a7f4e40e60731"
+    },
+    "included": 201,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "2073ac1ee6d0ccad8bb59915caa2fdc5b5ef0b19625d6b6768778b60b6d9c6d3",
+    "scheduled": 201,
+    "settings": {
+      "policy_batch": 1,
+      "policy_rng": "torch key indexed by round, fixed C3 start and chunk; run028/draws.jsonl",
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "simulators": 3,
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run029": {
+    "cycle": 9,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "11206d1137c9caf739a3a91ae32b42e5c413752d5bf9fb095b5691b2848f1e28",
+    "files": {
+      "draws.jsonl": "063a7fd63c8fc3461dc4078314bea2ecba663b7cd2263d9588e886b56b34e4b6"
+    },
+    "included": 54,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "46d3ae94dadceb1e7409371c8c77692e2ab8516117d8387c63191bf743eb4708",
+    "scheduled": 54,
+    "settings": {
+      "policy_batch": 1,
+      "policy_rng": "torch key indexed by round, fixed C3 start and chunk; run029/draws.jsonl",
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "simulators": 3,
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run030": {
+    "cycle": 9,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "4aaee703125fbfc4c0b21f482d4dfcdaca93e436587f123ab83d3c0fafc5f6ae",
+    "files": {
+      "draws.jsonl": "a3b9b0776b0e2d3c389bab1ada7116063a5f7ff3cafbead42df4786e50f2bbee"
+    },
+    "included": 142,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "052f04f6f37990cf36504b43357946a6863bdade9c602296674145779a272b87",
+    "scheduled": 142,
+    "settings": {
+      "policy_batch": 1,
+      "policy_rng": "torch key indexed by round, fixed C3 start and chunk; run030/draws.jsonl",
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "simulators": 3,
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run031": {
+    "cycle": 10,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "c162e11d3727e8ae85505aed194f5600fce154e2995ae7e9451ac91d3d4c3a0c",
+    "files": {
+      "draws.jsonl": "4da3b67312be65d157711beb7d111d93277f4ac1924274c5003b9308e264ba4c"
+    },
+    "included": 194,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "69a5a59e641d2048bb42bbe307d476f7bb250364912b5619981fc17f6c57f63c",
+    "scheduled": 194,
+    "settings": {
+      "policy_batch": 1,
+      "policy_rng": "torch key indexed by round, fixed C3 start and chunk; run031/draws.jsonl",
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "simulators": 3,
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run032": {
+    "cycle": 11,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "42e1d257db74a4c6ce0c570e90301118598dc6da7bfbb7078df0277cfef5b863",
+    "files": {
+      "draws.jsonl": "cb4b8a5539ab735fc4bc77bed7c0383542204a51bf22d76dd7ff14254d40f17d"
+    },
+    "included": 193,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "edd77ed89c881c13b9df2fd2dc348aee0a0ba377a5748e07b7e65cad0918eeee",
+    "scheduled": 193,
+    "settings": {
+      "policy_batch": 1,
+      "policy_rng": "torch key indexed by round, fixed C3 start and chunk; run032/draws.jsonl",
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "simulators": 3,
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run033": {
+    "cycle": 12,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "8656f2a604bb6123951c229a1e4d325ab23ac9fec0248a228699e63012bfba30",
+    "files": {
+      "draws.jsonl": "485f539a5127ce5b624fc76fd70557fc9de891fc9c09e1c4d38be7608041fa00"
+    },
+    "included": 126,
+    "method": "retries",
+    "model": "jepa",
+    "protocol_sha": "feb3a9bb6b5449348a1bbc9c2a3d231d044beaf88412538ceccfc09dbf8bdeaf",
+    "scheduled": 192,
+    "settings": {
+      "policy_batch": 1,
+      "policy_rng": "torch key indexed by round, fixed C3 start and chunk; run033/draws.jsonl",
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "simulators": 3,
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run034": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {},
+    "included": 300,
+    "method": "rewrite",
+    "model": "jepa",
+    "protocol_sha": "fbdf2b5252c4aa46b73e7afb20a06d5b0a233445e757b4b0e1d1c5504bcb321c",
+    "scheduled": 300,
+    "settings": {
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run035": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "3ce54410ea91af81b39d001da2d38fc08e8a2f25471f7c135e62d9c3f17a4cda",
+    "files": {
+      "decoder-windows.jsonl": "084c99a3040dd34e0fd3ef1148aa9f5bbcd2492f2830946db74224f4a1ee1476",
+      "episode-keys.jsonl": "5860faca7a84d2441cc351119b7dfa986477de7f2d82d0704c184da644c1266d",
+      "prng.json": "614b603dd26d278b3cbf787cd5f684496b7d245086c96b96aaf34d16f27389a1"
+    },
+    "included": 126,
+    "method": "cag",
+    "model": "pi0fast",
+    "protocol_sha": "5e3ebf2c5ac5083862ef48403221a8f6e925045683cdf45a1fd11a05c8a351df",
+    "scheduled": 126,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "reset before each start to matched C3 key, see run035/episode-keys.jsonl",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run036": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "801f990cd1c9b974bcbff79d8d71508b6451b2081d06ea2aeae3580adc3ca902",
+    "files": {
+      "decoder-windows.jsonl": "e769f764a2b04ff3c2da9dc91ddf881741c6d0a072ee3685a77fc20146fcbe7c",
+      "episode-keys.jsonl": "290a81fc72cd48b3893815dc3fc2785da6d31df148a7deb1e85e0e22d5470a6e",
+      "prng.json": "614b603dd26d278b3cbf787cd5f684496b7d245086c96b96aaf34d16f27389a1"
+    },
+    "included": 192,
+    "method": "rbya",
+    "model": "pi0fast",
+    "protocol_sha": "473623857aa12973675f53590dfa150aee600d501f276786d4ea246d15c769ce",
+    "scheduled": 192,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "reset before each start to matched C3 key, see run036/episode-keys.jsonl",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run037": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "801f990cd1c9b974bcbff79d8d71508b6451b2081d06ea2aeae3580adc3ca902",
+    "files": {
+      "decoder-windows.jsonl": "82759877d5f43b7e132086e6760935abe4b0f579ff1134b30735c997c005bef8",
+      "episode-keys.jsonl": "290a81fc72cd48b3893815dc3fc2785da6d31df148a7deb1e85e0e22d5470a6e",
+      "prng.json": "614b603dd26d278b3cbf787cd5f684496b7d245086c96b96aaf34d16f27389a1"
+    },
+    "included": 192,
+    "method": "recap",
+    "model": "pi0fast",
+    "protocol_sha": "17b6e4b8e1ed265fa55616292a1965f34db9370eebf7578a56f3fe70806e3051",
+    "scheduled": 192,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "reset before each start to matched C3 key, see run037/episode-keys.jsonl",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run038": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "attention.json": "9193c19c7f5f482c98ec949a7bc0453028e2c478fe7a8c95a8d58f5ae4126c73"
+    },
+    "included": 300,
+    "method": "cag",
+    "model": "dm05",
+    "protocol_sha": "d03649da97c528ba334678587a6bf1323b674b8cfd6b7f416ddd27d41b69b66b",
+    "scheduled": 300,
+    "settings": {
+      "chunk": 10,
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "25a8e0d38a8eaeaae41a44d7b4a2378fd8ce1088",
+      "stabilization": 10
+    }
+  },
+  "run039": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "attention.json": "9193c19c7f5f482c98ec949a7bc0453028e2c478fe7a8c95a8d58f5ae4126c73"
+    },
+    "included": 300,
+    "method": "rbya",
+    "model": "dm05",
+    "protocol_sha": "586c53afc3943e1070b47c34f37c8dae8d4a65e7c1b1073611e63de05d1c9183",
+    "scheduled": 300,
+    "settings": {
+      "chunk": 10,
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "25a8e0d38a8eaeaae41a44d7b4a2378fd8ce1088",
+      "stabilization": 10
+    }
+  },
+  "run040": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "attention.json": "9193c19c7f5f482c98ec949a7bc0453028e2c478fe7a8c95a8d58f5ae4126c73"
+    },
+    "included": 300,
+    "method": "recap",
+    "model": "dm05",
+    "protocol_sha": "11b55269de667e29fb20c75e771bded1a5093c586190b5955cc05448540a4d65",
+    "scheduled": 300,
+    "settings": {
+      "chunk": 10,
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "25a8e0d38a8eaeaae41a44d7b4a2378fd8ce1088",
+      "stabilization": 10
+    }
+  },
+  "run041": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "attention.json": "9193c19c7f5f482c98ec949a7bc0453028e2c478fe7a8c95a8d58f5ae4126c73"
+    },
+    "included": 300,
+    "method": "rewrite",
+    "model": "dm05",
+    "protocol_sha": "963916d2b66e23f4f891df5032c40eaeac76a58187bb88e7e64974ea6468afd3",
+    "scheduled": 300,
+    "settings": {
+      "chunk": 10,
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "25a8e0d38a8eaeaae41a44d7b4a2378fd8ce1088",
+      "stabilization": 10
+    }
+  },
+  "run042": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {},
+    "included": 300,
+    "method": "cag",
+    "model": "molmo",
+    "protocol_sha": "208956b1d901375234d14af822b48dd621d42d286b3c5b9f3841bcbe806b0bbe",
+    "scheduled": 300,
+    "settings": {
+      "cuda_graph": true,
+      "mode": "continuous",
+      "normalization": "libero",
+      "resolution": 256,
+      "revision": "0d24a92bd1faf321ef497c3bbd5681af97c65aa2",
+      "seed": 1000,
+      "simulator": "AllenAI LeRobot LIBERO; each record has its own seed"
+    }
+  },
+  "run043": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {},
+    "included": 300,
+    "method": "rbya",
+    "model": "molmo",
+    "protocol_sha": "e7e2e6468e6d6b34f85e6ab1bee860a0b9d96797aac5f9e71b3550d596ec7a65",
+    "scheduled": 300,
+    "settings": {
+      "cuda_graph": true,
+      "mode": "continuous",
+      "normalization": "libero",
+      "resolution": 256,
+      "revision": "0d24a92bd1faf321ef497c3bbd5681af97c65aa2",
+      "seed": 1000,
+      "simulator": "AllenAI LeRobot LIBERO; each record has its own seed"
+    }
+  },
+  "run044": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {},
+    "included": 300,
+    "method": "recap",
+    "model": "molmo",
+    "protocol_sha": "f0d93ae7f2fe9b36012f6177eaeb7a7611c93041acc88412a68b29d394e6e1eb",
+    "scheduled": 300,
+    "settings": {
+      "cuda_graph": true,
+      "mode": "continuous",
+      "normalization": "libero",
+      "resolution": 256,
+      "revision": "0d24a92bd1faf321ef497c3bbd5681af97c65aa2",
+      "seed": 1000,
+      "simulator": "AllenAI LeRobot LIBERO; each record has its own seed"
+    }
+  },
+  "run045": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {},
+    "included": 300,
+    "method": "rewrite",
+    "model": "molmo",
+    "protocol_sha": "6761a23e77fffa5c5a8ccd931435d5cefd1e81908f306826e258a8eae8be6c84",
+    "scheduled": 300,
+    "settings": {
+      "cuda_graph": true,
+      "mode": "continuous",
+      "normalization": "libero",
+      "resolution": 256,
+      "revision": "0d24a92bd1faf321ef497c3bbd5681af97c65aa2",
+      "seed": 1000,
+      "simulator": "AllenAI LeRobot LIBERO; each record has its own seed"
+    }
+  },
+  "run046": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "episode-keys.jsonl": "af1d1653774d9a68c0ca9ad78f022b748c546e43d90c411f21c23cd7925f3ef7",
+      "prng.json": "614b603dd26d278b3cbf787cd5f684496b7d245086c96b96aaf34d16f27389a1"
+    },
+    "included": 300,
+    "method": "cag",
+    "model": "pi05",
+    "protocol_sha": "1ae4360b571a2af9e9740959bdb5a604a85f95c1622fad7f804d615f365b17f5",
+    "scheduled": 300,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "reset before each start to matched C3 key, see run046/episode-keys.jsonl",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "a0ffb4596b34d08b3ce0b693d32a8921c71c8aadcaeed048993a511efa25055e"
+    }
+  },
+  "run047": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "episode-keys.jsonl": "af1d1653774d9a68c0ca9ad78f022b748c546e43d90c411f21c23cd7925f3ef7",
+      "prng.json": "614b603dd26d278b3cbf787cd5f684496b7d245086c96b96aaf34d16f27389a1"
+    },
+    "included": 300,
+    "method": "rbya",
+    "model": "pi05",
+    "protocol_sha": "c8bc9984b784d7602252bd0f27d600986fdc848b6546b1a91be5ee95ec2a7d29",
+    "scheduled": 300,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "reset before each start to matched C3 key, see run047/episode-keys.jsonl",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "a0ffb4596b34d08b3ce0b693d32a8921c71c8aadcaeed048993a511efa25055e"
+    }
+  },
+  "run048": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "episode-keys.jsonl": "af1d1653774d9a68c0ca9ad78f022b748c546e43d90c411f21c23cd7925f3ef7",
+      "prng.json": "614b603dd26d278b3cbf787cd5f684496b7d245086c96b96aaf34d16f27389a1"
+    },
+    "included": 300,
+    "method": "recap",
+    "model": "pi05",
+    "protocol_sha": "168d1df69b056b9caa623178f6316a609b92d8b1242593defae2d3b499402c48",
+    "scheduled": 300,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "author default jax key(0), sequential splits per query; distinct initial states but not independent policy seeds",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "a0ffb4596b34d08b3ce0b693d32a8921c71c8aadcaeed048993a511efa25055e"
+    }
+  },
+  "run049": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "episode-keys.jsonl": "af1d1653774d9a68c0ca9ad78f022b748c546e43d90c411f21c23cd7925f3ef7",
+      "prng.json": "614b603dd26d278b3cbf787cd5f684496b7d245086c96b96aaf34d16f27389a1"
+    },
+    "included": 300,
+    "method": "rewrite",
+    "model": "pi05",
+    "protocol_sha": "42857c17cb3780c75ba90477523be60cf90da177c838d76b2144c62945d018f4",
+    "scheduled": 300,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "reset before each start to matched C3 key, see run049/episode-keys.jsonl",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "a0ffb4596b34d08b3ce0b693d32a8921c71c8aadcaeed048993a511efa25055e"
+    }
+  },
+  "run050": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "decoder-windows.jsonl": "2ff7532b4e54d581bd24ed92561fd8d2b5f288ca7e7d0c50f38ee8d6ab961889",
+      "episode-keys.jsonl": "39d9c541c4a42456f68fc236cc20cc8e1ae7c61cf78f3962ff175643fdb44d1d",
+      "prng.json": "614b603dd26d278b3cbf787cd5f684496b7d245086c96b96aaf34d16f27389a1"
+    },
+    "included": 300,
+    "method": "rewrite",
+    "model": "pi0fast",
+    "protocol_sha": "8733d6795a5dd70224a2d0d56a4c3be1d101682ad76e2b466790e56ef97ae096",
+    "scheduled": 300,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "reset before each start to matched C3 key, see run050/episode-keys.jsonl",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run051": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "batch-inputs.jsonl": "85cbc400b0029370cb248173c3e1b5ab45480271dc7b4481ee67f5bbdb74997f"
+    },
+    "included": 300,
+    "method": "cag",
+    "model": "g05",
+    "protocol_sha": "ad52cfdb15d4784699a80637308827c6a36f3d01678e3c62928c960076d56259",
+    "scheduled": 300,
+    "settings": {
+      "order": "fixed C3 plan; three initial states per task; one instruction per environment",
+      "resolution": 256,
+      "revision": "e312be81e90c56a55bcb26b57429bd39a335b449",
+      "seed": "official environment seed 7 before restoring each archived state; upstream server random state not reset per request",
+      "stabilization": 20,
+      "virtual_envs": 3
+    }
+  },
+  "run052": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "batch-inputs.jsonl": "d676e8526c08396e88d4866f963b039b83faeff61641f67a1c3ecc1a842ba36d"
+    },
+    "included": 300,
+    "method": "rbya",
+    "model": "g05",
+    "protocol_sha": "1a89646b04eb676e828aedfbf89152b7aab3cc00d29d3b4c3bab8017be436436",
+    "scheduled": 300,
+    "settings": {
+      "order": "fixed C3 plan; three initial states per task; one instruction per environment",
+      "resolution": 256,
+      "revision": "e312be81e90c56a55bcb26b57429bd39a335b449",
+      "seed": "official environment seed 7 before restoring each archived state; upstream server random state not reset per request",
+      "stabilization": 20,
+      "virtual_envs": 3
+    }
+  },
+  "run053": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "batch-inputs.jsonl": "40d2ec7c18bcc8e439dc7a7085c8e8b2407694439222da8b79c6a1690dd30dd1"
+    },
+    "included": 300,
+    "method": "recap",
+    "model": "g05",
+    "protocol_sha": "2ef83b9ae8d0bd370ba136e0b13d637f0ef4b386b8ca2ed85e82fb98a81ddd71",
+    "scheduled": 300,
+    "settings": {
+      "order": "fixed C3 plan; three initial states per task; one instruction per environment",
+      "resolution": 256,
+      "revision": "e312be81e90c56a55bcb26b57429bd39a335b449",
+      "seed": "official environment seed 7 before restoring each archived state; upstream server random state not reset per request",
+      "stabilization": 20,
+      "virtual_envs": 3
+    }
+  },
+  "run054": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "batch-inputs.jsonl": "921988f06677c1b3e6a019a19075d60c5a7de1a753a3b1bf73141cedf6125196"
+    },
+    "included": 300,
+    "method": "rewrite",
+    "model": "g05",
+    "protocol_sha": "ef992bb48368c68c7b705824ad63da14b95908963cb4c3bb60b1931008655e9c",
+    "scheduled": 300,
+    "settings": {
+      "order": "fixed C3 plan; three initial states per task; one instruction per environment",
+      "resolution": 256,
+      "revision": "e312be81e90c56a55bcb26b57429bd39a335b449",
+      "seed": "official environment seed 7 before restoring each archived state; upstream server random state not reset per request",
+      "stabilization": 20,
+      "virtual_envs": 3
+    }
+  },
+  "run055": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "0ae4242c019dcf2184334d6ccd3d69796535b610a2d17b29b2fea2a41801f4c9",
+    "files": {
+      "decoder-windows.jsonl": "38d3d1033edf0d073825c33b7d3120f6c36bc6d0bc729e9675d3b87ba978a536",
+      "episode-keys.jsonl": "83fe48086822562d56cc976822505fdbfcdbf4f36ed2d86850e0373630b33983",
+      "prng.json": "614b603dd26d278b3cbf787cd5f684496b7d245086c96b96aaf34d16f27389a1"
+    },
+    "included": 174,
+    "method": "cag",
+    "model": "pi0fast",
+    "protocol_sha": "6801fe071ca2fa11ae6cd031d669e556cd16638bddb4907cf4eb7b30701735ba",
+    "scheduled": 174,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "reset before each start to matched C3 key, see run055/episode-keys.jsonl",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run056": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "ae327565bd97613525f137a5198def9c4b57065f4ae662faa2eb133bf1580f63",
+    "files": {
+      "decoder-windows.jsonl": "a2554dba2ff2fc6c4450e1a6d707278651f826d49592a5c6b325b5fc1d57874f",
+      "episode-keys.jsonl": "c4cd0be07163621b73cb89f23f597ee58a1b0970f6671f87e5bb142e37d66f02",
+      "prng.json": "614b603dd26d278b3cbf787cd5f684496b7d245086c96b96aaf34d16f27389a1"
+    },
+    "included": 108,
+    "method": "rbya",
+    "model": "pi0fast",
+    "protocol_sha": "f92fd909180abaa770c6b2d982312c92026c7ac295859ea54b00fbb6a2a128ad",
+    "scheduled": 108,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "reset before each start to matched C3 key, see run056/episode-keys.jsonl",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run057": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "ae327565bd97613525f137a5198def9c4b57065f4ae662faa2eb133bf1580f63",
+    "files": {
+      "decoder-windows.jsonl": "fb8cc28768b41eab8480b692f0875e4f6228e88b8f74aa5ee000ca526a737eb2",
+      "episode-keys.jsonl": "c4cd0be07163621b73cb89f23f597ee58a1b0970f6671f87e5bb142e37d66f02",
+      "prng.json": "614b603dd26d278b3cbf787cd5f684496b7d245086c96b96aaf34d16f27389a1"
+    },
+    "included": 108,
+    "method": "recap",
+    "model": "pi0fast",
+    "protocol_sha": "b9ad087cdc7363c4fce0f365537a1c4bb7ac15a18ce1404d1897af4710a697ed",
+    "scheduled": 108,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "reset before each start to matched C3 key, see run057/episode-keys.jsonl",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run058": {
+    "cycle": 1,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "c911b4a38282117ab4b1b1f7f969b9e3953e202c3f64b222326869573d36b42a",
+    "files": {
+      "decoder-windows.jsonl": "e8ba3f199bd482304cfaac8777fbc47b65947c450de1f408bfd9e6513656df36",
+      "prng.json": "7e546f577c7d54a340f02580fec8caf21723614da1adc6334715cc06b93cad29"
+    },
+    "included": 247,
+    "method": "retries",
+    "model": "pi0fast",
+    "protocol_sha": "5717aab834c9d4eb86377e632260dc6f1e4c807f4635a050c3f3f9dbe9f8c076",
+    "scheduled": 247,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "author default jax key(0), sequential splits per query; distinct initial states but not independent policy seeds",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run059": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "attention.json": "9193c19c7f5f482c98ec949a7bc0453028e2c478fe7a8c95a8d58f5ae4126c73"
+    },
+    "included": 300,
+    "method": "full",
+    "model": "dm05",
+    "protocol_sha": "62536b05e3131b24cf26b8aa424b8a9525f94e7e47c8c4b90db95a3d8f9b38d2",
+    "scheduled": 300,
+    "settings": {
+      "chunk": 10,
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "25a8e0d38a8eaeaae41a44d7b4a2378fd8ce1088",
+      "stabilization": 10
+    }
+  },
+  "run060": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {},
+    "included": 300,
+    "method": "full",
+    "model": "jepa",
+    "protocol_sha": "dfb9c1e41dfa715b8ae151bd9800e74271a197e54da9a9485baa2d4eefec9868",
+    "scheduled": 300,
+    "settings": {
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run061": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {},
+    "included": 300,
+    "method": "full",
+    "model": "molmo",
+    "protocol_sha": "e50685451db90074c6b54cf0bcf208b86556ec52cb2ce0f18e35c1f015f06959",
+    "scheduled": 300,
+    "settings": {
+      "cuda_graph": true,
+      "mode": "continuous",
+      "normalization": "libero",
+      "resolution": 256,
+      "revision": "0d24a92bd1faf321ef497c3bbd5681af97c65aa2",
+      "seed": 1000,
+      "simulator": "AllenAI LeRobot LIBERO; each record has its own seed"
+    }
+  },
+  "run062": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "decoder-windows.jsonl": "f4db124e5323ab73afbdd0726ebc919e5d1b3bc0ae4156f5978bfee6679d53e3",
+      "episode-keys.jsonl": "39d9c541c4a42456f68fc236cc20cc8e1ae7c61cf78f3962ff175643fdb44d1d"
+    },
+    "included": 300,
+    "method": "full",
+    "model": "pi0fast",
+    "protocol_sha": "816474ddc8fd14dff54cdb66768e32f1d0bbdb5680c3f033f439a70427779b60",
+    "scheduled": 300,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "reset before each start to matched C3 key, see run062/episode-keys.jsonl",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run063": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "batch-inputs.jsonl": "4aa1ecc301ceaedf762e8b22386dbc97fd7aa8a91091e303e7984561ff9c0c65"
+    },
+    "included": 300,
+    "method": "full",
+    "model": "g05",
+    "protocol_sha": "0da688f3500e75daa24db8c60aead81d6c2e4fac37f6de7c4cbadc462a4924ce",
+    "scheduled": 300,
+    "settings": {
+      "order": "fixed C3 plan; three initial states per task; one instruction per environment",
+      "resolution": 256,
+      "revision": "e312be81e90c56a55bcb26b57429bd39a335b449",
+      "seed": "official environment seed 7 before restoring each archived state; upstream server random state not reset per request",
+      "stabilization": 20,
+      "virtual_envs": 3
+    }
+  },
+  "run064": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "episode-keys.jsonl": "af1d1653774d9a68c0ca9ad78f022b748c546e43d90c411f21c23cd7925f3ef7"
+    },
+    "included": 300,
+    "method": "full",
+    "model": "pi05",
+    "protocol_sha": "19ec6914454e5f1411e7e03d21fb729bbbf6d8515170aa44507786e0b26d5bbb",
+    "scheduled": 300,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "reset before each start to matched C3 key, see run064/episode-keys.jsonl",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "a0ffb4596b34d08b3ce0b693d32a8921c71c8aadcaeed048993a511efa25055e"
+    }
+  },
+  "run065": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "attention.json": "9193c19c7f5f482c98ec949a7bc0453028e2c478fe7a8c95a8d58f5ae4126c73"
+    },
+    "included": 300,
+    "method": "control",
+    "model": "dm05",
+    "protocol_sha": "b28497a503f50f10010be32aecf64fe80b511f2051f3c610fff75a7bbb09ce9f",
+    "scheduled": 300,
+    "settings": {
+      "chunk": 10,
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "25a8e0d38a8eaeaae41a44d7b4a2378fd8ce1088",
+      "stabilization": 10
+    }
+  },
+  "run066": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.159.03",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {},
+    "included": 300,
+    "method": "control",
+    "model": "jepa",
+    "protocol_sha": "5c9e37c4b12330f0407777fcc23267044bdd75b4f583d364126acbd569cb75bd",
+    "scheduled": 300,
+    "settings": {
+      "precision": "bf16",
+      "reset_seed": 7,
+      "resolution": 256,
+      "revision": "db32b4a4457c39921869f667ac76cf8a8fc39da8",
+      "stabilization": 10,
+      "with_state": true
+    }
+  },
+  "run067": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {},
+    "included": 300,
+    "method": "control",
+    "model": "molmo",
+    "protocol_sha": "edf9eb115cb6d71b3a59731259eb253d4ff91a655882cdeca2662c094c2d0b18",
+    "scheduled": 300,
+    "settings": {
+      "cuda_graph": true,
+      "mode": "continuous",
+      "normalization": "libero",
+      "resolution": 256,
+      "revision": "0d24a92bd1faf321ef497c3bbd5681af97c65aa2",
+      "seed": 1000,
+      "simulator": "AllenAI LeRobot LIBERO; each record has its own seed"
+    }
+  },
+  "run068": {
+    "cycle": 0,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 97887 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "decoder-windows.jsonl": "33af12d80127f937f7df592997f5f8fc26fe4e7c946d557dcb4940f42772bbdb",
+      "episode-keys.jsonl": "39d9c541c4a42456f68fc236cc20cc8e1ae7c61cf78f3962ff175643fdb44d1d"
+    },
+    "included": 300,
+    "method": "control",
+    "model": "pi0fast",
+    "protocol_sha": "0d39a2b5404462363ec2c76b508f820d8f8a21bf91ddbd861842256da79e4006",
+    "scheduled": 300,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "reset before each start to matched C3 key, see run068/episode-keys.jsonl",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "3c1abccce7e6a4707edba9ddbe3b1d31c19fd5622f2d60df1878ea1d5e9ed7f4"
+    }
+  },
+  "run069": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "batch-inputs.jsonl": "b102c974b51689b5784b609222a7f20702de09f1bc4509351fdb77af0ca84d51"
+    },
+    "included": 300,
+    "method": "control",
+    "model": "g05",
+    "protocol_sha": "cf993688c7a0981e6593556aebfd2eafccbfd35bc94b90b0c01c55622a535445",
+    "scheduled": 300,
+    "settings": {
+      "order": "fixed C3 plan; three initial states per task; one instruction per environment",
+      "resolution": 256,
+      "revision": "e312be81e90c56a55bcb26b57429bd39a335b449",
+      "seed": "official environment seed 7 before restoring each archived state; upstream server random state not reset per request",
+      "stabilization": 20,
+      "virtual_envs": 3
+    }
+  },
+  "run070": {
+    "cycle": 0,
+    "device": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.126.09",
+    "execution_sha": "5c09b3acba59d31d2d452a16ef9650a46b97f5445b68b6a144283b8c970b4a04",
+    "files": {
+      "episode-keys.jsonl": "af1d1653774d9a68c0ca9ad78f022b748c546e43d90c411f21c23cd7925f3ef7"
+    },
+    "included": 300,
+    "method": "control",
+    "model": "pi05",
+    "protocol_sha": "3e5daaa9c9b21c1c1825b173860e71938379f920e789a62b76ef485522dea974",
+    "scheduled": 300,
+    "settings": {
+      "official_sha": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943",
+      "policy_rng": "reset before each start to matched C3 key, see run070/episode-keys.jsonl",
+      "replan_steps": 5,
+      "reset_seed": 7,
+      "resize": 224,
+      "resolution": 256,
+      "revision": "a0ffb4596b34d08b3ce0b693d32a8921c71c8aadcaeed048993a511efa25055e"
+    }
+  }
+}
